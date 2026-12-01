@@ -289,7 +289,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TD Bank** | Technical Product Owner, AI-Enabled Enterprise Solutions | Toronto | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-td-td-bank-careers-R_1512698?s=gh-canada-jobs-2027) |
 | **TD Bank** | Customer Experience Associate - Pointe-Claire, Hymus | Pointe Claire | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-td-td-bank-careers-R_1524874?s=gh-canada-jobs-2027) |
 | **Veolia Environnement SA** | Maintenance Cleaner | Edmonton, AB | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164416159?s=gh-canada-jobs-2027) |
-| **Guidepoint** | Applied AI Engineer, Guidepoint Labs | Toronto, ON | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-guidepoint-8958606002?s=gh-canada-jobs-2027) |
+| **Guidepoint** | Applied AI Engineer, Guidepoint Labs | Toronto, ON | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-guidepoint-8958606002?s=gh-canada-jobs-2027) |
 | **Nike** | Retail Associate, FT - Edmonton South Common | Edmonton | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nike-nke-R-98145?s=gh-canada-jobs-2027) |
 | **Nike** | Retail Associate, FT - Edmonton | Edmonton | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nike-nke-R-98146?s=gh-canada-jobs-2027) |
 | **Allstate** | Allstate Sales Agent Trainee | Canadian Head | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R37466?s=gh-canada-jobs-2027) |
@@ -506,9 +506,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TD Synnex** | Inside Account Executive - Directeur(trice) de comptes internes - bilingue | Montreal, PQ | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-synnex-tdsynnexcareers-R57281?s=gh-canada-jobs-2027) |
-| **Apple** | CA - Specialist | Canada | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438004?s=gh-canada-jobs-2027) |
-| **Wells Fargo** | 2028 Investment Banking Summer Internship – Early Careers (Toronto) | Toronto | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589770?s=gh-canada-jobs-2027) |
+| **TD Synnex** | Inside Account Executive - Directeur(trice) de comptes internes - bilingue | Montreal, PQ | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-synnex-tdsynnexcareers-R57281?s=gh-canada-jobs-2027) |
+| **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438004?s=gh-canada-jobs-2027) |
+| **Wells Fargo** | 2028 Investment Banking Summer Internship – Early Careers (Toronto) | Toronto | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589770?s=gh-canada-jobs-2027) |
 | **Johnson Controls** | HVAC Controls Service Technician | Richmond Hill-Ontario-Canada | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30285935?s=gh-canada-jobs-2027) |
 | **Hitachi** | Opérateur au bobinage (3-01) | Varennes | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hitachi-hitachi-R0153858?s=gh-canada-jobs-2027) |
 | **Thermo Fisher Scientific** | Project Engineer | Whitby | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01376979?s=gh-canada-jobs-2027) |
@@ -527,13 +527,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **JLL** | Technicien HVAC | Sherbrooke, QC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ542322?s=gh-canada-jobs-2027) |
 | **Abbott** | Procedure Specialist - Electrophysiology (Kingston) | ON | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31168675?s=gh-canada-jobs-2027) |
 | **Abbott** | Procedure Specialist - Electrophysiology (Kingston)  - Temporary (18 months) | ON | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31168677?s=gh-canada-jobs-2027) |
-| **Cencora** | Pharmacy Assistant | Edmonton | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cencora-R2620565?s=gh-canada-jobs-2027) |
-| **WSP** | Surveillant(e) de chantier - Génie civil | Montreal, QC | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100198?s=gh-canada-jobs-2027) |
-| **UPS** | North York Driver Helper | CONCORD | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-R26037474?s=gh-canada-jobs-2027) |
-| **Ecolab** | Manufacturing Engineer | Calgary | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ecolab-R00311616?s=gh-canada-jobs-2027) |
-| **UPS** | Document Data Entry Clerk | LACHINE | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-R26041940?s=gh-canada-jobs-2027) |
-| **UPS** | Night Warehouse Associate | CONCORD | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-R26035515?s=gh-canada-jobs-2027) |
-| **Cencora** | Field Case Manager - Interior, BC | Remote | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cencora-R2620710?s=gh-canada-jobs-2027) |
+| **Cencora** | Pharmacy Assistant | Edmonton | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cencora-R2620565?s=gh-canada-jobs-2027) |
+| **WSP** | Surveillant(e) de chantier - Génie civil | Montreal, QC | 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100198?s=gh-canada-jobs-2027) |
+| **UPS** | North York Driver Helper | CONCORD | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-R26037474?s=gh-canada-jobs-2027) |
+| **Ecolab** | Manufacturing Engineer | Calgary | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ecolab-R00311616?s=gh-canada-jobs-2027) |
+| **UPS** | Document Data Entry Clerk | LACHINE | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-R26041940?s=gh-canada-jobs-2027) |
+| **UPS** | Night Warehouse Associate | CONCORD | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-R26035515?s=gh-canada-jobs-2027) |
+| **Cencora** | Field Case Manager - Interior, BC | Remote | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cencora-R2620710?s=gh-canada-jobs-2027) |
 | **Parsons** | Transportation Planning & Traffic Engineering Intern | ON, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R186806?s=gh-canada-jobs-2027) |
 | **ZoomInfo** | Strategy Manager III | Canada | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-zoominfo-8943397002?s=gh-canada-jobs-2027) |
 | **Parsons** | Transportation Planning & Traffic Engineering Intern | ON, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R186809?s=gh-canada-jobs-2027) |
