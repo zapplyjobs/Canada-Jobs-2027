@@ -269,8 +269,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
-| **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 43m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
+| **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 40m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
+| **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 50m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
 | **Wabtec** | Responsable de l'inventaire et service à la clientèle/Customer Service and Inventory Coor pool... | Lachine, QC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Wabtec/3743990017416766?utm_source=zapply) |
 | **TJX** | Retail Store Associate Part Time | Prince Albert | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ178510/Retail-Store-Associate-Part-Time?utm_source=zapply) |
 | **TJX** | Associé/Associée de Magasin de Détail Temps Partiel Winners- Galeries Joliette | Joliette | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ179654/Associ%C3%A9-Associ%C3%A9e-de-Magasin-de-D%C3%A9tail-Temps-Partiel-Winners-Galeries-Joliette?utm_source=zapply) |
@@ -491,9 +491,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Fresenius Medical Care** | Driver | Alice Springs, NT | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Driver_R0279670?utm_source=zapply) |
-| **CIBC** | Associate, Commercial Banking – Edmonton | Edmonton, AB | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Associate--Commercial-Banking---Edmonton_2625983-1?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Fresenius Medical Care** | Driver | Alice Springs, NT | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Driver_R0279670?utm_source=zapply) |
+| **CIBC** | Associate, Commercial Banking – Edmonton | Edmonton, AB | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Associate--Commercial-Banking---Edmonton_2625983-1?utm_source=zapply) |
 | **Autodesk** | Account Executive, Expansion (Vancouver) | AMER - Canada - British... | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154792019?utm_source=zapply) |
 | **Autodesk** | Finance Business Partner | AMER - Canada - Ontario -... | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154866626?utm_source=zapply) |
 | **Autodesk** | License Compliance Sales Representative | AMER - Canada - Quebec - Montreal | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443153544842?utm_source=zapply) |
