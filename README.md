@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Lyft** | Software Engineer, Risk - Accident Reporting | Toronto | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002&utm_source=zapply) |
-| **Google** | Software Developer, Apple Build Rules | Canada | First seen 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/119138880904405702?utm_source=zapply) |
+| **Lyft** | Software Engineer, Risk - Accident Reporting | Toronto | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002&utm_source=zapply) |
+| **Google** | Software Developer, Apple Build Rules | Canada | First seen 42m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/119138880904405702?utm_source=zapply) |
 | **CIBC** | Software Engineer II (Android) | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Software-Engineer-II--Android-_2625853?utm_source=zapply) |
 | **TD Bank** | Software Engineer II - AEM | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II---AEM_R_1508770?utm_source=zapply) |
 | **TD Bank** | Software Engineer III (JAVA/Angular) | TD Terrace | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/Software-Engineer-III--JAVA-Angular-_R_1526361?utm_source=zapply) |
@@ -269,7 +269,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
+| **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
 | **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
 | **TJX** | Associé/Associée de Magasin de Détail Temps Partiel Winners- Galeries Joliette | Joliette | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ179654/Associ%C3%A9-Associ%C3%A9e-de-Magasin-de-D%C3%A9tail-Temps-Partiel-Winners-Galeries-Joliette?utm_source=zapply) |
 | **TJX** | Retail Store Associate Part-Time Winners - Orchard Plaza Shopping Centre | Kelowna | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181835/Retail-Store-Associate-Part-Time-Winners-Orchard-Plaza-Shopping-Centre?utm_source=zapply) |
@@ -488,9 +488,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Fresenius Medical Care** | Driver | Alice Springs, NT | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Driver_R0279670?utm_source=zapply) |
-| **CIBC** | Associate, Commercial Banking – Edmonton | Edmonton, AB | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Associate--Commercial-Banking---Edmonton_2625983-1?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Fresenius Medical Care** | Driver | Alice Springs, NT | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Driver_R0279670?utm_source=zapply) |
+| **CIBC** | Associate, Commercial Banking – Edmonton | Edmonton, AB | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Associate--Commercial-Banking---Edmonton_2625983-1?utm_source=zapply) |
 | **UPS** | Part Time Package Handler (Twilight Sort) - Surrey | SURREY | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26011498EXTERNALENGLOBAL/Part-Time-Package-Handler-Twilight-Sort-Surrey?utm_source=zapply) |
 | **UPS** | Warehouse Associate Night | DARTMOUTH | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26043982EXTERNALENGLOBAL/Warehouse-Associate-Night?utm_source=zapply) |
 | **UPS** | Early Morning Warehouse Associate - Richmond | RICHMOND +4 more | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26032768EXTERNALENGLOBAL/Early-Morning-Warehouse-Associate-Richmond?utm_source=zapply) |
