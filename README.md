@@ -217,8 +217,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Sanofi** | Data Scientist | Toronto | First seen 46m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/data-scientist/2649/47751907968?utm_source=zapply) |
-| **Sanofi** | Data Scientist | Toronto | First seen 46m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/data-scientist/2649/47751900032?utm_source=zapply) |
+| **Sanofi** | Data Scientist | Toronto | First seen 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/data-scientist/2649/47751907968?utm_source=zapply) |
+| **Sanofi** | Data Scientist | Toronto | First seen 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/data-scientist/2649/47751900032?utm_source=zapply) |
 | **TD Bank** | Applied Machine Learning Scientist II | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Applied-Machine-Learning-Scientist-II_R_1516316?utm_source=zapply) |
 | **TD Bank** | Actuarial Analyst I | Québec | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Qubec-Qubec/Actuarial-Analyst-I_R_1527178?utm_source=zapply) |
 | **Lyft** | Data Scientist, Causal Inference - Offerings | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002&utm_source=zapply) |
@@ -489,10 +489,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **BMO** | Customer Service Representative | Mississauga, ON | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/CSR_R260033798?utm_source=zapply) |
-| **BMO** | Personal Banking Associate | Mississauga, ON | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/Personal-Banking-Associate_R260033792?utm_source=zapply) |
-| **BMO** | Personal Banker | Markham, ON | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Markham-ON-CAN/Personal-Banker_R260033902?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **BMO** | Customer Service Representative | Mississauga, ON | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/CSR_R260033798?utm_source=zapply) |
+| **BMO** | Personal Banking Associate | Mississauga, ON | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/Personal-Banking-Associate_R260033792?utm_source=zapply) |
+| **BMO** | Personal Banker | Markham, ON | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Markham-ON-CAN/Personal-Banker_R260033902?utm_source=zapply) |
 | **UPS** | Warehouse Associate Night | DARTMOUTH | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26043982EXTERNALENGLOBAL/Warehouse-Associate-Night?utm_source=zapply) |
 | **Marvell** | Analog Design Intern | Ottawa | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Analog-Design-Intern_2604621?utm_source=zapply) |
 | **UPS** | Vehicle Shifter/Shunt Driver | CONCORD | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26040310EXTERNALENGLOBAL/Vehicle-Shifter-Shunt-Driver?utm_source=zapply) |
@@ -562,7 +562,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Eurofins** | Quality Control Analytical Chemist II - Eurofins CDMO Alphora, Inc. | Oakville, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000166659878?utm_source=zapply) |
 | **CaptiveAire Systems** | Field Engineer | Montreal, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.captiveaire.com/Careers/Opening.asp?id=8982615002&gh_jid=8982615002&utm_source=zapply) |
 | **2K Games** | Gameplay Engineer | Montréal, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/2k/jobs/8226894003?utm_source=zapply) |
-| **Johnson & Johnson** | Digital Transformation Analyst | Markham | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Markham-Ontario-Canada/Digital-Transformation-Analyst_R-115088-1?utm_source=zapply) |
+| **Johnson & Johnson** | Digital Transformation Analyst | Markham | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Markham-Ontario-Canada/Digital-Transformation-Analyst_R-115088-1?utm_source=zapply) |
 | **Rockwell Automation** | Co-op, Robotics Research – Computer Vision (Summer 2027) | Waterloo | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111?utm_source=zapply) |
 | **Rockwell Automation** | Co-op, Robotics Integration & Development (May - Aug 2027) | Waterloo | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443?utm_source=zapply) |
 | **CrowdStrike** | Corporate Account Executive  - Canada (Remote) | Canada - Remote ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Canada---Remote-ON/Corporate-Account-Executive---Ontario--Remote--CAN-_R30250?utm_source=zapply) |
