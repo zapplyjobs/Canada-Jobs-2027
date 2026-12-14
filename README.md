@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Eagle Wireless** | Software Engineer - WiFi | Richmond | First seen 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/eagle-wireless/jobs/1e374ae0-1224-47ab-ab1b-cd468890f69b?utm_source=zapply) |
-| **Sopra Steria** | Spécialiste DevOps junior (AWS / Terraform) – secteur aéronautique | Montréal, QC | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000166950466?utm_source=zapply) |
+| **Eagle Wireless** | Software Engineer - WiFi | Richmond | First seen 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/eagle-wireless/jobs/1e374ae0-1224-47ab-ab1b-cd468890f69b?utm_source=zapply) |
+| **Sopra Steria** | Spécialiste DevOps junior (AWS / Terraform) – secteur aéronautique | Montréal, QC | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000166950466?utm_source=zapply) |
 | **Eaton** | Développeur(euse) front-end / Front-End Developer | Brossard | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240675567?utm_source=zapply) |
 | **Wabtec** | Manager, Software (Embedded & Digital Products) | London, ON | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Wabtec/3743990017416816?utm_source=zapply) |
 | **Lyft** | Software Engineer, Risk - Accident Reporting | Toronto | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002&utm_source=zapply) |
@@ -269,7 +269,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
+| **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
 | **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
 | **Wabtec** | Responsable de l'inventaire et service à la clientèle/Customer Service and Inventory Coor pool... | Lachine, QC | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Wabtec/3743990017416766?utm_source=zapply) |
 | **TJX** | Retail Store Associate Part Time | Prince Albert | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ178510/Retail-Store-Associate-Part-Time?utm_source=zapply) |
@@ -490,16 +490,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Fiserv** | Client Solutions Consulting III, Bilingual French | Mississauga - Skymark | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fiserv.wd5.myworkdayjobs.com/ext/job/Mississauga---Skymark-Canada/Client-Solutions-Consulting-III--Bilingual-French_R-10403891?utm_source=zapply) |
-| **BMO** | Mortgage Specialist | St. John's, NL | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/St-Johns-NL-CAN/Mortgage-Specialist_R260031710-1?utm_source=zapply) |
-| **BMO** | Mortgage Specialist | Gloucester, ON | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Gloucester-ON-CAN/Mortgage-Specialist_R260029163?utm_source=zapply) |
-| **BMO** | Mortgage Specialist | Ottawa, ON | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Ottawa-ON-CAN/Mortgage-Specialist_R260029165?utm_source=zapply) |
-| **CIBC** | Associate, Commercial Banking – Edmonton | Edmonton, AB | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Associate--Commercial-Banking---Edmonton_2625983-1?utm_source=zapply) |
-| **Franklin Electric** | Assembler - RO Department | Winnipeg | First seen 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/cef2497d-28f9-454e-860a-2ab2e5e9c052?utm_source=zapply) |
-| **Franklin Electric** | Warehouse Associate | Winnipeg | First seen 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/f1043a31-d067-4d96-98f2-10a96a37b730?utm_source=zapply) |
-| **Franklin Electric** | Customer Account Manager | Montreal | First seen 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/2a21c91e-cb1a-48ef-bff5-6c810db72efe?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Fresenius Medical Care** | Driver | Alice Springs, NT | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Driver_R0279670?utm_source=zapply) |
+| **Fiserv** | Client Solutions Consulting III, Bilingual French | Mississauga - Skymark | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fiserv.wd5.myworkdayjobs.com/ext/job/Mississauga---Skymark-Canada/Client-Solutions-Consulting-III--Bilingual-French_R-10403891?utm_source=zapply) |
+| **BMO** | Mortgage Specialist | St. John's, NL | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/St-Johns-NL-CAN/Mortgage-Specialist_R260031710-1?utm_source=zapply) |
+| **BMO** | Mortgage Specialist | Gloucester, ON | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Gloucester-ON-CAN/Mortgage-Specialist_R260029163?utm_source=zapply) |
+| **BMO** | Mortgage Specialist | Ottawa, ON | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Ottawa-ON-CAN/Mortgage-Specialist_R260029165?utm_source=zapply) |
+| **CIBC** | Associate, Commercial Banking – Edmonton | Edmonton, AB | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Associate--Commercial-Banking---Edmonton_2625983-1?utm_source=zapply) |
+| **Franklin Electric** | Assembler - RO Department | Winnipeg | First seen 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/cef2497d-28f9-454e-860a-2ab2e5e9c052?utm_source=zapply) |
+| **Franklin Electric** | Warehouse Associate | Winnipeg | First seen 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/f1043a31-d067-4d96-98f2-10a96a37b730?utm_source=zapply) |
+| **Franklin Electric** | Customer Account Manager | Montreal | First seen 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/2a21c91e-cb1a-48ef-bff5-6c810db72efe?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Fresenius Medical Care** | Driver | Alice Springs, NT | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Driver_R0279670?utm_source=zapply) |
 | **Stantec** | Intermediate Mechanical/Piping Technologist | Fredericton, NB | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009235?utm_source=zapply) |
 | **Autodesk** | Account Executive, Expansion (Vancouver) | AMER - Canada - British... | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154792019?utm_source=zapply) |
 | **Autodesk** | Finance Business Partner | AMER - Canada - Ontario -... | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154866626?utm_source=zapply) |
