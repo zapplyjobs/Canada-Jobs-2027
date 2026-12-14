@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Eaton** | Développeur(euse) front-end / Front-End Developer | Brossard | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240675567?utm_source=zapply) |
+| **Eaton** | Développeur(euse) front-end / Front-End Developer | Brossard | 42m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240675567?utm_source=zapply) |
 | **Wabtec** | Manager, Software (Embedded & Digital Products) | London, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Wabtec/3743990017416816?utm_source=zapply) |
 | **Lyft** | Software Engineer, Risk - Accident Reporting | Toronto | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002&utm_source=zapply) |
 | **Google** | Software Developer, Apple Build Rules | Canada | First seen 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/119138880904405702?utm_source=zapply) |
@@ -270,8 +270,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
-| **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 18m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
+| **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
+| **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 24m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
 | **Wabtec** | Responsable de l'inventaire et service à la clientèle/Customer Service and Inventory Coor pool... | Lachine, QC | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Wabtec/3743990017416766?utm_source=zapply) |
 | **TJX** | Retail Store Associate Part Time | Prince Albert | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ178510/Retail-Store-Associate-Part-Time?utm_source=zapply) |
 | **TJX** | Associé/Associée de Magasin de Détail Temps Partiel Winners- Galeries Joliette | Joliette | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ179654/Associ%C3%A9-Associ%C3%A9e-de-Magasin-de-D%C3%A9tail-Temps-Partiel-Winners-Galeries-Joliette?utm_source=zapply) |
@@ -490,9 +490,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **BMO** | Mortgage Specialist | Ottawa, ON | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Ottawa-ON-CAN/Mortgage-Specialist_R260029165?utm_source=zapply) |
-| **CIBC** | Associate, Commercial Banking – Edmonton | Edmonton, AB | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Associate--Commercial-Banking---Edmonton_2625983-1?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **BMO** | Mortgage Specialist | Ottawa, ON | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Ottawa-ON-CAN/Mortgage-Specialist_R260029165?utm_source=zapply) |
+| **CIBC** | Associate, Commercial Banking – Edmonton | Edmonton, AB | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Associate--Commercial-Banking---Edmonton_2625983-1?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Fresenius Medical Care** | Driver | Alice Springs, NT | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Driver_R0279670?utm_source=zapply) |
 | **Autodesk** | Account Executive, Expansion (Vancouver) | AMER - Canada - British... | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154792019?utm_source=zapply) |
 | **Autodesk** | Finance Business Partner | AMER - Canada - Ontario -... | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443154866626?utm_source=zapply) |
