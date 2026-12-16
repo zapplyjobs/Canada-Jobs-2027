@@ -65,10 +65,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CIBC** | Consultant, Application Developer | Toronto, ON | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Application-Developer_2625148?utm_source=zapply) |
+| **CIBC** | Consultant, Application Developer | Toronto, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Application-Developer_2625148?utm_source=zapply) |
 | **Google** | Cybersecurity Strategy Consultant, AI, TVM, Applied Security and Advisory | Canada | First seen 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/129090642251784902?utm_source=zapply) |
-| **Cisco** | Data Developer | Calgary | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Calgary-Alberta-Canada/Data-Developer_2034229?utm_source=zapply) |
-| **Cisco** | Data Developer | Mississauga | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Mississauga-Ontario-Canada/Data-Developer_2034228?utm_source=zapply) |
+| **Cisco** | Data Developer | Calgary | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Calgary-Alberta-Canada/Data-Developer_2034229?utm_source=zapply) |
+| **Cisco** | Data Developer | Mississauga | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Mississauga-Ontario-Canada/Data-Developer_2034228?utm_source=zapply) |
 | **Torc Robotics** | Software Engineer, II - Camera Model | Montreal | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/torcrobotics/jobs/8985459002?utm_source=zapply) |
 | **Roblox** | \[2027\] Software Engineer, Rendering - Early Career | Vancouver, BC | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.roblox.com/jobs/8435829?gh_jid=8435829&utm_source=zapply) |
 | **JLL** | Security Controller | Calgary, AB | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Calgary-AB/Security-Controller_REQ555246?utm_source=zapply) |
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Cohere** | Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical) | Remote | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/0ef0a9f8-33ac-4360-a833-f8ce8e108a31?utm_source=zapply) |
+| **Cohere** | Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical) | Remote | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/0ef0a9f8-33ac-4360-a833-f8ce8e108a31?utm_source=zapply) |
 | **Lockheed Martin** | Hardware Engineering Associate Manager | Ottawa +2 more | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478400257?utm_source=zapply) |
 | **Stantec** | Electrical Engineer in Training | Vancouver, BC | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1006810?utm_source=zapply) |
 | **WSP** | Electrical Engineering, Power | Winnipeg, MB | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101169?utm_source=zapply) |
@@ -484,7 +484,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Mississauga | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mississauga-Ontario/Customer-Experience-Associate_R_1527809-1?utm_source=zapply) |
 | **Caterpillar** | Overhaul Technician (Early Talent) | Rowville | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Rowville-Victoria/Overhaul-Technician--Early-Talent-_R0000406025?utm_source=zapply) |
 | **RTX** | A&T Co-op Student | On, CA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-ON-MIDLAND-450--450-Leitz-Rd--BLDG-450/A-T-Co-op-Student_01878711?utm_source=zapply) |
@@ -508,7 +508,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Generac** | Co-op | Toronto | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Co-op_JR17370?utm_source=zapply) |
 | **Cohere** | Events Marketing Specialist | Toronto, ON +2 more | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/fbf800f5-d74f-4685-8b74-84627162f95a?utm_source=zapply) |
 | **AbbVie** | Responsable, Winning with Data et Programme Fusion | Montreal, QC | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017465526?utm_source=zapply) |
-| **JLL** | Project Manager | Vancouver, BC | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Vancouver-BC/Project-Manager_REQ554952?utm_source=zapply) |
+| **JLL** | Project Manager | Vancouver, BC | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Vancouver-BC/Project-Manager_REQ554952?utm_source=zapply) |
 | **Lightspeed** | Inbound Sales Development Representative | Vancouver, BC | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/db4188ae-94d8-46b5-ab40-5d75dd44e190?utm_source=zapply) |
 | **ShyftLabs** | Forward Deployed - Data Engineer | Toronto, ON | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/shyftlabs/212be621-c703-464e-a7dc-58111f6d02a5?utm_source=zapply) |
 | **Lightspeed** | Inbound Sales Development Representative | Calgary, AB | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/10aa6de4-5439-44b8-8f21-ff90bdaacef3?utm_source=zapply) |
@@ -521,12 +521,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **D-Wave Quantum** | Experimental Physicist II (Quantum Annealing) \[675\] | Burnaby, BC | First seen 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/d-wave-quantum/jobs/3a18f3d9-a7b1-418a-a362-c3513b2c85df?utm_source=zapply) |
 | **Ideogram** | Business Development Representative | Toronto, ON | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Ideogram/4ce83d47-70dc-4c0f-8ac0-06845326a738?utm_source=zapply) |
 | **CIBC** | Consultant, Business Analysis | Toronto, ON | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Business-Analysis_2625230-1?utm_source=zapply) |
-| **Versapay** | Customer Account Manager II | Remote | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/versapay/8be433cc-a20e-4103-9987-28e55ad246a9?utm_source=zapply) |
-| **Eaton** | Operational Excellence Analyst | Burlington | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240849888?utm_source=zapply) |
-| **Asana** | Part Time Workplace Coordinator - Vancouver | Vancouver, BC | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.asana.com/jobs/apply/8418172?gh_jid=8418172&utm_source=zapply) |
+| **Versapay** | Customer Account Manager II | Remote | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/versapay/8be433cc-a20e-4103-9987-28e55ad246a9?utm_source=zapply) |
+| **Eaton** | Operational Excellence Analyst | Burlington | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240849888?utm_source=zapply) |
+| **Asana** | Part Time Workplace Coordinator - Vancouver | Vancouver, BC | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.asana.com/jobs/apply/8418172?gh_jid=8418172&utm_source=zapply) |
 | **SharkNinja** | Coordonnateur(trice) du contrôle des stocks // Inventory Control Coordinator | Montréal, QC | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4729999006?utm_source=zapply) |
 | **Air Liquide** | Respiratory Therapist | Burlington, ON | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Burlington-ON---Mt-Forest-Dr---RHS---Respiratory-therapy/Respiratory-Therapist_R10106685?utm_source=zapply) |
-| **Microsoft** | Construction Project Management INTERN | Greater Toronto, ON | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557133781?utm_source=zapply) |
+| **Microsoft** | Construction Project Management INTERN | Greater Toronto, ON | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557133781?utm_source=zapply) |
 | **Magnet Forensics** | Join Our Sales Development Representative Pipeline! | Waterloo, ON | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/magnetforensics/ce4e3edd-3657-4487-acd7-e52ac811b6be?utm_source=zapply) |
 | **Amentum** | Reliability Planning Analyst (RPA) | OCONUS-Canada-Toronto | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/OCONUS-Canada-Toronto/Reliability-Planning-Analyst--RPA-_R0178113-1?utm_source=zapply) |
 | **Lockheed Martin** | Computer Systems Analyst Asc | Halifax | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478435879?utm_source=zapply) |
