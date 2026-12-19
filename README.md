@@ -18,7 +18,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Canada%20Jobs-3145-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-350-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
-  <img src="https://img.shields.io/badge/Companies-261-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-262-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -69,10 +69,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Capital One** | Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 | Toronto, ON | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266?utm_source=zapply) |
 | **Apple** | Software Engineer, Distributed Build Systems - PA&T | Ottawa | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200701935/software-engineer-distributed-build-systems-pa-t?utm_source=zapply) |
 | **GE Vernova** | Software Engineer – AI and Automation | Markham +1 more | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Markham/Software-Engineer---AI-and-Automation_R5062373-1?utm_source=zapply) |
-| **Tailscale** | Curriculum Developer | Canada | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766093005?utm_source=zapply) |
+| **Tailscale** | Curriculum Developer | Canada | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766093005?utm_source=zapply) |
 | **ZoomInfo** | Software Engineer III - PA 126 | Toronto, ON | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.zoominfo.com/careers?gh_jid=8988037002&utm_source=zapply) |
 | **Arista Networks** | Software Security Engineer | Vancouver, BC | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AristaNetworks/744000167952689?utm_source=zapply) |
-| **Arista Networks** | PCIe Software Engineer | Vancouver, BC | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AristaNetworks/744000167951569?utm_source=zapply) |
+| **Arista Networks** | PCIe Software Engineer | Vancouver, BC | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AristaNetworks/744000167951569?utm_source=zapply) |
 | **Arista Networks** | Software Engineer, Layer1 | Vancouver, BC | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AristaNetworks/744000167950409?utm_source=zapply) |
 | **Eaton** | Intern, Software Engineering (12-month) - Burlington, ON | Burlington | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240420337?utm_source=zapply) |
 | **Capco** | Software Engineer (Python, DevOps & UI) | Canada - Toronto | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/capco/jobs/8496977?utm_source=zapply) |
@@ -272,7 +272,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CIBC** | Financial Service Specialist, Imperial Service - Sainte-Julie | Sainte-Julie, QC | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Sainte-Julie-QC/Financial-Service-Specialist--Imperial-Service---Sainte-Julie_2625307?utm_source=zapply) |
+| **CIBC** | Financial Service Specialist, Imperial Service - Sainte-Julie | Sainte-Julie, QC | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Sainte-Julie-QC/Financial-Service-Specialist--Imperial-Service---Sainte-Julie_2625307?utm_source=zapply) |
 | **TD Bank** | Senior Personal Banker Trainee - Home Borrowing | Mississauga | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mississauga-Ontario/Senior-Personal-Banker-Trainee---Home-Borrowing_R_1525897?utm_source=zapply) |
 | **TD Bank** | Personal Banking Associate Trainee (Full time)- Gatineau, De La Gappe | Gatineau | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Gatineau-Qubec/Personal-Banking-Associate-Trainee--Full-time---Gatineau--De-La-Gappe_R_1528517?utm_source=zapply) |
 | **TD Bank** | Personal Banking Associate Trainee | Markham | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Markham-Ontario/Personal-Banking-Associate-Trainee_R_1528237?utm_source=zapply) |
@@ -492,9 +492,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **CIBC** | Associate Financial Advisor | Montréal, QC | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2625375?utm_source=zapply) |
-| **CIBC** | Associate Financial Advisor | Montréal, QC | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2624729?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **CIBC** | Associate Financial Advisor | Montréal, QC | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2625375?utm_source=zapply) |
+| **CIBC** | Associate Financial Advisor | Montréal, QC | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2624729?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate - Gaspe | Gaspé | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Gasp-Qubec/Customer-Experience-Associate---Gaspe_R_1528837?utm_source=zapply) |
 | **TD Bank** | Insurance Advisor | Markham | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Markham-Ontario/Insurance-Advisor_R_1527594?utm_source=zapply) |
 | **TD Bank** | Contact Center Rep IV: TD Insurance Advisor | Saint John | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Saint-John-New-Brunswick/Contact-Center-Rep-IV--TD-Insurance-General-Insurance_R_1521471?utm_source=zapply) |
@@ -517,7 +517,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **D2L** | Commercial Contracts Specialist | Kitchener +1 more | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.d2l.com/careers/jobs/?job_id=8500012&gh_jid=8500012&utm_source=zapply) |
 | **Cribl** | Strategic Sourcing Analyst | ON +1 more | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cribl/28fa3ac9-cc75-44ef-bff2-b4b7a4671ad8?utm_source=zapply) |
 | **BMO** | Executive Assistant | Toronto, ON | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Executive-Assistant_R260031890?utm_source=zapply) |
-| **Take-Two Interactive** | HR Technology Analyst | Toronto, ON | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/taketwo/jobs/8487469?utm_source=zapply) |
+| **Take-Two Interactive** | HR Technology Analyst | Toronto, ON | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/taketwo/jobs/8487469?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Bilingual Country Approval Associate | Canada | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Canada/Bilingual-Country-Approval-Associate_R-01372400?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Material Handler II | Whitby | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Whitby-Canada/Material-Handler-II_R-01371613?utm_source=zapply) |
 | **MongoDB** | Mid Market Account Executive | Toronto | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.mongodb.com/careers/job/?gh_jid=8401328&utm_source=zapply) |
@@ -534,7 +534,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Apple** | Client Partner, Apple News Ad Sales, Canada | Toronto | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200697812/client-partner-apple-news-ad-sales-canada?utm_source=zapply) |
 | **1Password** | Account Executive - Commercial (Mid-Market), Canada West | Toronto, ON | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/1password/13277a53-445f-4da1-86e1-277d03d1b015?utm_source=zapply) |
 | **Toast** | Hotel Franchise Account Executive | Toronto, CA | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.toasttab.com/jobs?gh_jid=8500880&utm_source=zapply) |
-| **Toast** | Hotel Franchise Account Executive | Vancouver, BC | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.toasttab.com/jobs?gh_jid=8500814&utm_source=zapply) |
+| **Toast** | Hotel Franchise Account Executive | Vancouver, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.toasttab.com/jobs?gh_jid=8500814&utm_source=zapply) |
 | **1Password** | Executive Assistant (Marketing) | Remote | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/1password/357485ed-da2e-4bd9-8ee4-1fa199e7ab87?utm_source=zapply) |
 | **TTM Technologies** | Customer Service Administrator | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Customer-Service-Administrator_R19695-1?utm_source=zapply) |
 | **Viavi Solutions** | DevSecOps Engineer II | Ottawa | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Ottawa-CAN/DevSecOps-Engineer-II_260005479-1?utm_source=zapply) |
@@ -678,7 +678,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3145 current opportunities from 261 companies**
+**🎯 3145 current opportunities from 262 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
