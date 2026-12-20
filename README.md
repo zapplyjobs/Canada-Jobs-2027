@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-3093-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-3095-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-343-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-258-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -291,12 +291,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TJX** | Associé/Associée de Magasin de Détail Temps Plein Winners- Galerie Joliette | Joliette | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181398/Associ%C3%A9-Associ%C3%A9e-de-Magasin-de-D%C3%A9tail-Temps-Plein-Winners-Galerie-Joliette?utm_source=zapply) |
 | **UPS** | Seasonal Delivery Helper - Nanaimo Areas | NANAIMO | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26040828EXTERNALENGLOBAL/Seasonal-Delivery-Helper-Nanaimo-Areas?utm_source=zapply) |
 | **Stantec** | Geotechnical Engineer-in-Training | Thunder Bay, ON | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009474?utm_source=zapply) |
+| **Teledyne** | Technicien en traitement des eaux | Canada - Bromont, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-DI_REQ37389?utm_source=zapply) |
 | **Workday Inc** | AI Engineer | BC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-BC-Vancouver/AI-Engineer_JR-0109305?utm_source=zapply) |
 | **Carrier Global** | Gestionnaire de service | LOC13059 625 | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carrier.wd5.myworkdayjobs.com/jobs/job/LOC13059-625-629-Mccaffrey-Street-Ville-Saint-Laurent-QC-H4T-1N3-Canada/Gestionnaire-de-service_30206333?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate, 15h/weekly - Saint-Hyacinthe | Saint-Hyacinthe, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Saint-Hyacinthe-QC/Client-Engagement-Associate--15h-weekly---Saint-Hyacinthe_2626289?utm_source=zapply) |
 | **BMO** | Business Banking Relationship Manager Trainee | Windsor, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Windsor-ON-CAN/Business-Banking-Relationship-Manager-Trainee_R260031213?utm_source=zapply) |
 | **Airbnb** | Gestionnaire des réclamations complexes | Montréal, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8495472?gh_jid=8495472&utm_source=zapply) |
-| **Teledyne** | Technicien en traitement des eaux | Canada - Bromont, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-DI_REQ37389?utm_source=zapply) |
 | **Citi** | Product Engineer Analyst  (AI-first, Forward-Deployed) - Officer | Mississauga Ontario Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Product-Engineer-Analyst---AI-first--Forward-Deployed----Officer_261015612?utm_source=zapply) |
 | **Citi** | Product Engineer (AI-first, Forward-Deployed) - Assistant Vice President - Mississauga | Mississauga Ontario Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Product-Engineer--AI-first--Forward-Deployed----Assistant-Vice-President---Mississauga_261015610?utm_source=zapply) |
 | **Veeva Systems** | Product Manager - Veeva QMS - AI | Canada - Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/veeva/47fef7c0-a70f-42d4-af60-2c6af1e588b3?utm_source=zapply) |
@@ -321,7 +321,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Amazon** | Applied Scientist, Ring AI | Toronto, ON | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10629401/applied-scientist-ring-ai?utm_source=zapply) |
 | **Stantec** | Coordonnatrice ou coordonnateur, Croissance et développement des affaires | Laval, QC | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009363?utm_source=zapply) |
 | **UPS** | Air Cargo Screener | KANATA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26023947EXTERNALENGLOBAL/Air-Cargo-Screener?utm_source=zapply) |
-| **Samsara** | Applied Scientist, Safety AI | Calgary +3 more | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587&utm_source=zapply) |
+| **Samsara** | Applied Scientist, Safety AI | Calgary +3 more | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587&utm_source=zapply) |
 | **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
 | **Nike** | Retail Associate, FT - Nike Marche Central | Montreal | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Montreal-Quebec/Retail-Associate--FT---Nike-Marche-Central_R-98759?utm_source=zapply) |
 | **Johnson & Johnson** | Medical Affairs Liaison, Electrophysiology – Canada | Markham | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Markham-Ontario-Canada/Medical-Affairs-Liaison--Electrophysiology---Canada_R-114378-1?utm_source=zapply) |
@@ -489,12 +489,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **BMO** | Personal Banker | Toronto, ON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Personal-Banker_R260034553-1?utm_source=zapply) |
-| **BMO** | Customer Services Representative | Mississauga, ON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/Customer-Services-Representative_R260034259?utm_source=zapply) |
-| **BMO** | Customer Service Representative | Brampton, ON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Brampton-ON-CAN/Customer-Service-Representative_R260034262?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **WSP** | Early Professional, Structural Engineering | Saskatoon, SK | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99663?utm_source=zapply) |
-| **UPS** | Night Sort Warehouse Worker - Richmond | RICHMOND | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26036639EXTERNALENGLOBAL/Night-Sort-Warehouse-Worker-Richmond?utm_source=zapply) |
+| **BMO** | Personal Banker | Toronto, ON | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Personal-Banker_R260034553-1?utm_source=zapply) |
+| **BMO** | Customer Services Representative | Mississauga, ON | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/Customer-Services-Representative_R260034259?utm_source=zapply) |
+| **BMO** | Customer Service Representative | Brampton, ON | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Brampton-ON-CAN/Customer-Service-Representative_R260034262?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **WSP** | Early Professional, Structural Engineering | Saskatoon, SK | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99663?utm_source=zapply) |
+| **UPS** | Night Sort Warehouse Worker - Richmond | RICHMOND | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26036639EXTERNALENGLOBAL/Night-Sort-Warehouse-Worker-Richmond?utm_source=zapply) |
 | **CIBC** | Associate Financial Advisor | Montréal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2625375?utm_source=zapply) |
 | **CIBC** | Associate Financial Advisor | Montréal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2624729?utm_source=zapply) |
 | **TTM Technologies** | Plating Supervisor | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Plating-Supervisor_R18605?utm_source=zapply) |
@@ -675,7 +675,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3093 current opportunities from 258 companies**
+**🎯 3095 current opportunities from 258 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
