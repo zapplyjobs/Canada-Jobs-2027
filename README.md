@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-3104-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-345-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-3103-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-344-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-255-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -336,7 +336,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Eaton** | Production Line Maintenance Technician | Perth | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240793487?utm_source=zapply) |
 | **Capco** | Snowflake Cortex AI Engineer | Canada - Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/capco/jobs/8477181?utm_source=zapply) |
 | **SS&C Technologies** | Manager, AML | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Mississauga-Canada/Manager--AML_R47705?utm_source=zapply) |
-| **Nissan** | Technical Trainer (Central Region) | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Mississauga-Ontario---Canada/Bilingual-Technical-Trainer--Central-Region-_R00215750?utm_source=zapply) |
 | **Baxter International** | Clinical Trainer | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Clinical-Trainer_JR-214474-2?utm_source=zapply) |
 | **Honeywell** | Gestionnaire de comptes bilingue, Ventes de projets - Automatisation des bâtiments | Lachine, QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162597?utm_source=zapply) |
 | **Sherwin-Williams** | Management and Sales Trainee | Winnipeg, MB | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2628491?utm_source=zapply) |
@@ -345,6 +344,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **HPE** | Software Development Intern, AI-Assisted Development (Summer 2027)  /  Stagiaire en... | St. Laurent | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1?utm_source=zapply) |
 | **Alo Yoga** | Asset Protection Specialist, Retail - Yorkdale | Yorkdale Shopping Centre, ON | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/aloyoga/jobs/6285858004?gh_jid=6285858004&utm_source=zapply) |
 | **MaintainX** | Gestionnaire de l’engagement | Montreal, QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/maintainx/bd0b44e3-c288-4582-bba7-3823f2d537e2?utm_source=zapply) |
+| **Nissan** | Technical Trainer (Central Region) | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Mississauga-Ontario---Canada/Bilingual-Technical-Trainer--Central-Region-_R00215750?utm_source=zapply) |
 | **Manulife** | AI Solutions Engineer | Waterloo Ontario +2 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/AI-Solutions-Engineer_JR26111645?utm_source=zapply) |
 | **Leidos** | Substation Engineer-in-Training (EIT) | Calgary | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Calgary-Alberta/Substation-Engineer-in-Training--EIT-_R-00198809-1?utm_source=zapply) |
 | **eBay** | Applied Researcher 2 - Multimodal AI | Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ebayinc.com/us/en/job/R0076706/Applied-Researcher-2-Multimodal-AI?utm_source=zapply) |
@@ -367,9 +367,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Red Bull** | Sales Trainee | Abbotsford, BC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000166012628?utm_source=zapply) |
 | **Lockheed Martin** | Aircraft Structural Engineer | Astra | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478308931?utm_source=zapply) |
 | **Amgen** | Strategic Pharmacy Relations Mgr/Gestionnaire, relations stratégiques avec les pharmacies, Québec | QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Quebec/Strategic-Pharmacy-Relations-Mgr-Gestionnaire--relations-stratgiques-avec-les-pharmacies--Qubec_R-252069?utm_source=zapply) |
-| **RELX** | Lawyer - Innovation and AI Adoption | Home Based Canada ON +3 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://relx.wd3.myworkdayjobs.com/relx/job/Home-Based---Canada-ON/Lawyer---Innovation-and-AI-Adoption_R121261-1?utm_source=zapply) |
 | **TD Synnex** | Business Analyst III - Artificial Intelligence | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/R56790-Business-Analyst-III---Artificial-Intelligence_R57203?utm_source=zapply) |
 | **Caterpillar** | Physical Availability & Site Performance Manager | British Columbia | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/British-Columbia-British-Columbia/Physical-Availability---Site-Performance-Manager_R0000408632?utm_source=zapply) |
+| **Boeing** | Aircraft Avionics Technician (CH147F) | CAN Petawawa Canada +6 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---Petawawa-Canada/Aircraft-Avionics-Technician--CH147F-_JR2026528460-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -489,7 +489,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate (Future Opportunities) | Toronto | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Customer-Experience-Associate--Future-Opportunities-_R_1514192-1?utm_source=zapply) |
 | **UPS** | Night Sort Warehouse Worker - Richmond | RICHMOND | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26036639EXTERNALENGLOBAL/Night-Sort-Warehouse-Worker-Richmond?utm_source=zapply) |
 | **CIBC** | Associate Financial Advisor | Montréal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2624729?utm_source=zapply) |
@@ -675,7 +675,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3104 current opportunities from 255 companies**
+**🎯 3103 current opportunities from 255 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
