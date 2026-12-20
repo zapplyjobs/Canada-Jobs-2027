@@ -16,9 +16,9 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-3111-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-342-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
-  <img src="https://img.shields.io/badge/Companies-255-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-3113-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-343-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
+  <img src="https://img.shields.io/badge/Companies-257-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -271,12 +271,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **CIBC** | Financial Service Specialist, Imperial Service - Sainte-Julie | Sainte-Julie, QC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Sainte-Julie-QC/Financial-Service-Specialist--Imperial-Service---Sainte-Julie_2625307?utm_source=zapply) |
+| **Manulife** | GWS Internal Wholesaler - Retail | Vancouver British Columbia +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Vancouver-British-Columbia/GWS-Internal-Wholesaler---Retail_JR26101148-1?utm_source=zapply) |
 | **Sysco** | Delivery Service Centre Analyst (Bilingual)   Analyste bilingue du centre de services de livraison | Sysco Canada Inc +6 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Canada-Inc/Delivery-Service-Centre-Analyst--Bilingual----Analyste-bilingue-du-centre-de-services-de-livraison_R279944?utm_source=zapply) |
 | **CrowdStrike** | Corporate Account Manager (Remote, CAN) / Gestionnaire de comptes corporatifs (Télétravail, CAN) | Canada ON +6 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Canada---Remote-ON/Corporate-Account-Manager--Remote--CAN-_R31373?utm_source=zapply) |
 | **CrowdStrike** | Manager, Customer Sales (Remote, CAN) / Gestionnaire, Ventes aux clients (Télétravail, CAN) | Canada ON +6 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Canada---Remote-ON/Manager--Customer-Sales--Remote--CAN-_R31372?utm_source=zapply) |
 | **Allstate** | National Catastrophe Readiness & Operations Claims Manager | Canadian Head +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Canadian-Head-Office/National-Catastrophe-Readiness---Operations-Claims-Manager_R38206-1?utm_source=zapply) |
 | **CIBC** | Financial Advisor - Saint-Léonard, Qc | Saint Leonard, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Saint-Leonard-QC/Financial-Advisor---Saint-Lonard--Qc_2602330?utm_source=zapply) |
-| **Manulife** | GWS Internal Wholesaler - Retail | Vancouver British Columbia +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Vancouver-British-Columbia/GWS-Internal-Wholesaler---Retail_JR26101148-1?utm_source=zapply) |
 | **BMO** | Business Banking Relationship Manager Trainee | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Banking-Relationship-Manager-Trainee_R260034366?utm_source=zapply) |
 | **BMO** | Business Banking Relationship Manager Trainee | London, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/London-ON-CAN/Business-Banking-Relationship-Manager-Trainee_R260034589-1?utm_source=zapply) |
 | **RTX** | Maintenance Coordinator | On, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-ON-MIDLAND-450--450-Leitz-Rd--BLDG-450/Maintenance-Coordinator_01895754?utm_source=zapply) |
@@ -317,8 +317,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UPS** | Industrial Maintenance Mechanic | CALEDON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26017780EXTERNALENGLOBAL/Industrial-Maintenance-Mechanic?utm_source=zapply) |
 | **Microsoft** | AI Applications Solution Engineer (SE) | Greater Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557133727?utm_source=zapply) |
 | **Amgen** | Global Medical Affairs Graduate Intern | ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Ontario/Global-Medical-Affairs-Graduate-Intern_R-264649?utm_source=zapply) |
-| **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
 | **Johnson & Johnson** | Medical Affairs Liaison, Electrophysiology – Canada | Markham | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Markham-Ontario-Canada/Medical-Affairs-Liaison--Electrophysiology---Canada_R-114378-1?utm_source=zapply) |
+| **Rockwell Automation** | Co-op, Robotics Research - Physical AI (Summer 2027) | Waterloo | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=zapply) |
 | **IEM** | Facilities Maintenance Technician | Surrey, BC | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4552490009?utm_source=zapply) |
 | **Eaton** | Painter (Night Shift) | Edmonton | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240846787?utm_source=zapply) |
 | **Amazon** | Applied Scientist, Ring AI | Toronto, ON | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10629401/applied-scientist-ring-ai?utm_source=zapply) |
@@ -330,6 +330,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ford Motor Company** | Bilingual (English & French) Customer Service Representative - Account Maintenance (Early Stage... | Edmonton, AB | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71949?utm_source=zapply) |
 | **Cencora** | Gestionnaire adjoint de programme - Associate Program Manager | Quebec City +5 more | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cencora.com/us/en/job/R2620489/Gestionnaire-adjoint-de-programme-Associate-Program-Manager?utm_source=zapply) |
 | **Starbucks** | barista - Store# 17729, MOUNTAIN & HILDEGARD | 1633 Mountain Road | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082417701?utm_source=zapply) |
+| **Avis Budget Group** | Truck Detailer | CAN - Edmonton International... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/CAN---Edmonton-International-Airport---5459-36-St-E/Truck-Detailer_R0192302?utm_source=zapply) |
 | **TD Synnex** | Business Development Representative -  Représentant au développement des affaires | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/Business-Development-Representative----Reprsentant-au-dveloppement-des-affaires_R57792?utm_source=zapply) |
 | **SS&C Technologies** | Manager, AML | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Mississauga-Canada/Manager--AML_R47705?utm_source=zapply) |
 | **Ecolab** | Maintenance Technician, Afternoon | Mississauga +2 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ecolab.com/global/en/job/R00299960/Maintenance-Technician-Afternoon?utm_source=zapply) |
@@ -369,7 +370,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Amgen** | Strategic Pharmacy Relations Mgr/Gestionnaire, relations stratégiques avec les pharmacies, Québec | QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Quebec/Strategic-Pharmacy-Relations-Mgr-Gestionnaire--relations-stratgiques-avec-les-pharmacies--Qubec_R-252069?utm_source=zapply) |
 | **Caterpillar** | Physical Availability & Site Performance Manager | British Columbia | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/British-Columbia-British-Columbia/Physical-Availability---Site-Performance-Manager_R0000408632?utm_source=zapply) |
 | **TD Synnex** | Business Analyst III - Artificial Intelligence | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/R56790-Business-Analyst-III---Artificial-Intelligence_R57203?utm_source=zapply) |
-| **RELX** | Lawyer - Innovation and AI Adoption | Home Based Canada ON +3 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://relx.wd3.myworkdayjobs.com/relx/job/Home-Based---Canada-ON/Lawyer---Innovation-and-AI-Adoption_R121261-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -381,10 +381,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
+| **Generac** | Systems Support Specialist II | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Systems-Support-Specialist-II_JR19207?utm_source=zapply) |
 | **BMO** | Institutional Solutions Operations Analyst (PRT - Pension, Risk, Transfer) | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Institutional-Solutions-Operations-Analyst--PRT---Pension--Risk--Transfer-_R260034407?utm_source=zapply) |
 | **CrowdStrike** | Customer Success Intern - TAM - Summer 2027 (Remote, CAN) | Canada BC +3 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Canada---Remote-BC/Customer-Success-Intern---TAM---Summer-2027--Remote--CAN-_R31265?utm_source=zapply) |
 | **CIBC** | Associate I, Prime Services Support | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-I--Prime-Services-Support_2626143?utm_source=zapply) |
-| **Generac** | Systems Support Specialist II | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Systems-Support-Specialist-II_JR19207?utm_source=zapply) |
 | **Canadian Tire** | Delivery Program Manager | Toronto, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Delivery-Program-Manager_JR168305-1?utm_source=zapply) |
 | **TD Bank** | IT Operations Analyst IV - Network Operations | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/IT-Operations-Analyst-IV_R_1500708-1?utm_source=zapply) |
 | **TD Bank** | IT Support Analyst IV | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/IT-Support-Analyst-IV_R_1526187?utm_source=zapply) |
@@ -489,15 +489,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **TTM Technologies** | Plating Supervisor | Toronto | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Plating-Supervisor_R18605?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **TTM Technologies** | Plating Supervisor | Toronto | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Plating-Supervisor_R18605?utm_source=zapply) |
 | **CIBC** | Associate Financial Advisor | Montréal, QC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2624729?utm_source=zapply) |
 | **CIBC** | Associate Financial Advisor | Montréal, QC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Associate-Financial-Advisor_2625375?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate (Future Opportunities) | Toronto | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Customer-Experience-Associate--Future-Opportunities-_R_1514192-1?utm_source=zapply) |
+| **Manulife** | Business Analyst | Waterloo | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Business-Analyst_JR26120762-1?utm_source=zapply) |
+| **Baxter International** | Territory Business Manager, AdvSurgery - Ottawa | Mississauga | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Territory-Business-Manager--AdvSurgery---Ottawa_JR-214968?utm_source=zapply) |
+| **Generac** | Intern Engineering | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960?utm_source=zapply) |
 | **Air Liquide** | Clinical Respiratory Consultant | Mississauga, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Mississauga-ON---Creditview-Rd-VA-HO---Respiratory-therapy/Clinical-Consultant_R10104116?utm_source=zapply) |
 | **Air Liquide** | Sales coordinator | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Sales---EC-Montreal/Coordinateur-trice--des-ventes_R10102582?utm_source=zapply) |
 | **Air Liquide** | Inside Sales Representative | Cambridge, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Cambridge-ON---Industrial-Rd---Retail-shop/Inside-Sales-Representative_R10107408?utm_source=zapply) |
-| **Baxter International** | Territory Business Manager, AdvSurgery - Ottawa | Mississauga | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Territory-Business-Manager--AdvSurgery---Ottawa_JR-214968?utm_source=zapply) |
 | **TD Synnex** | Inside Account Rep | Mississauga | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/Inside-Account-Rep_R58847?utm_source=zapply) |
 | **Hitachi** | Telecommunications Solution Architect | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Senior-Telecom-Engineer_R0131631?utm_source=zapply) |
 | **Sysco** | Bilingual National Sales Coordinator | Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Remote---Canada---Quebec/Bilingual-National-Sales-Coordinator_R272121?utm_source=zapply) |
@@ -511,10 +513,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Home Depot** | Business Analyst, Supplier Engagement (18-month Contract) | ASKUITY | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/ASKUITY-OFFICE-TORONTO---2595/Business-Analyst--Supplier-Engagement--18-month-Contract-_Req201617?utm_source=zapply) |
 | **Menasha Corporation** | Graphic Design Intern | Brampton | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Brampton-Ontario/Graphic-Design-Intern_R17315?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate | Parksville, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Parksville-BC/Client-Engagement-Associate_2623576-1?utm_source=zapply) |
-| **Generac** | Intern Engineering | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Intern-Engineering_JR18960?utm_source=zapply) |
 | **Abbott** | Spécialiste des applications techniques – Laboratoire central (Québec et Nouveau-Brunswick) | QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Canada---Quebec---Remote/Spcialiste-des-applications-techniques---Laboratoire-central--Qubec-et-Nouveau-Brunswick-_31169251-1?utm_source=zapply) |
 | **Canadian Tire** | Lease Abstractor | Toronto, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Lease-Abstractor_JR169237?utm_source=zapply) |
-| **Manulife** | Business Analyst | Waterloo | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Business-Analyst_JR26120762-1?utm_source=zapply) |
 | **BMO** | Wealth Planning Consultant, High Net Worth Client, Private Wealth | MONTREAL, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Wealth-Planning-Consultant--Private-Wealth_R260032780?utm_source=zapply) |
 | **BMO** | Private Banking Officer, Sales | Vancouver, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Private-Banking-Officer--Sales_R260031478?utm_source=zapply) |
 | **BMO** | Personal Banker | Nanaimo, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Nanaimo-BC-CAN/Personal-Banker_R260031646?utm_source=zapply) |
@@ -675,7 +675,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3111 current opportunities from 255 companies**
+**🎯 3113 current opportunities from 257 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
