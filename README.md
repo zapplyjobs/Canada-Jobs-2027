@@ -382,7 +382,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Johnson Controls** | Associate IT Operations Engineer | Vaughan-Ontario-Canada | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Vaughan-Ontario-Canada/Associate-IT-Operations-Engineer_WD30287220-1?utm_source=zapply) |
+| **Johnson Controls** | Associate IT Operations Engineer | Vaughan-Ontario-Canada | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Vaughan-Ontario-Canada/Associate-IT-Operations-Engineer_WD30287220-1?utm_source=zapply) |
 | **BMO** | Institutional Solutions Operations Analyst (PRT - Pension, Risk, Transfer) | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Institutional-Solutions-Operations-Analyst--PRT---Pension--Risk--Transfer-_R260034407?utm_source=zapply) |
 | **Generac** | Systems Support Specialist II | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Systems-Support-Specialist-II_JR19207?utm_source=zapply) |
 | **CIBC** | Associate I, Prime Services Support | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-I--Prime-Services-Support_2626143?utm_source=zapply) |
@@ -488,13 +488,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **CIBC** | Consultant, Salesforce Development | Toronto, ON | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Salesforce-Development_2624771?utm_source=zapply) |
-| **CIBC** | Administrative Assistant | Sidney, BC | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Sidney-BC/Administrative-Assistant_2626283?utm_source=zapply) |
-| **CIBC** | Branch Administrator, Wood Gundy | Halifax, NS | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Halifax-NS/Branch-Administrator--Wood-Gundy_2626590?utm_source=zapply) |
-| **BMO** | Customer Services Representative | Mississauga, ON | 45m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/Customer-Services-Representative_R260034259?utm_source=zapply) |
-| **BMO** | Customer Service Representative | Brampton, ON | 45m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Brampton-ON-CAN/Customer-Service-Representative_R260034262?utm_source=zapply) |
-| **BMO** | Customer Service Representative | Toronto, ON | 45m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Customer-Service-Representative_R260034498?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **CIBC** | Consultant, Salesforce Development | Toronto, ON | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Salesforce-Development_2624771?utm_source=zapply) |
+| **CIBC** | Administrative Assistant | Sidney, BC | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Sidney-BC/Administrative-Assistant_2626283?utm_source=zapply) |
+| **CIBC** | Branch Administrator, Wood Gundy | Halifax, NS | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Halifax-NS/Branch-Administrator--Wood-Gundy_2626590?utm_source=zapply) |
+| **BMO** | Customer Services Representative | Mississauga, ON | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/Customer-Services-Representative_R260034259?utm_source=zapply) |
+| **BMO** | Customer Service Representative | Brampton, ON | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Brampton-ON-CAN/Customer-Service-Representative_R260034262?utm_source=zapply) |
+| **BMO** | Customer Service Representative | Toronto, ON | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Customer-Service-Representative_R260034498?utm_source=zapply) |
 | **TTM Technologies** | Plating Supervisor | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Plating-Supervisor_R18605?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate (Future Opportunities) | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Customer-Experience-Associate--Future-Opportunities-_R_1514192-1?utm_source=zapply) |
 | **WSP** | Early Professional, Structural Engineering | Saskatoon, SK | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99663?utm_source=zapply) |
