@@ -381,7 +381,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Johnson Controls** | Associate IT Operations Engineer | Vaughan-Ontario-Canada | 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Vaughan-Ontario-Canada/Associate-IT-Operations-Engineer_WD30287220-1?utm_source=zapply) |
+| **Johnson Controls** | Associate IT Operations Engineer | Vaughan-Ontario-Canada | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Vaughan-Ontario-Canada/Associate-IT-Operations-Engineer_WD30287220-1?utm_source=zapply) |
 | **CrowdStrike** | Customer Success Intern - TAM - Summer 2027 (Remote, CAN) | Canada BC +3 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Canada---Remote-BC/Customer-Success-Intern---TAM---Summer-2027--Remote--CAN-_R31265?utm_source=zapply) |
 | **BMO** | Institutional Solutions Operations Analyst (PRT - Pension, Risk, Transfer) | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Institutional-Solutions-Operations-Analyst--PRT---Pension--Risk--Transfer-_R260034407?utm_source=zapply) |
 | **Generac** | Systems Support Specialist II | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Systems-Support-Specialist-II_JR19207?utm_source=zapply) |
@@ -488,10 +488,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **CIBC** | Universal Banker | Edmonton, AB | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Universal-Banker_2624441-1?utm_source=zapply) |
-| **CIBC** | Administrative Assistant | Sidney, BC | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Sidney-BC/Administrative-Assistant_2626283?utm_source=zapply) |
-| **CIBC** | Branch Administrator, Wood Gundy | Halifax, NS | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Halifax-NS/Branch-Administrator--Wood-Gundy_2626590?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **CIBC** | Universal Banker | Edmonton, AB | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Edmonton-AB/Universal-Banker_2624441-1?utm_source=zapply) |
+| **CIBC** | Administrative Assistant | Sidney, BC | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Sidney-BC/Administrative-Assistant_2626283?utm_source=zapply) |
+| **CIBC** | Branch Administrator, Wood Gundy | Halifax, NS | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Halifax-NS/Branch-Administrator--Wood-Gundy_2626590?utm_source=zapply) |
 | **BMO** | Personal Banker | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Personal-Banker_R260034553-1?utm_source=zapply) |
 | **BMO** | Customer Services Representative | Mississauga, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Mississauga-ON-CAN/Customer-Services-Representative_R260034259?utm_source=zapply) |
 | **BMO** | Customer Service Representative | Brampton, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Brampton-ON-CAN/Customer-Service-Representative_R260034262?utm_source=zapply) |
