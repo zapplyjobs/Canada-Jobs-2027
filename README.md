@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Cisco** | Software Developer | Toronto | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Toronto-Ontario-Canada/Software-Developer_2029913?utm_source=zapply) |
+| **Cisco** | Software Developer | Toronto | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Toronto-Ontario-Canada/Software-Developer_2029913?utm_source=zapply) |
 | **Affirm** | Software Engineer I | Canada | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/affirm/jobs/8234910003?utm_source=zapply) |
 | **TD Bank** | IT Developer III | Toronto | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/IT-Developer-III_R_1517493?utm_source=zapply) |
 | **TD Bank** | IT Developer III | Toronto | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/IT-Developer-III_R_1527634?utm_source=zapply) |
@@ -484,15 +484,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Stanley Black & Decker** | Industrial Construction Specialist | Mississauga | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Industrial-Construction-Specialist_REQ-1000054368?utm_source=zapply) |
-| **RTX** | Calibration Technician | On, CA | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-ON-MIDLAND-450--450-Leitz-Rd--BLDG-450/Calibration-Technician_01896122?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **JLL** | Project Manager | Darwin, NT | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Darwin-NT/Project-Manager_REQ555348-1?utm_source=zapply) |
+| **Stanley Black & Decker** | Industrial Construction Specialist | Mississauga | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Industrial-Construction-Specialist_REQ-1000054368?utm_source=zapply) |
+| **RTX** | Calibration Technician | On, CA | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-ON-MIDLAND-450--450-Leitz-Rd--BLDG-450/Calibration-Technician_01896122?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **JLL** | Project Manager | Darwin, NT | 43m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Darwin-NT/Project-Manager_REQ555348-1?utm_source=zapply) |
 | **TD Bank** | Bilingual (French/English) Analyst, Commercial Mortgage Group | Toronto | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Bilingual--French-English--Analyst--Commercial-Mortgage-Group_R_1528841?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate - Mandarin or Cantonese Language Skills an Asset | Richmond | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Richmond-British-Columbia/Customer-Experience-Associate---Mandarin-or-Cantonese-Language-Skills-an-Asset_R_1527800?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Tsawwassen | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Tsawwassen-British-Columbia/Customer-Experience-Associate_R_1529235?utm_source=zapply) |
 | **CIBC** | Associate Relationship Manager | Victoria BC +2 more | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Victoria-BC/Associate-Relationship-Manager_2626740?utm_source=zapply) |
-| **Sopra Steria** | Architecte de solutions | Montréal, QC | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168318325?utm_source=zapply) |
+| **Sopra Steria** | Architecte de solutions | Montréal, QC | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168318325?utm_source=zapply) |
 | **Blue J** | Account Manager, SMB | Ontario | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.gem.com/blue-j/am9icG9zdDphYnseZeUc7k41lXdOaQks?utm_source=zapply) |
 | **Johnson Controls** | Mechanical Drafter – Sealing & Design | Edmonton-Alberta-Canada | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Edmonton-Alberta-Canada/Mechanical-Drafter---Sealing---Design_WD30283448?utm_source=zapply) |
 | **Red Bull** | Account Sales Manager | Calgary, AB | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000168317153?utm_source=zapply) |
@@ -504,7 +504,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kabam** | Designer UX/UI - Contractuel | Montreal | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/kabam/e068dbb8-2710-444c-b75d-f79bcea625f7?utm_source=zapply) |
 | **Kabam** | UX/UI Designer - Contractor | Montreal | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/kabam/111cd653-b42b-4017-903b-b0762480e716?utm_source=zapply) |
 | **Lucid Motors** | Service Assistant, Toronto | QC | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5331204007?gh_jid=5331204007&utm_source=zapply) |
-| **Sophos** | Americas Marketing Coordinator | Vancouver, BC | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/sophos/4140ee72-5e21-4244-8fd7-9fc0d00facf3?utm_source=zapply) |
+| **Sophos** | Americas Marketing Coordinator | Vancouver, BC | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/sophos/4140ee72-5e21-4244-8fd7-9fc0d00facf3?utm_source=zapply) |
 | **Parsons** | Administrative Clerk | AB, CA | First seen 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---AB-Edmonton/Administrative-Clerk_R189849?utm_source=zapply) |
 | **Starbucks** | coffeehouse consultant, Regional Grocery - North America Licensed Coffeehouses (remote based -... | 5160 Yonge Street Suite 1700 +1... | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082538765?utm_source=zapply) |
 | **Wealthsimple** | Weekend Agent, Client Experience (40hr/week) | Remote | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/wealthsimple/dcf383ab-79d2-4ad6-a91f-9b58ef72ee6c?utm_source=zapply) |
