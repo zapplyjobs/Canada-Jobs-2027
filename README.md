@@ -74,7 +74,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Google** | Technical Solutions Consulting, Google Cloud, Billing Support | Canada | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/124382586074997446?utm_source=zapply) |
 | **Google** | Technical Solutions Development Manager, Workspace, Google Cloud | Canada | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/102772753404175046?utm_source=zapply) |
 | **Tailscale** | Software Engineer, Privileged Access Management and Proxies | Canada | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766339005?utm_source=zapply) |
-| **Tailscale** | Software Engineer, Backend | Canada | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766345005?utm_source=zapply) |
+| **Tailscale** | Software Engineer, Backend | Canada | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766345005?utm_source=zapply) |
 | **BeyondTrust** | Security Researcher | United States | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8507063?utm_source=zapply) |
 | **Affirm** | Software Engineer I | Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/affirm/jobs/8234910003?utm_source=zapply) |
 | **State Street** | Full Stack Software Engineer, Officer | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Toronto-Ontario/Full-Stack-Software-Engineer--Officer_R-792060?utm_source=zapply) |
@@ -264,8 +264,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | (CAN) OMNI Customer Fulfillment Associate (Part Time : Temporary) | London, ON | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/London-ON/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate--Part-Time---Temporary-_R-2745734?utm_source=zapply) |
-| **Walmart** | (CAN) Préposé au traitement des commandes OMNI | Riviere-Du-Loup, QC | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Riviere-Du-Loup-QC/XMLNAME--CAN--Prpos-au-traitement-des-commandes-OMNI_R-2745711?utm_source=zapply) |
+| **Walmart** | (CAN) OMNI Customer Fulfillment Associate (Part Time : Temporary) | London, ON | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/London-ON/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate--Part-Time---Temporary-_R-2745734?utm_source=zapply) |
+| **Walmart** | (CAN) Préposé au traitement des commandes OMNI | Riviere-Du-Loup, QC | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Riviere-Du-Loup-QC/XMLNAME--CAN--Prpos-au-traitement-des-commandes-OMNI_R-2745711?utm_source=zapply) |
 | **Walmart** | (CAN) Dairy Frozen Associate | Kamloops, BC | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Dairy-Frozen-Associate_R-2745750?utm_source=zapply) |
 | **Airbnb** | Spécialiste du soutien, Réponse réglementaire | Montreal, QC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510955?gh_jid=8510955&utm_source=zapply) |
 | **Airbnb** | Superviseur(e), Réponse réglementaire | Montreal, QC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510573?gh_jid=8510573&utm_source=zapply) |
@@ -375,7 +375,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Caterpillar** | Human Resources Operations Specalist | Tullamarine | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Tullamarine-Victoria/Human-Resources-Operations-Specalist_R0000407864?utm_source=zapply) |
+| **Caterpillar** | Human Resources Operations Specalist | Tullamarine | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Tullamarine-Victoria/Human-Resources-Operations-Specalist_R0000407864?utm_source=zapply) |
 | **Hitachi** | Associate Project Support | Toronto | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Associate-Project-Support_R0151175?utm_source=zapply) |
 | **Airbnb** | Support Specialist, Regulatory Response | Montreal, QC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510957?gh_jid=8510957&utm_source=zapply) |
 | **Fortinet** | Infrastructure Operations Engineer | Burnaby, BC | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25498?utm_source=zapply) |
@@ -485,10 +485,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | (CAN) Overnight Associate | Thompson, MB | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--Overnight-Associate_R-2745723?utm_source=zapply) |
-| **Walmart** | (CAN) Stockperson/Cartpusher | Thompson, MB | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--Stockperson-Cartpusher_R-2745716?utm_source=zapply) |
-| **Walmart** | (CAN) Associé, boulangerie | Val-D'Or, QC | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Val-DOr-QC/XMLNAME--CAN--Associ--boulangerie_R-2745670?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Walmart** | (CAN) Overnight Associate | Thompson, MB | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--Overnight-Associate_R-2745723?utm_source=zapply) |
+| **Walmart** | (CAN) Stockperson/Cartpusher | Thompson, MB | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--Stockperson-Cartpusher_R-2745716?utm_source=zapply) |
+| **Walmart** | (CAN) Associé, boulangerie | Val-D'Or, QC | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Val-DOr-QC/XMLNAME--CAN--Associ--boulangerie_R-2745670?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Hitachi** | Project Coordinator | Toronto | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Project-Coordinator_R0151653?utm_source=zapply) |
 | **JLL** | Marketing Coordinator | Calgary, AB | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Calgary-AB/Marketing-Coordinator_REQ556604?utm_source=zapply) |
 | **Amazon** | Software Development Engineer, AWS Resilience Incident Prevention | Vancouver, BC | 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10627200/software-development-engineer-aws-resilience-incident-prevention?utm_source=zapply) |
