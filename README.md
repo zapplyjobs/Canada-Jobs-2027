@@ -78,7 +78,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Tailscale** | Software Engineer, Privileged Access Management and Proxies | Canada | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766339005?utm_source=zapply) |
 | **Tailscale** | Software Engineer, Backend | Canada | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766345005?utm_source=zapply) |
 | **BeyondTrust** | Security Researcher | United States | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8507063?utm_source=zapply) |
-| **Affirm** | Software Engineer I | Canada | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/affirm/jobs/8234910003?utm_source=zapply) |
+| **Affirm** | Software Engineer I | Canada | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/affirm/jobs/8234910003?utm_source=zapply) |
 | **State Street** | Full Stack Software Engineer, Officer | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Toronto-Ontario/Full-Stack-Software-Engineer--Officer_R-792060?utm_source=zapply) |
 | **Zebra** | Développeur de logiciels, professionnel II/ Software Engineer, Professional II | Montreal | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-II--Software-Engineer--Professional-II_JR103344?utm_source=zapply) |
 | **TD Bank** | Software Engineer III – Enterprise Metadata Platforms & Integration | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-III---Enterprise-Metadata-Platforms---Integration_R_1528665-1?utm_source=zapply) |
@@ -264,9 +264,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | (CAN) Dairy Frozen Associate | Kamloops, BC | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Dairy-Frozen-Associate_R-2745750?utm_source=zapply) |
-| **Walmart** | (CAN) Dairy Frozen Associate | Kamloops, BC | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Dairy-Frozen-Associate_R-2745751?utm_source=zapply) |
-| **Walmart** | (CAN) OMNI Customer Fulfillment Associate PT | Drumheller, AB | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Drumheller-AB/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate-PT_R-2745699?utm_source=zapply) |
+| **Walmart** | (CAN) Dairy Frozen Associate | Kamloops, BC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Dairy-Frozen-Associate_R-2745750?utm_source=zapply) |
+| **Walmart** | (CAN) Dairy Frozen Associate | Kamloops, BC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Dairy-Frozen-Associate_R-2745751?utm_source=zapply) |
+| **Walmart** | (CAN) OMNI Customer Fulfillment Associate PT | Drumheller, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Drumheller-AB/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate-PT_R-2745699?utm_source=zapply) |
 | **CIBC** | Product Owner, Money-In Retention and  Campaign Execution | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Product-Owner--Money-In-Retention-and--Campaign-Execution_2626533?utm_source=zapply) |
 | **Airbnb** | Spécialiste du soutien, Réponse réglementaire | Montreal, QC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510955?gh_jid=8510955&utm_source=zapply) |
 | **Airbnb** | Superviseur(e), Réponse réglementaire | Montreal, QC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510573?gh_jid=8510573&utm_source=zapply) |
@@ -375,7 +375,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Caterpillar** | Human Resources Operations Specalist | Tullamarine | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Tullamarine-Victoria/Human-Resources-Operations-Specalist_R0000407864?utm_source=zapply) |
+| **Caterpillar** | Human Resources Operations Specalist | Tullamarine | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Tullamarine-Victoria/Human-Resources-Operations-Specalist_R0000407864?utm_source=zapply) |
 | **Hitachi** | Associate Project Support | Toronto | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Associate-Project-Support_R0151175?utm_source=zapply) |
 | **Airbnb** | Support Specialist, Regulatory Response | Montreal, QC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510957?gh_jid=8510957&utm_source=zapply) |
 | **Fortinet** | Infrastructure Operations Engineer | Burnaby, BC | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25498?utm_source=zapply) |
@@ -485,10 +485,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Walmart** | (CAN) General Merchandise Associate PT | Drumheller, AB | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Drumheller-AB/XMLNAME--CAN--General-Merchandise-Associate-PT_R-2745701?utm_source=zapply) |
-| **Walmart** | (CAN) Grocery Associate | Kamloops, BC | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Grocery-Associate_R-2745753?utm_source=zapply) |
-| **Walmart** | (CAN) Grocery Associate | Kamloops, BC | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Grocery-Associate_R-2745754?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Walmart** | (CAN) General Merchandise Associate PT | Drumheller, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Drumheller-AB/XMLNAME--CAN--General-Merchandise-Associate-PT_R-2745701?utm_source=zapply) |
+| **Walmart** | (CAN) Grocery Associate | Kamloops, BC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Grocery-Associate_R-2745753?utm_source=zapply) |
+| **Walmart** | (CAN) Grocery Associate | Kamloops, BC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Grocery-Associate_R-2745754?utm_source=zapply) |
 | **CIBC** | Universal Banker I | Milton, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Milton-ON/Universal-Banker-I_2624131?utm_source=zapply) |
 | **CIBC** | Client Associate (RR licensed) Wood Gundy | Mississauga, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Mississauga-ON/Client-Associate--RR-licensed--Wood-Gundy_2625206?utm_source=zapply) |
 | **CIBC** | Administrative Assistant-Bilingual | Québec City, QC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Qubec-City-QC/Administrative-Assistant-Bilingual_2622988?utm_source=zapply) |
