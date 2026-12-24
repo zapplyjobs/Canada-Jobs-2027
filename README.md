@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Parsons** | OT Cybersecurity Consultant | BC, CA | First seen 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---BC-Burnaby/OT-Cybersecurity-Consultant_R184413?utm_source=zapply) |
+| **Parsons** | OT Cybersecurity Consultant | BC, CA | First seen 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---BC-Burnaby/OT-Cybersecurity-Consultant_R184413?utm_source=zapply) |
 | **D2L** | Software Developer | Kitchener | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.d2l.com/careers/jobs/?job_id=260466&gh_jid=260466&utm_source=zapply) |
 | **Agility PR Solutions** | Intermediate Frontend Software Developer | Ottawa | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/2a8101a9-c490-42e7-9299-8b42017d05ae?utm_source=zapply) |
 | **Agility PR Solutions** | Junior Software Developer (Content Integration & Data Pipelines) | Ottawa | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/c8659284-b825-4008-8ddb-8b98d6368989?utm_source=zapply) |
@@ -176,8 +176,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Parsons** | Electrical Engineer | AB, CA | First seen 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---AB-Edmonton/Electrical-Engineer_R183466?utm_source=zapply) |
-| **Parsons** | Traction Power Systems Coordinator | AB, CA | First seen 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---AB-Edmonton/Traction-Power-Systems-Coordinator_R184249?utm_source=zapply) |
+| **Parsons** | Electrical Engineer | AB, CA | First seen 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---AB-Edmonton/Electrical-Engineer_R183466?utm_source=zapply) |
+| **Parsons** | Traction Power Systems Coordinator | AB, CA | First seen 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---AB-Edmonton/Traction-Power-Systems-Coordinator_R184249?utm_source=zapply) |
 | **Intel** | High Speed SerDes Design Validation PEY | Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102?utm_source=zapply) |
 | **Thales** | Ingénieur FPGA / FPGA Designer | Montreal | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Montreal/Sr-FPGA-Programmer----Test-et-Vrification-DO-254_R0344450?utm_source=zapply) |
 | **Stantec** | Electrical Engineer | Toronto, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009523?utm_source=zapply) |
@@ -267,7 +267,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Parsons** | Human Factors Specialist – Rail & Transit Systems | BC, CA | First seen 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---BC-Burnaby/Human-Factors-Specialist---Rail---Transit-Systems_R182265?utm_source=zapply) |
+| **Parsons** | Human Factors Specialist – Rail & Transit Systems | BC, CA | First seen 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---BC-Burnaby/Human-Factors-Specialist---Rail---Transit-Systems_R182265?utm_source=zapply) |
 | **Walmart** | OMNI Customer Fulfillment Associate | Brandon, MB | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Brandon-MB/OMNI-Customer-Fulfillment-Associate_R-2746450?utm_source=zapply) |
 | **BMO** | Manager, Data & AI Governance Solutions | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Manager--Data---AI-Governance-Solutions_R260032064-1?utm_source=zapply) |
 | **Baxter International** | Supply Chain Coordinator - Day shift (Monday to Friday 8:00-16:00) | Mississauga | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Supply-Chain-Coordinator---Day-shift--Monday-to-Friday-8-00-16-00-_JR-211845-1?utm_source=zapply) |
@@ -485,8 +485,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Parsons** | Directeur (trice) Environnement – Province du Québec | QC, CA | First seen 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---QC-Montreal/Directeur--trice--en-Environnement---Province-de-Qubec_R181155?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Parsons** | Directeur (trice) Environnement – Province du Québec | QC, CA | First seen 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---QC-Montreal/Directeur--trice--en-Environnement---Province-de-Qubec_R181155?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Google** | Student Researcher, PhD, Winter-Summer 2027 | Canada | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/141525012002546374?utm_source=zapply) |
 | **Google** | Student Researcher, BS/MS, Winter-Summer 2027 | Canada | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/104405499448828614?utm_source=zapply) |
 | **Google** | Student Researcher, PhD, Winter-Summer 2027 | Canada | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/75043041429070534?utm_source=zapply) |
@@ -519,7 +519,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ecolab** | Lab Technician, Electrician | Calgary | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ecolab.com/global/en/job/R00311938/Lab-Technician-Electrician?utm_source=zapply) |
 | **Eaton** | Product Engineering Specialist | Edmonton | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240816825?utm_source=zapply) |
 | **Lightspeed** | Architecte, Systèmes Financiers (NetSuite) | Montreal, QC | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/9cd5ae85-5884-4957-bf98-8425c30eed78?utm_source=zapply) |
-| **Blue J** | Financial Accountant (AR) | Toronto | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.gem.com/blue-j/am9icG9zdDrDvgmWD9rmyTx5VGeypRRq?utm_source=zapply) |
+| **Blue J** | Financial Accountant (AR) | Toronto | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.gem.com/blue-j/am9icG9zdDrDvgmWD9rmyTx5VGeypRRq?utm_source=zapply) |
 | **Benevity** | Project Manager | Calgary, AB +2 more | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/d3a24eba-0952-4100-991f-c7a17fa23711?utm_source=zapply) |
 | **Horizon3.ai** | Mid-Enterprise Account Executive, Toronto | Remote | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/horizon3ai/b6e245ff-09ec-4b61-bf01-5c7df28ccbce?utm_source=zapply) |
 | **MongoDB** | Associate Technical Services Engineer | Vancouver | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.mongodb.com/careers/job/?gh_jid=8474124&utm_source=zapply) |
