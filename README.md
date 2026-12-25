@@ -479,7 +479,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **BMO** | Administration Associate, Wealth Management, Nesbitt Burns | VILLE DE QUEBEC, QC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/VILLE-DE-QUEBEC-QC-CAN/Associ-e--administratif-ive---gestion-de-patrimoine--Nesbitt-Burns_R260027354?utm_source=zapply) |
 | **BMO** | Business Development Specialist (Inside Sales), BMO Insurance | MONTREAL, QC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Business-Development-Specialist--Inside-Sales---BMO-Insurance_R260026169?utm_source=zapply) |
 | **BMO** | Banking Officer, Banking Client Service Team (BCST), Private Banking | Laval, QC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Laval-QC-CAN/Agent-e--bancaire--Service--la-clientle-des-Services-bancaires--Banque-prive_R260011712?utm_source=zapply) |
