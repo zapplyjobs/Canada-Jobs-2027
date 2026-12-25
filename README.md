@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-3070-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-3067-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-377-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-258-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -314,11 +314,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Stantec** | Cheffe / Chef d'équipe, Traitement des eaux (eaux usées, potable et procédés) | Montreal, QC | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009475?utm_source=zapply) |
 | **Stantec** | Stagiaire, Collégial, Structure ou Architecture | Val-D'Or, QC | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009478?utm_source=zapply) |
 | **IEM** | Maintenance Technician | Surrey, BC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4562164009?utm_source=zapply) |
-| **IEM** | Maintenance Technician (Night Shift) | Surrey, BC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4562105009?utm_source=zapply) |
+| **IEM** | Maintenance Technician (Night Shift) | Surrey, BC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4562105009?utm_source=zapply) |
+| **Medtronic** | Regulatory Affairs Specialist (1 year contract) | Brampton | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Brampton-Ontario-Canada/Regulatory-Affairs-Specialist--1-year-contract-_R73616-1?utm_source=zapply) |
 | **Parsons** | Signaling Engineer - Rail & Transit | AB, CA | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---AB-Edmonton/Signaling-Engineer---Rail---Transit_R189847?utm_source=zapply) |
 | **Baxter International** | Customer Supply Chain Specialist | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Customer-Supply-Chain-Specialist_JR-214708-1?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate, 21h/week - Saint-Bruno | Saint-Bruno, QC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Saint-Bruno-QC/Client-Engagement-Associate--21h-week---Saint-Bruno_2624410?utm_source=zapply) |
-| **Medtronic** | Regulatory Affairs Specialist (1 year contract) | Brampton | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Brampton-Ontario-Canada/Regulatory-Affairs-Specialist--1-year-contract-_R73616-1?utm_source=zapply) |
 | **Starbucks** | barista - Store# 25594, CHAMPLAIN & COLLEGE | 361 Champlain | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082633138?utm_source=zapply) |
 | **Autodesk** | Manager, Campaign Marketing and Content Strategy | AMER - Canada - Quebec - Montreal | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155200778?utm_source=zapply) |
 | **WSP** | Intermediate Professional, Environmental Air Quality | Calgary, AB | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101365?utm_source=zapply) |
@@ -375,8 +375,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Geotab** | Technical Support Specialist - Bilingual Spanish | Oakville +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514009008?utm_source=zapply) |
 | **Astreya** | Premier Technical Support Engineer | Manitoba | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/Manitoba-Canada/Premier-Technical-Support-Engineer_R0019079?utm_source=zapply) |
+| **Geotab** | Technical Support Specialist - Bilingual Spanish | Oakville +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514009008?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual French | Oakville +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514027008?utm_source=zapply) |
 | **Air Liquide** | Digital Operations Coordinator | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906?utm_source=zapply) |
 | **D-Wave Quantum** | Manager, Service Operations \[547\] | Burnaby | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/d-wave-quantum/jobs/90f1bbe7-526d-4ae8-973c-e12b0e3df002?utm_source=zapply) |
@@ -485,10 +485,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UPS** | Warehouse Worker - Evening Shift | CALEDON | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045616EXTERNALENGLOBAL/Warehouse-Worker-Evening-Shift?utm_source=zapply) |
 | **TJX** | Assistant Store Manager HomeSense - Corbett Centre | Fredericton | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182284/Assistant-Store-Manager-HomeSense-Corbett-Centre?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Early Morning | WINDSOR | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046568EXTERNALENGLOBAL/Warehouse-Worker-Early-Morning?utm_source=zapply) |
-| **Benevity** | Project Manager | Calgary, AB +1 more | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/bd7f4bca-bb2d-4aea-9db6-92097b3f06cd?utm_source=zapply) |
+| **Benevity** | Project Manager | Calgary, AB +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/bd7f4bca-bb2d-4aea-9db6-92097b3f06cd?utm_source=zapply) |
 | **Magna** | Set Up Machinist | Concord, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Concord-Ontario-CA/Set-Up-Machinist_R00274631?utm_source=zapply) |
-| **Canadian Tire** | Executive Assistant | Toronto, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Executive-Assistant_JR169839?utm_source=zapply) |
 | **Arrow Electronics** | Solutions Architect Manager | Bc, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-BC-British-Columbia-Canada-Remote-Employees/Solutions-Architect-Manager_R250592?utm_source=zapply) |
+| **Canadian Tire** | Executive Assistant | Toronto, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Executive-Assistant_JR169839?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Bilingual Site Contract Specialist | Montreal | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Montreal-Canada/Bilingual-Site-Contract-Specialist_R-01372401?utm_source=zapply) |
 | **Johnson Controls** | Plumber Apprentice 2nd | Nisku-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-2nd_WD30283158?utm_source=zapply) |
 | **Johnson Controls** | Plumber Apprentice 3rd - 4th (Rotating Day Shift) | Nisku-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-3rd--Rotating-Day-Shift-_WD30283159?utm_source=zapply) |
@@ -536,10 +536,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GitLab** | Enterprise Account Executive, Canada | Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/gitlab/jobs/8993033002?utm_source=zapply) |
 | **Lucid Motors** | Service Advisor | Concord, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5334619007?gh_jid=5334619007&utm_source=zapply) |
 | **Apple** | CA-Manager | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200638649/ca-manager?utm_source=zapply) |
+| **Magna** | Controls / PLC Technician | St. Thomas – Formet, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/St-Thomas--Formet-Ontario-CA/Controls---PLC-Technician_R00272868?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Night shift, entry level) | Canada - Edmonton, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Night-Shift_REQ36600?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Evening shift, entry level) | Canada - Edmonton, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Evening-Shift_REQ36602?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Weekend day shift, entry level) | Canada - Edmonton, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---WKND-Day-Shift_REQ36596?utm_source=zapply) |
-| **Magna** | Controls / PLC Technician | St. Thomas – Formet, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/St-Thomas--Formet-Ontario-CA/Controls---PLC-Technician_R00272868?utm_source=zapply) |
 | **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **Marvell** | Package Development, Signal Integrity and Power Integrity Engineer | Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Package-Development--Signal-Integrity-and-Power-Integrity-Engineer_2605452?utm_source=zapply) |
 | **Boeing** | Data Engineer | CAN Richmond Canada +1 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---Richmond-Canada/Data-Engineer_JR2026532607-1?utm_source=zapply) |
@@ -662,7 +662,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3070 current opportunities from 258 companies**
+**🎯 3067 current opportunities from 258 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
