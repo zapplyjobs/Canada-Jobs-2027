@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2726-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-315-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2728-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-316-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-256-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -279,6 +279,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CIBC** | Client Engagement Associate, 15h/week - Saint-Jérôme | Saint-Jérôme, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Saint-Jrme-QC/Client-Engagement-Associate--15h-week---Saint-Jrme_2623232?utm_source=zapply) |
 | **Amgen** | Gestionnaire de développement de comptes, Maladies rares – Québec | QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Quebec/Gestionnaire-de-dveloppement-de-comptes--Maladies-rares---Qubec_R-265286-1?utm_source=zapply) |
 | **Johnson & Johnson** | Deliver Americas Partner Management Supervisor, MedTech Supply Chain | Markham | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Markham-Ontario-Canada/Deliver-Americas-Partner-Management-Supervisor--MedTech-Supply-Chain_R-117709?utm_source=zapply) |
+| **UPS** | Licensed Maintenance Mechanic | SURREY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047237EXTERNALENGLOBAL/Licensed-Maintenance-Mechanic?utm_source=zapply) |
 | **Cohere** | Senior Associate, Corporate Affairs Events | Toronto, ON +3 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/0ec580d5-8964-4b45-a3a9-56e55d294034?utm_source=zapply) |
 | **Red Bull** | Sales Trainee - Contract | Kamloops, BC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000168783623?utm_source=zapply) |
 | **Boeing** | Aircraft Mechanic AME M2 (C-17) | CAN CFB Trenton Canada +7 more | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---CFB-Trenton-Canada/Aircraft-Mechanic-AME-M2--C-17-_JR2026526766-1?utm_source=zapply) |
@@ -359,7 +360,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Proofpoint** | AI Integration Intern | Toronto | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Toronto-Canada/AI-Integration-Intern_R15131?utm_source=zapply) |
 | **HPE** | Software Development Intern, AI-Assisted Development (Summer 2027)  /  Stagiaire en... | St. Laurent | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1?utm_source=zapply) |
 | **Alo Yoga** | Asset Protection Specialist, Retail - Yorkdale | Yorkdale Shopping Centre, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/aloyoga/jobs/6285858004?gh_jid=6285858004&utm_source=zapply) |
-| **Arch Capital Group** | Claims Intern | Toronto, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://archgroup.wd1.myworkdayjobs.com/careers/job/Toronto-ON-Canada/Claims-Intern_R26_1096?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -466,10 +466,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | (CAN) Stock Unloader Associate | Kamloops, BC | 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Stock-Unloader-Associate_R-2746851?utm_source=zapply) |
-| **Walmart** | (CAN) Stock Unloader Associate | Kamloops, BC | 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Stock-Unloader-Associate_R-2746852?utm_source=zapply) |
-| **Walmart** | (CAN) General Merchandise Associate | Thompson, MB | 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--General-Merchandise-Associate_R-2746840?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Walmart** | (CAN) Stock Unloader Associate | Kamloops, BC | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Stock-Unloader-Associate_R-2746851?utm_source=zapply) |
+| **Walmart** | (CAN) Stock Unloader Associate | Kamloops, BC | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Stock-Unloader-Associate_R-2746852?utm_source=zapply) |
+| **Walmart** | (CAN) General Merchandise Associate | Thompson, MB | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--General-Merchandise-Associate_R-2746840?utm_source=zapply) |
 | **Sanofi** | R&D Vaccines Quality manager | Toronto | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/r-and-d-vaccines-quality-manager/2649/48094286848?utm_source=zapply) |
 | **Thornton Tomasetti** | Structural Renewal Project Engineer | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Toronto-Canada/Structural-Renewal-Project-Engineer_R7746?utm_source=zapply) |
 | **Arrow Electronics** | Solutions Architect Manager | Bc, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-BC-British-Columbia-Canada-Remote-Employees/Solutions-Architect-Manager_R250592?utm_source=zapply) |
@@ -485,6 +485,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BMO** | Financial Planner | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Financial-Planner_R260033931?utm_source=zapply) |
 | **Magna** | Set Up Machinist | Concord, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Concord-Ontario-CA/Set-Up-Machinist_R00274631?utm_source=zapply) |
 | **Manulife** | PAD & Payroll Specialist | Waterloo Ontario +3 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Spcialiste--prlvements-prautoriss-et-paie_JR26121222?utm_source=zapply) |
+| **UPS** | Warehouse Worker - Early Morning | WINDSOR | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046568EXTERNALENGLOBAL/Warehouse-Worker-Early-Morning?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Day Shift | CALEDON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045615EXTERNALENGLOBAL/Warehouse-Worker-Day-Shift?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate (Cantonese and/or Mandarin Language Skills an Asset) | Markham | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Markham-Ontario/Customer-Experience-Associate_R_1529240-1?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate - Fixed term contract | Winnipeg | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate---Fixed-term-contract_R_1528320?utm_source=zapply) |
@@ -565,7 +566,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Carrier Global** | Directeur(trice) de succursale   Montréal, QC | LOC13059 625 | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carrier.wd5.myworkdayjobs.com/jobs/job/LOC13059-625-629-Mccaffrey-Street-Ville-Saint-Laurent-QC-H4T-1N3-Canada/Directeur-de-succursale_30223415?utm_source=zapply) |
 | **Carrier Global** | Technicien(ne) Frigoriste | LOC13059 625 | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carrier.wd5.myworkdayjobs.com/jobs/job/LOC13059-625-629-Mccaffrey-Street-Ville-Saint-Laurent-QC-H4T-1N3-Canada/Technicien-ne--Frigoriste_30215754-1?utm_source=zapply) |
 | **SS&C Technologies** | Associate, Investor Services - AEOI | Mississauga | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Mississauga-Canada/Associate--Investor-Services---AEOI_R44092?utm_source=zapply) |
-| **Mastercard** | Managing Consultant, Advisors & Consulting Services, Client Advisory - Commercial/B2B Payments | Toronto Canada +1 more | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada/Managing-Consultant--Advisors---Consulting-Services--Client-Advisory---Commercial-B2B-Payments_R-295743?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -652,7 +652,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2726 current opportunities from 256 companies**
+**🎯 2728 current opportunities from 256 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
