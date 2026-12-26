@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2754-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-320-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2750-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-317-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-256-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -294,10 +294,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Vertex Pharmaceuticals** | Pain Territory Account Manager Laval, Laurentides, Gatineau | Toronto, ON | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Toronto-ON-Canada/Pain-Territory-Account-Manager-Laval--Laurentides--Gatineau_REQ-30349?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Pain Territory Account Manager- Southern Alberta & Saskatchewan | Toronto, ON | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Toronto-ON-Canada/Pain-Territory-Account-Manager--Southern-Alberta---Saskatchewan_REQ-30348?utm_source=zapply) |
 | **Lightspeed** | Directeur·trice des partenariats stratégiques de paiements | Montreal, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/52a0fa7c-c37a-4eb4-b900-195599f9bff1?utm_source=zapply) |
+| **JLL** | Assistant Maintenance Manager | Calgary, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Calgary-AB/Assistant-Maintenance-Manager_REQ555287?utm_source=zapply) |
 | **Moderna** | Intern, Regulatory Affairs | Toronto - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Regulatory-Affairs_R19946?utm_source=zapply) |
 | **Boeing** | Aircraft Avionic Technician (C-17) | CAN - CFB Trenton | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---CFB-Trenton-Canada/Aircraft-Avionic-Technician--C-17-_JR2026532574?utm_source=zapply) |
 | **CIBC** | Product Owner, Money-In Retention and  Campaign Execution | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Product-Owner--Money-In-Retention-and--Campaign-Execution_2626533?utm_source=zapply) |
-| **JLL** | Assistant Maintenance Manager | Calgary, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Calgary-AB/Assistant-Maintenance-Manager_REQ555287?utm_source=zapply) |
 | **BMO** | AI Infrastructure & Applied AI Engineer | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/AI-Infrastructure---Applied-AI-Engineer_R260033708?utm_source=zapply) |
 | **Carrier Global** | Gestionnaire de comptes - Automatisation du bâtiment | LOC13127 3493 Rue Ashby, QC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carrier.wd5.myworkdayjobs.com/jobs/job/LOC13127-3493-Rue-Ashby-Saint-Laurent-QC-H4R-2K3-Canada/Gestionnaire-de-comptes---Automatisation-du-btiment_30214312-1?utm_source=zapply) |
 | **RTX** | ILS Specialist (Reliability & Maintainability Engineer) | Ab, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-AB-CALGARY-111--919-72nd-Ave-NE--72ND-AVE-Ste-A/Integrated-Logistics-Support-Specialist_01834338?utm_source=zapply) |
@@ -396,7 +396,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **WSP** | Manager, Equipment Operations & Logistics | Richmond Hill, ON | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97590?utm_source=zapply) |
 | **DRW** | Junior Infrastructure Support Technician | Montreal | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/drweng/jobs/8506824?utm_source=zapply) |
 | **John Deere** | Legal and Compliance Support Associate | Off-Site | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://johndeere.eightfold.ai/careers/job/137485169918?utm_source=zapply) |
-| **CIBC** | Consultant, Production Application Support | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Production-Application-Support_2623414-1?utm_source=zapply) |
+| **CIBC** | Consultant, Production Application Support | Toronto, ON | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Production-Application-Support_2623414-1?utm_source=zapply) |
 | **TD Bank** | Bilingual Insurance Operations Officer (ENG / FR) | Saint John | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Saint-John-New-Brunswick/Bilingual-Insurance-Operations-Officer--ENG---FR-_R_1524294?utm_source=zapply) |
 | **TD Bank** | Business Operations Support Representative III | Edmonton | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Edmonton-Alberta/Business-Operations-Support-Representative-III_R_1528474?utm_source=zapply) |
 | **Mastercard** | Manager, Advertiser Operations - Mastercard Commerce Media | Toronto | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada/Manager--Advertiser-Operations---Mastercard-Commerce-Media_R-296011?utm_source=zapply) |
@@ -466,9 +466,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Walmart** | (CAN) General Merchandise Associate | Thompson, MB | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--General-Merchandise-Associate_R-2746840?utm_source=zapply) |
-| **Walmart** | (CAN) Deli Bakery Team Associate | St. Albert, AB | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/St-Albert-AB/XMLNAME--CAN--Deli-Bakery-Team-Associate_R-2746864?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Walmart** | (CAN) General Merchandise Associate | Thompson, MB | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--General-Merchandise-Associate_R-2746840?utm_source=zapply) |
+| **Walmart** | (CAN) Deli Bakery Team Associate | St. Albert, AB | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/St-Albert-AB/XMLNAME--CAN--Deli-Bakery-Team-Associate_R-2746864?utm_source=zapply) |
 | **Sanofi** | R&D Vaccines Quality manager | Toronto | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/r-and-d-vaccines-quality-manager/2649/48094286848?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT-2 | (USA) WA VANCOUVER 02550 WM SUPER | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-VANCOUVER-02550-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT-2_R-2701660?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate | White Rock, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/White-Rock-BC/Client-Engagement-Associate_2626924?utm_source=zapply) |
@@ -476,7 +476,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UPS** | Warehouse Worker - Day Shift | CALEDON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045615EXTERNALENGLOBAL/Warehouse-Worker-Day-Shift?utm_source=zapply) |
 | **Benevity** | Project Manager | Calgary, AB +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/bd7f4bca-bb2d-4aea-9db6-92097b3f06cd?utm_source=zapply) |
 | **Benevity** | Implementation Consultant | Calgary, AB +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/d81c9a4f-9968-4123-970e-ad8c09b0be49?utm_source=zapply) |
-| **Google** | Data Center Technician | Canada | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/127306925153886918?utm_source=zapply) |
+| **Google** | Data Center Technician | Canada | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/127306925153886918?utm_source=zapply) |
 | **CIBC** | Universal Banker I | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Universal-Banker-I_2626073?utm_source=zapply) |
 | **CIBC** | Client Associate | Calgary, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Calgary-AB/Client-Associate_2623774-1?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate (Cantonese and/or Mandarin Language Skills an Asset) | Markham | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Markham-Ontario/Customer-Experience-Associate_R_1529240-1?utm_source=zapply) |
@@ -530,6 +530,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Pinterest** | Client Partner II | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8510415&utm_source=zapply) |
 | **Eurofins** | Warehouse/Laboratory Associate - Eurofins CDMO Alphora, Inc. | Mississauga, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000168767784?utm_source=zapply) |
 | **Sopra Steria** | Safety AV Engineer \[26203\] | Montréal, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168760202?utm_source=zapply) |
+| **JLL** | Mech and Robotics Tech | Acheson, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Acheson-AB/Mech-and-Robotics-Tech_REQ552130-1?utm_source=zapply) |
 | **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **Marvell** | Package Development, Signal Integrity and Power Integrity Engineer | Ottawa | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Package-Development--Signal-Integrity-and-Power-Integrity-Engineer_2605452?utm_source=zapply) |
 | **Nike** | Department Manager-Nike Premium Outlet Collection | Edmonton | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Edmonton-Alberta/Department-Manager-Nike-Premium-Outlet-Collection_R-97237?utm_source=zapply) |
@@ -552,7 +553,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Magna** | Controls / PLC Technician | St. Thomas – Formet, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/St-Thomas--Formet-Ontario-CA/Controls---PLC-Technician_R00272868?utm_source=zapply) |
 | **Manulife** | Sales Enablement Specialist- Guaranteed Wealth Solutions | CAN | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-British-Columbia-Vancouver-1095-West-Pender-Street-Suite-1920/Sales-Enablement-Specialist--Guaranteed-Wealth-Solutions_JR26120577-1?utm_source=zapply) |
 | **Intel** | High Speed SerDes Analog Physical Design Layout PEY | Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101?utm_source=zapply) |
-| **JLL** | Mech and Robotics Tech | Acheson, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Acheson-AB/Mech-and-Robotics-Tech_REQ552130-1?utm_source=zapply) |
 | **Hitachi** | Project Coordinator | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Project-Coordinator_R0151653?utm_source=zapply) |
 | **Citi** | Cards Client Executive (Cards CE) Canada - C13 - TORONTO | Toronto - Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Toronto---Canada/Cards-Client-Executive--Cards-CE--Canada---C13---TORONTO_261017293?utm_source=zapply) |
 | **Amazon** | Software Development Engineer, AWS Resilience Incident Prevention | Vancouver, BC | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10627200/software-development-engineer-aws-resilience-incident-prevention?utm_source=zapply) |
@@ -652,7 +652,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2754 current opportunities from 256 companies**
+**🎯 2750 current opportunities from 256 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
