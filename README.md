@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2728-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2727-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-316-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-256-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -467,9 +467,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Apple** | CA - Specialist | Canada | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Walmart** | (CAN) Stock Unloader Associate | Kamloops, BC | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Stock-Unloader-Associate_R-2746851?utm_source=zapply) |
-| **Walmart** | (CAN) Stock Unloader Associate | Kamloops, BC | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Stock-Unloader-Associate_R-2746852?utm_source=zapply) |
-| **Walmart** | (CAN) General Merchandise Associate | Thompson, MB | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--General-Merchandise-Associate_R-2746840?utm_source=zapply) |
+| **Walmart** | (CAN) General Merchandise Associate | Thompson, MB | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--General-Merchandise-Associate_R-2746840?utm_source=zapply) |
+| **Walmart** | (CAN) Deli Bakery Team Associate | St. Albert, AB | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/St-Albert-AB/XMLNAME--CAN--Deli-Bakery-Team-Associate_R-2746864?utm_source=zapply) |
+| **Walmart** | (CAN) Overnight Associate | Surrey, BC | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Surrey-BC/XMLNAME--CAN--Overnight-Associate_R-2738257?utm_source=zapply) |
 | **Sanofi** | R&D Vaccines Quality manager | Toronto | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/r-and-d-vaccines-quality-manager/2649/48094286848?utm_source=zapply) |
 | **Thornton Tomasetti** | Structural Renewal Project Engineer | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Toronto-Canada/Structural-Renewal-Project-Engineer_R7746?utm_source=zapply) |
 | **Arrow Electronics** | Solutions Architect Manager | Bc, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-BC-British-Columbia-Canada-Remote-Employees/Solutions-Architect-Manager_R250592?utm_source=zapply) |
@@ -652,7 +652,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2728 current opportunities from 256 companies**
+**🎯 2727 current opportunities from 256 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
