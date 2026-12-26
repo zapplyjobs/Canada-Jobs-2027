@@ -467,7 +467,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Walmart** | (CAN) General Merchandise Associate | Thompson, MB | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--General-Merchandise-Associate_R-2746840?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT-2 | (USA) WA VANCOUVER 02550 WM SUPER | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-VANCOUVER-02550-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT-2_R-2701660?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | (USA) WA VANCOUVER 02550 WM SUPER | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-VANCOUVER-02550-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2743002?utm_source=zapply) |
