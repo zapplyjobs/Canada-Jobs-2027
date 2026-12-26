@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2751-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-318-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2752-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-319-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-253-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -287,6 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Moderna** | Intern, Regulatory Affairs | Toronto - Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Regulatory-Affairs_R19946?utm_source=zapply) |
 | **TD Synnex** | AI Pioneer Internship Program - Summer 2027   Programme de stage Pionniers de l’IA - Été 2027 | Mississauga | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437?utm_source=zapply) |
 | **Boeing** | Aircraft Avionic Technician (C-17) | CAN - CFB Trenton | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---CFB-Trenton-Canada/Aircraft-Avionic-Technician--C-17-_JR2026532574?utm_source=zapply) |
+| **Qualcomm** | Automotive Infotainment and ADAS Hardware Applications Engineer | Markham | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446722952766?utm_source=zapply) |
 | **Stantec** | Geotechnical Engineer-in-Training (Part-time) | Edmonton, AB | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009479?utm_source=zapply) |
 | **Kent Building Supplies** | Corporate Pilot (Captain) | Saint John, NB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14036?utm_source=zapply) |
 | **CIBC** | Product Owner, Money-In Retention and  Campaign Execution | Toronto, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Product-Owner--Money-In-Retention-and--Campaign-Execution_2626533?utm_source=zapply) |
@@ -359,7 +360,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Proofpoint** | AI Integration Intern | Toronto | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Toronto-Canada/AI-Integration-Intern_R15131?utm_source=zapply) |
 | **Alo Yoga** | Asset Protection Specialist, Retail - Yorkdale | Yorkdale Shopping Centre, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/aloyoga/jobs/6285858004?gh_jid=6285858004&utm_source=zapply) |
 | **Arch Capital Group** | Claims Intern | Toronto, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://archgroup.wd1.myworkdayjobs.com/careers/job/Toronto-ON-Canada/Claims-Intern_R26_1096?utm_source=zapply) |
-| **Stripe** | Design Engineer, Design AI | / Canada | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://stripe.com/jobs/search?gh_jid=8464634&utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -467,12 +467,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Walmart** | (CAN) General Merchandise Associate | Thompson, MB | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Thompson-MB/XMLNAME--CAN--General-Merchandise-Associate_R-2746840?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT-2 | (USA) WA VANCOUVER 02550 WM SUPER | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-VANCOUVER-02550-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT-2_R-2701660?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | (USA) WA VANCOUVER 02550 WM SUPER | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-VANCOUVER-02550-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2743002?utm_source=zapply) |
-| **Magna** | Set Up Machinist | Concord, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Concord-Ontario-CA/Set-Up-Machinist_R00274631?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Bilingual Site Contract Specialist | Montreal | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Montreal-Canada/Bilingual-Site-Contract-Specialist_R-01372401?utm_source=zapply) |
+| **Magna** | Set Up Machinist | Concord, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Concord-Ontario-CA/Set-Up-Machinist_R00274631?utm_source=zapply) |
 | **Johnson Controls** | Plumber Apprentice 2nd | Nisku-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-2nd_WD30283158?utm_source=zapply) |
 | **Johnson Controls** | Plumber Apprentice 3rd - 4th (Rotating Day Shift) | Nisku-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-3rd--Rotating-Day-Shift-_WD30283159?utm_source=zapply) |
 | **Thornton Tomasetti** | Structural Renewal Project Engineer | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Toronto-Canada/Structural-Renewal-Project-Engineer_R7746?utm_source=zapply) |
@@ -503,13 +503,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Agility PR Solutions** | Manager, Software Development | Ottawa | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/29d18f6d-5c4a-4b65-9251-f4b602c9cf16?utm_source=zapply) |
 | **Agility PR Solutions** | Manager, Software Development (Content Integration & Data Pipelines) | Ottawa | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/9c7308aa-341e-443f-8792-403727485a23?utm_source=zapply) |
 | **Starbucks** | barista - Store# 17357, MILLENNIUM RIDGE | 220 Lakeland Dr | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082721613?utm_source=zapply) |
+| **Stanley Black & Decker** | Service Technician | Quebec City | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Quebec-City--Quebec-Canada/Service-Technician_REQ-1000054831?utm_source=zapply) |
+| **Stanley Black & Decker** | Trade Compliance Analyst | Mississauga | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Trade-Compliance-Analyst_REQ-1000054302?utm_source=zapply) |
+| **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Night shift, entry level) | Canada - Edmonton, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Night-Shift_REQ36600?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Evening shift, entry level) | Canada - Edmonton, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Evening-Shift_REQ36602?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Weekend day shift, entry level) | Canada - Edmonton, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---WKND-Day-Shift_REQ36596?utm_source=zapply) |
-| **Stanley Black & Decker** | Service Technician | Quebec City | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Quebec-City--Quebec-Canada/Service-Technician_REQ-1000054831?utm_source=zapply) |
-| **Stanley Black & Decker** | Trade Compliance Analyst | Mississauga | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Trade-Compliance-Analyst_REQ-1000054302?utm_source=zapply) |
 | **Magna** | Controls / PLC Technician | St. Thomas – Formet, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/St-Thomas--Formet-Ontario-CA/Controls---PLC-Technician_R00272868?utm_source=zapply) |
-| **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **Stryker** | Cash Application Coordinator | Hamilton | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Hamilton-Canada/Cash-Application-Coordinator_R576921?utm_source=zapply) |
 | **Stryker** | Sales Representative - Surgical Technologies - GTA East | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Toronto-Canada/Sales-Representative---Surgical-Technologies---GTA-East_R580259?utm_source=zapply) |
 | **Stryker** | Sales Representative - Orthopaedic Instruments - GTA East | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Toronto-Canada/Sales-Representative---Orthopaedic-Instruments---GTA-East_R580256?utm_source=zapply) |
@@ -653,7 +653,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2751 current opportunities from 253 companies**
+**🎯 2752 current opportunities from 253 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
