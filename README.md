@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2713-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2712-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-316-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-254-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -284,11 +284,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CIBC** | Client Engagement Associate, 15h/week - Saint-Jérôme | Saint-Jérôme, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Saint-Jrme-QC/Client-Engagement-Associate--15h-week---Saint-Jrme_2623232?utm_source=zapply) |
 | **Airbnb** | Spécialiste du soutien, Réponse réglementaire | Montreal, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510955?gh_jid=8510955&utm_source=zapply) |
 | **Airbnb** | Superviseur(e), Réponse réglementaire | Montreal, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510573?gh_jid=8510573&utm_source=zapply) |
-| **TD Synnex** | AI Pioneer Internship Program - Summer 2027   Programme de stage Pionniers de l’IA - Été 2027 | Mississauga | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437?utm_source=zapply) |
 | **Starbucks** | barista - Store# 04957, INDUSTRIAL & TRAIN YARDS | 100 Trainyards Drive | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082712604?utm_source=zapply) |
 | **Qualcomm** | Automotive Infotainment and ADAS Hardware Applications Engineer | Markham | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446722952766?utm_source=zapply) |
 | **Stantec** | Geotechnical Engineer-in-Training (Part-time) | Edmonton, AB | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009479?utm_source=zapply) |
 | **Kent Building Supplies** | Corporate Pilot (Captain) | Saint John, NB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14036?utm_source=zapply) |
+| **TD Synnex** | AI Pioneer Internship Program - Summer 2027   Programme de stage Pionniers de l’IA - Été 2027 | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437?utm_source=zapply) |
 | **Moderna** | Intern, Regulatory Affairs | Toronto - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Regulatory-Affairs_R19946?utm_source=zapply) |
 | **Veeva Systems** | Technical Product Manager (AI) - PromoMats - Commercial Content | Canada - Toronto | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/veeva/c43cad70-834c-4f2b-aa0a-a3949c682df2?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Pain Territory Account Manager - BC - Fraser, Interior & North | Toronto, ON | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Toronto-ON-Canada/Pain-Territory-Account-Manager---BC---Fraser--Interior---North_REQ-30347?utm_source=zapply) |
@@ -466,7 +466,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Walmart** | (CAN) Deli Bakery Team Associate | St. Albert, AB | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/St-Albert-AB/XMLNAME--CAN--Deli-Bakery-Team-Associate_R-2746864?utm_source=zapply) |
 | **Sanofi** | R&D Vaccines Quality manager | Toronto | First seen 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/r-and-d-vaccines-quality-manager/2649/48094286848?utm_source=zapply) |
 | **Stantec** | Indigenous Engagement Specialist | Burnaby, BC | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009537?utm_source=zapply) |
@@ -515,14 +515,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kent Building Supplies** | Replenishment Associate | Moncton, NB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14026?utm_source=zapply) |
 | **Thales** | Digital Compliance Manager | Montreal | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Montreal/Digital-Compliance-Manager_R0351218-2?utm_source=zapply) |
 | **Eaton** | Product Engineering Specialist | Edmonton | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240816825?utm_source=zapply) |
-| **Stryker** | Cash Application Coordinator | Hamilton | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Hamilton-Canada/Cash-Application-Coordinator_R576921?utm_source=zapply) |
-| **Stryker** | Sales Representative - Surgical Technologies - GTA East | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Toronto-Canada/Sales-Representative---Surgical-Technologies---GTA-East_R580259?utm_source=zapply) |
-| **Stryker** | Sales Representative - Orthopaedic Instruments - GTA East | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Toronto-Canada/Sales-Representative---Orthopaedic-Instruments---GTA-East_R580256?utm_source=zapply) |
+| **Intel** | High Speed SerDes Analog Physical Design Layout PEY | Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101?utm_source=zapply) |
 | **Stanley Black & Decker** | Service Technician | Quebec City | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Quebec-City--Quebec-Canada/Service-Technician_REQ-1000054831?utm_source=zapply) |
 | **Stanley Black & Decker** | Trade Compliance Analyst | Mississauga | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Trade-Compliance-Analyst_REQ-1000054302?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Night shift, entry level) | Canada - Edmonton, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Night-Shift_REQ36600?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Evening shift, entry level) | Canada - Edmonton, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Evening-Shift_REQ36602?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Weekend day shift, entry level) | Canada - Edmonton, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---WKND-Day-Shift_REQ36596?utm_source=zapply) |
+| **Stryker** | Cash Application Coordinator | Hamilton | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Hamilton-Canada/Cash-Application-Coordinator_R576921?utm_source=zapply) |
+| **Stryker** | Sales Representative - Surgical Technologies - GTA East | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Toronto-Canada/Sales-Representative---Surgical-Technologies---GTA-East_R580259?utm_source=zapply) |
+| **Stryker** | Sales Representative - Orthopaedic Instruments - GTA East | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Toronto-Canada/Sales-Representative---Orthopaedic-Instruments---GTA-East_R580256?utm_source=zapply) |
 | **Lightspeed** | Architecte, Systèmes Financiers (NetSuite) | Montreal, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/9cd5ae85-5884-4957-bf98-8425c30eed78?utm_source=zapply) |
 | **Amgen** | Account Development Representative, Rare Disease - Ontario | ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Ontario/Account-Development-Representative--Rare-Disease---Ontario_R-265287-1?utm_source=zapply) |
 | **Amgen** | Account Development Manager, Rare Disease | ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Ontario/Account-Development-Manager--Rare-Disease_R-265285-1?utm_source=zapply) |
@@ -542,7 +543,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lucid Motors** | Service Advisor | Concord, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5334619007?gh_jid=5334619007&utm_source=zapply) |
 | **Apple** | CA-Manager | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200638649/ca-manager?utm_source=zapply) |
 | **Manulife** | Sales Enablement Specialist- Guaranteed Wealth Solutions | CAN | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-British-Columbia-Vancouver-1095-West-Pender-Street-Suite-1920/Sales-Enablement-Specialist--Guaranteed-Wealth-Solutions_JR26120577-1?utm_source=zapply) |
-| **Intel** | High Speed SerDes Analog Physical Design Layout PEY | Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101?utm_source=zapply) |
 | **Benevity** | Client End User Services - 14 Month Term | Toronto, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/1448ebcd-64b0-4d8e-8863-6b95e335c5d3?utm_source=zapply) |
 | **BeyondTrust** | Cyber Defense Engineer | United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698?utm_source=zapply) |
 | **Pinterest** | Client Account Manager II | Toronto, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8510429&utm_source=zapply) |
@@ -565,7 +565,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kent Building Supplies** | Shipper | Moncton, NB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/12851?utm_source=zapply) |
 | **JPMorgan Chase** | Client Service Account Manager - Associate | Toronto, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210818804?utm_source=zapply) |
 | **Fortinet** | Professional Services Consultant | Burnaby, BC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25488?utm_source=zapply) |
-| **Arrow Electronics** | Solutions Architect Manager | Bc, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-BC-British-Columbia-Canada-Remote-Employees/Solutions-Architect-Manager_R250962?utm_source=zapply) |
+| **Stanley Black & Decker** | Industrial Construction Specialist | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Industrial-Construction-Specialist_REQ-1000054368?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -652,7 +652,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2713 current opportunities from 254 companies**
+**🎯 2712 current opportunities from 254 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
