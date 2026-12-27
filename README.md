@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2722-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2723-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-312-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-255-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TD Bank** | Software Engineer III | Toronto | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III_R_1529416?utm_source=zapply) |
-| **TD Bank** | Software Engineer II | Toronto | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II_R_1529418-1?utm_source=zapply) |
+| **TD Bank** | Software Engineer III | Toronto | 40m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III_R_1529416?utm_source=zapply) |
+| **TD Bank** | Software Engineer II | Toronto | 40m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II_R_1529418-1?utm_source=zapply) |
 | **Toast** | Software Engineer II, Backend | Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.toasttab.com/jobs?gh_jid=8395672&utm_source=zapply) |
 | **Parsons** | Intelligent Transportation Systems Engineer | ON, CA | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Markham/Intelligent-Transportation-Systems-Engineer_R179535-1?utm_source=zapply) |
 | **Parsons** | OT Cybersecurity Consultant | BC, CA | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---BC-Burnaby/OT-Cybersecurity-Consultant_R184413?utm_source=zapply) |
@@ -227,6 +227,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TD Bank** | Actuarial Intern/Co-op (Summer 2027) | Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Summer-2027-_R_1528168?utm_source=zapply) |
 | **BMO** | AI and Data & Analytics Analyst | ON | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/REMOTETELETRAVAIL-ON-CAN/AI-and-Data---Analytics-Analyst_R260033603?utm_source=zapply) |
 | **Amazon** | Software Development Engineer, Promotion Analytics and Optimization Services (PAOS) | Vancouver, BC | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10628914/software-development-engineer-promotion-analytics-and-optimization-services-paos?utm_source=zapply) |
+| **Qualcomm** | Research Scientist – Neural Reasoning | Markham | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446722567635?utm_source=zapply) |
 | **Lyft** | Data Scientist, Causal Inference - Offerings | Toronto | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002&utm_source=zapply) |
 | **Capital One** | Intern, Data Analytics Engineering - Summer 2027 | Toronto, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1?utm_source=zapply) |
 | **Capital One** | Intern, Data Scientist - Summer 2027 | Toronto, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1?utm_source=zapply) |
@@ -376,8 +377,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Astreya** | Premier Technical Support Engineer | Manitoba | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/Manitoba-Canada/Premier-Technical-Support-Engineer_R0019079?utm_source=zapply) |
 | **D-Wave Quantum** | Manager, Service Operations \[547\] | Burnaby | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/d-wave-quantum/jobs/90f1bbe7-526d-4ae8-973c-e12b0e3df002?utm_source=zapply) |
 | **WSP** | Coordinator, Administrative Support | Saskatoon, SK | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101838?utm_source=zapply) |
-| **Caterpillar** | Human Resources Operations Specalist | Tullamarine | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Tullamarine-Victoria/Human-Resources-Operations-Specalist_R0000407864?utm_source=zapply) |
 | **Hopper** | Technical Account Manager, Partner Operations | Toronto, ON +1 more | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/hopper/1e97ab18-6f11-4033-ad63-c77d4a79ed7f?utm_source=zapply) |
+| **Caterpillar** | Human Resources Operations Specalist | Tullamarine | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Tullamarine-Victoria/Human-Resources-Operations-Specalist_R0000407864?utm_source=zapply) |
 | **TD Bank** | TDS Operations Analyst III | Toronto | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/TDS-Operations-Analyst-III_R_1517402?utm_source=zapply) |
 | **TD Bank** | IT Operations Analyst IV | Toronto | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/IT-Operations-Analyst-IV_R_1529520?utm_source=zapply) |
 | **BMO** | Centralized Support Associate, Nesbitt Burns | MONTREAL, QC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Centralized-Support-Associate--Nesbitt-Burns_R260034875?utm_source=zapply) |
@@ -465,9 +466,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **BMO** | Facility Operator Data Center | Barrie, ON | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
-| **BMO** | Junior Operator, Data Centre | Barrie, ON | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Junior-Operator--Data-Centre_R260030772?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **BMO** | Facility Operator Data Center | Barrie, ON | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
+| **BMO** | Junior Operator, Data Centre | Barrie, ON | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Junior-Operator--Data-Centre_R260030772?utm_source=zapply) |
 | **TTM Technologies** | EHSS Assistant | Toronto | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/EHSS-Assistant_R19813?utm_source=zapply) |
 | **Walmart** | (CAN) Deli Bakery Team Associate | St. Albert, AB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/St-Albert-AB/XMLNAME--CAN--Deli-Bakery-Team-Associate_R-2746864?utm_source=zapply) |
 | **Sanofi** | R&D Vaccines Quality manager | Toronto | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/r-and-d-vaccines-quality-manager/2649/48094286848?utm_source=zapply) |
@@ -477,13 +478,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Magna** | Set Up Machinist | Concord, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Concord-Ontario-CA/Set-Up-Machinist_R00274631?utm_source=zapply) |
 | **Johnson Controls** | Plumber Apprentice 2nd | Nisku-Alberta-Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-2nd_WD30283158?utm_source=zapply) |
 | **Johnson Controls** | Plumber Apprentice 3rd - 4th (Rotating Day Shift) | Nisku-Alberta-Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-3rd--Rotating-Day-Shift-_WD30283159?utm_source=zapply) |
-| **CIBC** | Financial Services Representative II | Lillooet, BC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Lillooet-BC/Financial-Services-Representative-II_2626937-1?utm_source=zapply) |
-| **CIBC** | Client Engagement Associate | Prince George, BC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Prince-George-BC/Client-Engagement-Associate_2626938-1?utm_source=zapply) |
-| **CIBC** | Client Engagement Associate | Sidney, BC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Sidney-BC/Client-Engagement-Associate_2626971?utm_source=zapply) |
 | **Canadian Tire** | Executive Assistant | Toronto, ON | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Executive-Assistant_JR169839?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Bilingual Site Contract Specialist | Montreal | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Montreal-Canada/Bilingual-Site-Contract-Specialist_R-01372401?utm_source=zapply) |
 | **Manulife** | PAD & Payroll Specialist | Waterloo Ontario +3 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Spcialiste--prlvements-prautoriss-et-paie_JR26121222?utm_source=zapply) |
 | **Thornton Tomasetti** | Structural Renewal Project Engineer | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Toronto-Canada/Structural-Renewal-Project-Engineer_R7746?utm_source=zapply) |
+| **CIBC** | Client Engagement Associate | White Rock, BC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/White-Rock-BC/Client-Engagement-Associate_2626924?utm_source=zapply) |
+| **CIBC** | Associate Relationship Manager, Business Banking | Calgary, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Calgary-AB/Associate-Relationship-Manager--Business-Banking_2626566-1?utm_source=zapply) |
+| **CIBC** | Associate Relationship Manager, Business Banking | Calgary, AB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Calgary-AB/Associate-Relationship-Manager--Business-Banking_2626928?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Early Morning | WINDSOR | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046568EXTERNALENGLOBAL/Warehouse-Worker-Early-Morning?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Day Shift | CALEDON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045615EXTERNALENGLOBAL/Warehouse-Worker-Day-Shift?utm_source=zapply) |
 | **Benevity** | Project Manager | Calgary, AB +1 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/bd7f4bca-bb2d-4aea-9db6-92097b3f06cd?utm_source=zapply) |
@@ -651,7 +652,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2722 current opportunities from 255 companies**
+**🎯 2723 current opportunities from 255 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
