@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2717-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2715-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-314-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-255-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -285,12 +285,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Airbnb** | Spécialiste du soutien, Réponse réglementaire | Montreal, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510955?gh_jid=8510955&utm_source=zapply) |
 | **Airbnb** | Superviseur(e), Réponse réglementaire | Montreal, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510573?gh_jid=8510573&utm_source=zapply) |
 | **Starbucks** | barista - Store# 04957, INDUSTRIAL & TRAIN YARDS | 100 Trainyards Drive | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082712604?utm_source=zapply) |
+| **Boeing** | Aircraft Avionic Technician (C-17) | CAN - CFB Trenton | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---CFB-Trenton-Canada/Aircraft-Avionic-Technician--C-17-_JR2026532574?utm_source=zapply) |
 | **Moderna** | Intern, Regulatory Affairs | Toronto - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Regulatory-Affairs_R19946?utm_source=zapply) |
 | **TD Synnex** | AI Pioneer Internship Program - Summer 2027   Programme de stage Pionniers de l’IA - Été 2027 | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437?utm_source=zapply) |
 | **Qualcomm** | Automotive Infotainment and ADAS Hardware Applications Engineer | Markham | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446722952766?utm_source=zapply) |
 | **Stantec** | Geotechnical Engineer-in-Training (Part-time) | Edmonton, AB | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009479?utm_source=zapply) |
 | **Kent Building Supplies** | Corporate Pilot (Captain) | Saint John, NB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14036?utm_source=zapply) |
-| **Boeing** | Aircraft Avionic Technician (C-17) | CAN - CFB Trenton | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---CFB-Trenton-Canada/Aircraft-Avionic-Technician--C-17-_JR2026532574?utm_source=zapply) |
 | **CIBC** | Product Owner, Money-In Retention and  Campaign Execution | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Product-Owner--Money-In-Retention-and--Campaign-Execution_2626533?utm_source=zapply) |
 | **Veeva Systems** | Technical Product Manager (AI) - PromoMats - Commercial Content | Canada - Toronto | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/veeva/c43cad70-834c-4f2b-aa0a-a3949c682df2?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Pain Territory Account Manager - BC - Fraser, Interior & North | Toronto, ON | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Toronto-ON-Canada/Pain-Territory-Account-Manager---BC---Fraser--Interior---North_REQ-30347?utm_source=zapply) |
@@ -466,7 +466,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TTM Technologies** | EHSS Assistant | Toronto | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/EHSS-Assistant_R19813?utm_source=zapply) |
+| **TTM Technologies** | EHSS Assistant | Toronto | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/EHSS-Assistant_R19813?utm_source=zapply) |
 | **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Walmart** | (CAN) Deli Bakery Team Associate | St. Albert, AB | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/St-Albert-AB/XMLNAME--CAN--Deli-Bakery-Team-Associate_R-2746864?utm_source=zapply) |
 | **Sanofi** | R&D Vaccines Quality manager | Toronto | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/r-and-d-vaccines-quality-manager/2649/48094286848?utm_source=zapply) |
@@ -508,13 +508,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Agility PR Solutions** | Manager, Software Development (Content Integration & Data Pipelines) | Ottawa | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/9c7308aa-341e-443f-8792-403727485a23?utm_source=zapply) |
 | **Johnson & Johnson** | Product Specialist, Biosurgery - Greater Toronto Area - Johnson & Johnson MedTech, Surgery | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Toronto-Ontario-Canada/Product-Specialist--Biosurgery---Greater-Toronto-Area---Johnson---Johnson-MedTech--Surgery_R-117254?utm_source=zapply) |
 | **Starbucks** | barista - Store# 17357, MILLENNIUM RIDGE | 220 Lakeland Dr | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082721613?utm_source=zapply) |
-| **Boeing** | Data Engineer | CAN Richmond Canada +1 more | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---Richmond-Canada/Data-Engineer_JR2026532607-1?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Night shift, entry level) | Canada - Edmonton, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Night-Shift_REQ36600?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Evening shift, entry level) | Canada - Edmonton, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Evening-Shift_REQ36602?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Weekend day shift, entry level) | Canada - Edmonton, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---WKND-Day-Shift_REQ36596?utm_source=zapply) |
-| **Nike** | Department Manager-Nike Premium Outlet Collection | Edmonton | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Edmonton-Alberta/Department-Manager-Nike-Premium-Outlet-Collection_R-97237?utm_source=zapply) |
 | **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **Marvell** | Package Development, Signal Integrity and Power Integrity Engineer | Ottawa | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Package-Development--Signal-Integrity-and-Power-Integrity-Engineer_2605452?utm_source=zapply) |
+| **Boeing** | Data Engineer | CAN Richmond Canada +1 more | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---Richmond-Canada/Data-Engineer_JR2026532607-1?utm_source=zapply) |
+| **Nike** | Department Manager-Nike Premium Outlet Collection | Edmonton | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Edmonton-Alberta/Department-Manager-Nike-Premium-Outlet-Collection_R-97237?utm_source=zapply) |
 | **Magna** | Controls / PLC Technician | St. Thomas – Formet, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/St-Thomas--Formet-Ontario-CA/Controls---PLC-Technician_R00272868?utm_source=zapply) |
 | **Amgen** | Account Development Representative, Rare Disease - Ontario | ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Ontario/Account-Development-Representative--Rare-Disease---Ontario_R-265287-1?utm_source=zapply) |
 | **Amgen** | Account Development Manager, Rare Disease | ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Ontario/Account-Development-Manager--Rare-Disease_R-265285-1?utm_source=zapply) |
@@ -555,17 +555,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **JLL** | Mech and Robotics Tech | Acheson, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Acheson-AB/Mech-and-Robotics-Tech_REQ552130-1?utm_source=zapply) |
 | **WPP Media** | Media Planner | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/wppmedia/jobs/5513934008?utm_source=zapply) |
 | **Fluor** | Benefits and Wellness Specialist | Calgary | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.fluor.com/careers/job/1099557973303?utm_source=zapply) |
-| **Synechron** | Data Integration Engineer | Mississauga, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mississauga-ON/Data-Integration-Engineer_JR1047260?utm_source=zapply) |
 | **Workday Inc** | Enterprise Architect (Solutions Engineer) - Identity, French-speaking in Canada | ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Home-Office/Enterprise-Architect--Solutions-Engineer----Identity--French-speaking-in-Canada_JR-0112775-1?utm_source=zapply) |
+| **Arrow Electronics** | Solutions Architect Manager | Bc, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-BC-British-Columbia-Canada-Remote-Employees/Solutions-Architect-Manager_R250962?utm_source=zapply) |
+| **SS&C Technologies** | Associate, Investor Services - AEOI | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Mississauga-Canada/Associate--Investor-Services---AEOI_R44092?utm_source=zapply) |
+| **Synechron** | Data Integration Engineer | Mississauga, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mississauga-ON/Data-Integration-Engineer_JR1047260?utm_source=zapply) |
 | **Moderna** | Intern, Operational Excellence | Toronto - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Operational-Excellence_R20124?utm_source=zapply) |
 | **Moderna** | Intern, Quality Assurance | Laval - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944?utm_source=zapply) |
 | **Moderna** | 2027 Intern, Commercial Communications | Toronto - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/XMLNAME-2027-Intern--Commercial-Communications_R20426?utm_source=zapply) |
-| **SS&C Technologies** | Associate, Investor Services - AEOI | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Mississauga-Canada/Associate--Investor-Services---AEOI_R44092?utm_source=zapply) |
 | **Canadian Tire** | Associate Manager  Business Optimization (18 Month Contract) | Toronto, ON | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Associate-Manager--Business-Optimization--18-Month-Contract-_JR168714?utm_source=zapply) |
 | **Canadian Tire** | Product Engineering Analyst | Toronto, ON | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Product-Engineering-Analyst_JR168823?utm_source=zapply) |
 | **Curtiss-Wright** | Production Associate, CCA Test (3:30 pm – 12:00 midnight) | Canada-Ottawa | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/Canada-Ottawa/Production-Associate--CCA-Test--3-30-pm---12-00-midnight-_JR13696?utm_source=zapply) |
 | **Manulife** | Bilingual Mortgage Onboarding Specialist | Waterloo Ontario +4 more | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Spcialiste-bilingue-de-l-accueil-des-clients-hypothcaires_JR26120057-1?utm_source=zapply) |
-| **Stanley Black & Decker** | Industrial Construction Specialist | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Industrial-Construction-Specialist_REQ-1000054368?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -652,7 +652,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2717 current opportunities from 255 companies**
+**🎯 2715 current opportunities from 255 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
