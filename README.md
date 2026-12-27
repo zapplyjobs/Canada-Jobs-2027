@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TD Bank** | Software Engineer III | Toronto | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III_R_1529416?utm_source=zapply) |
-| **TD Bank** | Software Engineer II | Toronto | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II_R_1529418-1?utm_source=zapply) |
+| **TD Bank** | Software Engineer III | Toronto | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III_R_1529416?utm_source=zapply) |
+| **TD Bank** | Software Engineer II | Toronto | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II_R_1529418-1?utm_source=zapply) |
 | **Toast** | Software Engineer II, Backend | Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.toasttab.com/jobs?gh_jid=8395672&utm_source=zapply) |
 | **Parsons** | Intelligent Transportation Systems Engineer | ON, CA | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Markham/Intelligent-Transportation-Systems-Engineer_R179535-1?utm_source=zapply) |
 | **Parsons** | OT Cybersecurity Consultant | BC, CA | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---BC-Burnaby/OT-Cybersecurity-Consultant_R184413?utm_source=zapply) |
@@ -466,9 +466,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **BMO** | Facility Operator Data Center | Barrie, ON | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
-| **BMO** | Junior Operator, Data Centre | Barrie, ON | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Junior-Operator--Data-Centre_R260030772?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **BMO** | Facility Operator Data Center | Barrie, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
+| **BMO** | Junior Operator, Data Centre | Barrie, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Junior-Operator--Data-Centre_R260030772?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **TTM Technologies** | EHSS Assistant | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/EHSS-Assistant_R19813?utm_source=zapply) |
 | **Walmart** | (CAN) Deli Bakery Team Associate | St. Albert, AB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/St-Albert-AB/XMLNAME--CAN--Deli-Bakery-Team-Associate_R-2746864?utm_source=zapply) |
 | **Sanofi** | R&D Vaccines Quality manager | Toronto | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.sanofi.com/en/job/toronto/r-and-d-vaccines-quality-manager/2649/48094286848?utm_source=zapply) |
