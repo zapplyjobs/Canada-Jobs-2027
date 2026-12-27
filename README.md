@@ -16,9 +16,9 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2734-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2732-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-317-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
-  <img src="https://img.shields.io/badge/Companies-256-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-257-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -218,7 +218,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Semtech** | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767?utm_source=zapply) |
+| **Semtech** | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767?utm_source=zapply) |
 | **TD Bank** | Manager, Advanced Analytics (Quants), Model Development ( ATH 5855)) | Toronto | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Manager--Advanced-Analytics--Quants---Model-Development---ATH-5855--_R_1523685?utm_source=zapply) |
 | **Canadian Tire** | Data Analyst | Toronto, ON | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Data-Analyst_JR169230?utm_source=zapply) |
 | **Canadian Tire** | Manager, Statistical Modelling & Advanced Analytics | Toronto, ON | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Manager--Statistical-Modelling---Advanced-Analytics_JR166116?utm_source=zapply) |
@@ -275,9 +275,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Amgen** | Gestionnaire de développement de comptes, Maladies rares – Québec | QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Quebec/Gestionnaire-de-dveloppement-de-comptes--Maladies-rares---Qubec_R-265286-1?utm_source=zapply) |
 | **UPS** | Licensed Maintenance Mechanic | SURREY | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047237EXTERNALENGLOBAL/Licensed-Maintenance-Mechanic?utm_source=zapply) |
 | **Cohere** | Senior Associate, Corporate Affairs Events | Toronto, ON +3 more | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/0ec580d5-8964-4b45-a3a9-56e55d294034?utm_source=zapply) |
-| **Red Bull** | Sales Trainee - Contract | Kamloops, BC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000168783623?utm_source=zapply) |
-| **Baxter International** | Supply Chain Coordinator - Day shift (Monday to Friday 8:00-16:00) | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Supply-Chain-Coordinator---Day-shift--Monday-to-Friday-8-00-16-00-_JR-211845-1?utm_source=zapply) |
+| **Red Bull** | Sales Trainee - Contract | Kamloops, BC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000168783623?utm_source=zapply) |
 | **Stanley Black & Decker** | Field Marketing Coordinator Intern - Ottawa / stagiaire Coordonnateur(trice) Marketing Terrain (FMC) | Ottawa | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Ottawa-Ontario-Canada/Field-Marketing-Coordinator-Intern---Ottawa---stagiaire-Coordonnateur-trice--Marketing-Terrain--FMC-_REQ-1000053926?utm_source=zapply) |
+| **Baxter International** | Supply Chain Coordinator - Day shift (Monday to Friday 8:00-16:00) | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Supply-Chain-Coordinator---Day-shift--Monday-to-Friday-8-00-16-00-_JR-211845-1?utm_source=zapply) |
 | **Manulife** | Bank - Retail Services Administrator | CAN | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-Ontario-Waterloo-500-King-Street-North/Bank---Retail-Services-Administrator_JR26111559-1?utm_source=zapply) |
 | **AstraZeneca** | Regulatory Affairs Clinical Trials Associate | Canada - Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Canada---Mississauga/Regulatory-Affairs-Clinical-Trials-Associate_R-267268-1?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate, 15h/week - Saint-Jérôme | Saint-Jérôme, QC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Saint-Jrme-QC/Client-Engagement-Associate--15h-week---Saint-Jrme_2623232?utm_source=zapply) |
@@ -468,8 +468,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Walmart** | (CAN) Overnight Associate | Slave Lake, AB | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Overnight-Associate_R-2747344?utm_source=zapply) |
-| **Walmart** | (CAN) Modular Team Associate | Slave Lake, AB | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Modular-Team-Associate_R-2747341?utm_source=zapply) |
+| **Walmart** | (CAN) Overnight Associate | Slave Lake, AB | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Overnight-Associate_R-2747344?utm_source=zapply) |
+| **Walmart** | (CAN) Modular Team Associate | Slave Lake, AB | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Modular-Team-Associate_R-2747341?utm_source=zapply) |
 | **BMO** | Facility Operator Data Center | Barrie, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
 | **BMO** | Junior Operator, Data Centre | Barrie, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Junior-Operator--Data-Centre_R260030772?utm_source=zapply) |
 | **Walmart** | (CAN) Consumables Associate | Kamloops, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Consumables-Associate_R-2747292?utm_source=zapply) |
@@ -529,7 +529,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lucid Motors** | Service Advisor | Concord, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5334619007?gh_jid=5334619007&utm_source=zapply) |
 | **Apple** | CA-Manager | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200638649/ca-manager?utm_source=zapply) |
 | **Benevity** | Client End User Services - 14 Month Term | Toronto, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/1448ebcd-64b0-4d8e-8863-6b95e335c5d3?utm_source=zapply) |
-| **BeyondTrust** | Cyber Defense Engineer | United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698?utm_source=zapply) |
+| **BeyondTrust** | Cyber Defense Engineer | United States | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698?utm_source=zapply) |
+| **Stanley Black & Decker** | Service Technician | Quebec City | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Quebec-City--Quebec-Canada/Service-Technician_REQ-1000054831?utm_source=zapply) |
+| **Stanley Black & Decker** | Trade Compliance Analyst | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Trade-Compliance-Analyst_REQ-1000054302?utm_source=zapply) |
 | **Pinterest** | Client Account Manager II | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8510429&utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Night shift, entry level) | Canada - Edmonton, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Night-Shift_REQ36600?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Evening shift, entry level) | Canada - Edmonton, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Evening-Shift_REQ36602?utm_source=zapply) |
@@ -537,8 +539,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **Pinterest** | Industry Manager II, Mid-Market | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8510427&utm_source=zapply) |
 | **Nike** | Department Manager-Nike Premium Outlet Collection | Edmonton | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Edmonton-Alberta/Department-Manager-Nike-Premium-Outlet-Collection_R-97237?utm_source=zapply) |
-| **Stanley Black & Decker** | Service Technician | Quebec City | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Quebec-City--Quebec-Canada/Service-Technician_REQ-1000054831?utm_source=zapply) |
-| **Stanley Black & Decker** | Trade Compliance Analyst | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Trade-Compliance-Analyst_REQ-1000054302?utm_source=zapply) |
 | **Manulife** | Sales Enablement Specialist- Guaranteed Wealth Solutions | CAN | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-British-Columbia-Vancouver-1095-West-Pender-Street-Suite-1920/Sales-Enablement-Specialist--Guaranteed-Wealth-Solutions_JR26120577-1?utm_source=zapply) |
 | **Pinterest** | Client Partner II | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8510415&utm_source=zapply) |
 | **Copart** | OPS Manager | Montreal, QQ | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://copart.wd12.myworkdayjobs.com/Copart/job/Montreal-QQ/OPS-Manager_JR113076-1?utm_source=zapply) |
@@ -653,7 +653,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2734 current opportunities from 256 companies**
+**🎯 2732 current opportunities from 257 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
