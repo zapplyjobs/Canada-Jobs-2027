@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2739-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-319-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2738-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-318-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-256-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -121,8 +121,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Akamai Technologies** | Software Engineer II - Canada | Canada | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4005?utm_source=zapply) |
 | **Fortinet** | Full Stack Developer | Burnaby, BC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25460?utm_source=zapply) |
 | **Microsoft** | Cloud & AI Solution Area Specialist | Calgary, AB | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557139453?utm_source=zapply) |
-| **Robinhood** | Software Developer, Compute | Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src%3D&gh_jid=8496628&utm_source=zapply) |
 | **BlackBerry** | BlackBerry Radar - Software Developer in Test II | Ottawa | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bb.wd3.myworkdayjobs.com/BlackBerry/job/Ottawa-Ontario/BlackBerry-Radar--Software-Developer-in-Test_20260339-1?utm_source=zapply) |
+| **Robinhood** | Software Developer, Compute | Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src%3D&gh_jid=8496628&utm_source=zapply) |
 | **Manulife** | Back-End Software Engineer | Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Back-End-Software-Engineer_JR26071419?utm_source=zapply) |
 | **Manulife** | AVP, Developer Experience & Shared Technology Services | Waterloo | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/AVP--Developer-Experience---Shared-Technology-Services_JR26120571?utm_source=zapply) |
 | **Entrust** | Software Developer II - Delphi | Canada Ontario Field +10 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/Canada---Ontario-Field/Software-Developer-II---Delphi_R004541?utm_source=zapply) |
@@ -285,7 +285,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Airbnb** | Spécialiste du soutien, Réponse réglementaire | Montreal, QC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510955?gh_jid=8510955&utm_source=zapply) |
 | **Airbnb** | Superviseur(e), Réponse réglementaire | Montreal, QC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510573?gh_jid=8510573&utm_source=zapply) |
 | **Starbucks** | barista - Store# 04957, INDUSTRIAL & TRAIN YARDS | 100 Trainyards Drive | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082712604?utm_source=zapply) |
-| **Qualcomm** | Automotive Infotainment and ADAS Hardware Applications Engineer | Markham | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446722952766?utm_source=zapply) |
 | **TJX** | Retail Store Coordinator Full Time | Chilliwack | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183408/Retail-Store-Coordinator-Full-Time-Winners-Homesense-Luckakuck-Way-Chilliwack?utm_source=zapply) |
 | **Stantec** | Geotechnical Engineer-in-Training (Part-time) | Edmonton, AB | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009479?utm_source=zapply) |
 | **Kent Building Supplies** | Corporate Pilot (Captain) | Saint John, NB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14036?utm_source=zapply) |
@@ -360,6 +359,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Proofpoint** | AI Integration Intern | Toronto | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Toronto-Canada/AI-Integration-Intern_R15131?utm_source=zapply) |
 | **Arch Capital Group** | Claims Intern | Toronto, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://archgroup.wd1.myworkdayjobs.com/careers/job/Toronto-ON-Canada/Claims-Intern_R26_1096?utm_source=zapply) |
 | **Stripe** | Design Engineer, Design AI | / Canada | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://stripe.com/jobs/search?gh_jid=8464634&utm_source=zapply) |
+| **Microsoft** | Stagiaire en opérations critiques Centre de données / Critical Environment Ops INTERN Data Center | Quebec City, QC | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557021518?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -467,7 +467,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Walmart** | (CAN) Overnight Associate | Slave Lake, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Overnight-Associate_R-2747344?utm_source=zapply) |
 | **Walmart** | (CAN) Modular Team Associate | Slave Lake, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Modular-Team-Associate_R-2747341?utm_source=zapply) |
 | **BMO** | Facility Operator Data Center | Barrie, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
@@ -480,11 +480,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UPS** | Warehouse Worker - Early Morning | WINDSOR | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046568EXTERNALENGLOBAL/Warehouse-Worker-Early-Morning?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Day Shift | CALEDON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045615EXTERNALENGLOBAL/Warehouse-Worker-Day-Shift?utm_source=zapply) |
 | **Benevity** | Project Manager | Calgary, AB +1 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/bd7f4bca-bb2d-4aea-9db6-92097b3f06cd?utm_source=zapply) |
+| **Thornton Tomasetti** | Structural Renewal Project Engineer | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Toronto-Canada/Structural-Renewal-Project-Engineer_R7746?utm_source=zapply) |
+| **Thermo Fisher Scientific** | Bilingual Site Contract Specialist | Montreal | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Montreal-Canada/Bilingual-Site-Contract-Specialist_R-01372401?utm_source=zapply) |
 | **Arrow Electronics** | Solutions Architect Manager | Bc, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-BC-British-Columbia-Canada-Remote-Employees/Solutions-Architect-Manager_R250592?utm_source=zapply) |
 | **Canadian Tire** | Executive Assistant | Toronto, ON | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Executive-Assistant_JR169839?utm_source=zapply) |
 | **Benevity** | Implementation Consultant | Calgary, AB +1 more | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/d81c9a4f-9968-4123-970e-ad8c09b0be49?utm_source=zapply) |
 | **Manulife** | PAD & Payroll Specialist | Waterloo Ontario +3 more | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Spcialiste--prlvements-prautoriss-et-paie_JR26121222?utm_source=zapply) |
-| **Thermo Fisher Scientific** | Bilingual Site Contract Specialist | Montreal | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Montreal-Canada/Bilingual-Site-Contract-Specialist_R-01372401?utm_source=zapply) |
 | **Johnson Controls** | Plumber Apprentice 2nd | Nisku-Alberta-Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-2nd_WD30283158?utm_source=zapply) |
 | **Johnson Controls** | Plumber Apprentice 3rd - 4th (Rotating Day Shift) | Nisku-Alberta-Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-3rd--Rotating-Day-Shift-_WD30283159?utm_source=zapply) |
 | **Magna** | Set Up Machinist | Concord, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Concord-Ontario-CA/Set-Up-Machinist_R00274631?utm_source=zapply) |
@@ -492,7 +493,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CIBC** | Client Engagement Associate, 15h/weekly - Victoriaville | Victoriaville, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Victoriaville-QC/Client-Engagement-Associate--15h-weekly---Victoriaville_2625371?utm_source=zapply) |
 | **BMO** | Investment Associate, Private Wealth | Toronto, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Associate_R260030431?utm_source=zapply) |
 | **Google** | Data Center Technician | Canada | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/127306925153886918?utm_source=zapply) |
-| **Thornton Tomasetti** | Structural Renewal Project Engineer | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Toronto-Canada/Structural-Renewal-Project-Engineer_R7746?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate (Cantonese and/or Mandarin Language Skills an Asset) | Markham | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Markham-Ontario/Customer-Experience-Associate_R_1529240-1?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate - Fixed term contract | Winnipeg | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate---Fixed-term-contract_R_1528320?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Mississauga | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mississauga-Ontario/Customer-Experience-Associate_R_1529539?utm_source=zapply) |
@@ -529,12 +529,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lucid Motors** | Service Advisor | Concord, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5334619007?gh_jid=5334619007&utm_source=zapply) |
 | **Apple** | CA-Manager | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200638649/ca-manager?utm_source=zapply) |
 | **Benevity** | Client End User Services - 14 Month Term | Toronto, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/1448ebcd-64b0-4d8e-8863-6b95e335c5d3?utm_source=zapply) |
+| **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Night shift, entry level) | Canada - Edmonton, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Night-Shift_REQ36600?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Evening shift, entry level) | Canada - Edmonton, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Evening-Shift_REQ36602?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Weekend day shift, entry level) | Canada - Edmonton, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---WKND-Day-Shift_REQ36596?utm_source=zapply) |
 | **Stanley Black & Decker** | Service Technician | Quebec City | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Quebec-City--Quebec-Canada/Service-Technician_REQ-1000054831?utm_source=zapply) |
 | **Stanley Black & Decker** | Trade Compliance Analyst | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Trade-Compliance-Analyst_REQ-1000054302?utm_source=zapply) |
-| **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **BeyondTrust** | Cyber Defense Engineer | United States | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698?utm_source=zapply) |
 | **Pinterest** | Client Account Manager II | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8510429&utm_source=zapply) |
 | **Pinterest** | Industry Manager II, Mid-Market | Toronto, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8510427&utm_source=zapply) |
@@ -653,7 +653,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2739 current opportunities from 256 companies**
+**🎯 2738 current opportunities from 256 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
