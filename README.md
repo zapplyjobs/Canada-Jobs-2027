@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TD Bank** | Software Engineer III | Toronto | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III_R_1529416?utm_source=zapply) |
+| **TD Bank** | Software Engineer III | Toronto | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-III_R_1529416?utm_source=zapply) |
 | **Toast** | Software Engineer II, Backend | Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.toasttab.com/jobs?gh_jid=8395672&utm_source=zapply) |
 | **Parsons** | Intelligent Transportation Systems Engineer | ON, CA | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Markham/Intelligent-Transportation-Systems-Engineer_R179535-1?utm_source=zapply) |
 | **Parsons** | OT Cybersecurity Consultant | BC, CA | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---BC-Burnaby/OT-Cybersecurity-Consultant_R184413?utm_source=zapply) |
@@ -218,7 +218,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Semtech** | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON | 54m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767?utm_source=zapply) |
+| **Semtech** | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767?utm_source=zapply) |
 | **TD Bank** | Manager, Advanced Analytics (Quants), Model Development ( ATH 5855)) | Toronto | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Manager--Advanced-Analytics--Quants---Model-Development---ATH-5855--_R_1523685?utm_source=zapply) |
 | **Canadian Tire** | Data Analyst | Toronto, ON | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Data-Analyst_JR169230?utm_source=zapply) |
 | **Canadian Tire** | Manager, Statistical Modelling & Advanced Analytics | Toronto, ON | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Manager--Statistical-Modelling---Advanced-Analytics_JR166116?utm_source=zapply) |
@@ -467,9 +467,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **BMO** | Facility Operator Data Center | Barrie, ON | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
-| **BMO** | Junior Operator, Data Centre | Barrie, ON | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Junior-Operator--Data-Centre_R260030772?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **BMO** | Facility Operator Data Center | Barrie, ON | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
+| **BMO** | Junior Operator, Data Centre | Barrie, ON | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Junior-Operator--Data-Centre_R260030772?utm_source=zapply) |
 | **Walmart** | (CAN) Overnight Associate | Slave Lake, AB | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Overnight-Associate_R-2747344?utm_source=zapply) |
 | **Walmart** | (CAN) Modular Team Associate | Slave Lake, AB | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Modular-Team-Associate_R-2747341?utm_source=zapply) |
 | **Walmart** | (CAN) Consumables Associate | Kamloops, BC | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Consumables-Associate_R-2747292?utm_source=zapply) |
@@ -527,7 +527,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MongoDB** | Associate Technical Services Engineer | Vancouver | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.mongodb.com/careers/job/?gh_jid=8474124&utm_source=zapply) |
 | **GitLab** | Enterprise Account Executive, Canada | Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/gitlab/jobs/8993033002?utm_source=zapply) |
 | **Lucid Motors** | Service Advisor | Concord, ON | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5334619007?gh_jid=5334619007&utm_source=zapply) |
-| **Apple** | CA-Manager | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200638649/ca-manager?utm_source=zapply) |
+| **Apple** | CA-Manager | Toronto | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200638649/ca-manager?utm_source=zapply) |
 | **Marvell** | High-Speed IC Package Layout Design Engineer | Ottawa | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/High-Speed-IC-Package-Layout-Design-Engineer_2605834?utm_source=zapply) |
 | **Nike** | Department Manager-Nike Premium Outlet Collection | Edmonton | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Edmonton-Alberta/Department-Manager-Nike-Premium-Outlet-Collection_R-97237?utm_source=zapply) |
 | **Boeing** | Data Engineer | CAN Richmond Canada +1 more | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---Richmond-Canada/Data-Engineer_JR2026532607-1?utm_source=zapply) |
