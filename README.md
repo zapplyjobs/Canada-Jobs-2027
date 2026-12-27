@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2721-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2720-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-315-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-255-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -474,6 +474,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | (CAN) Stock Unloader Associate | Kamloops, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Stock-Unloader-Associate_R-2746851?utm_source=zapply) |
 | **Walmart** | (CAN) Stock Unloader Associate | Kamloops, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Kamloops-BC/XMLNAME--CAN--Stock-Unloader-Associate_R-2746852?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate | White Rock, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/White-Rock-BC/Client-Engagement-Associate_2626924?utm_source=zapply) |
+| **Johnson Controls** | Plumber Apprentice 2nd | Nisku-Alberta-Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-2nd_WD30283158?utm_source=zapply) |
+| **Johnson Controls** | Plumber Apprentice 3rd - 4th (Rotating Day Shift) | Nisku-Alberta-Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-3rd--Rotating-Day-Shift-_WD30283159?utm_source=zapply) |
 | **Arrow Electronics** | Solutions Architect Manager | Bc, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-BC-British-Columbia-Canada-Remote-Employees/Solutions-Architect-Manager_R250592?utm_source=zapply) |
 | **Thornton Tomasetti** | Structural Renewal Project Engineer | Toronto | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Toronto-Canada/Structural-Renewal-Project-Engineer_R7746?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate (Cantonese and/or Mandarin Language Skills an Asset) | Markham | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Markham-Ontario/Customer-Experience-Associate_R_1529240-1?utm_source=zapply) |
@@ -485,8 +487,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BMO** | Customer Service Representative | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Customer-Service-Representative_R260034431?utm_source=zapply) |
 | **BMO** | Financial Planner | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Financial-Planner_R260033931?utm_source=zapply) |
 | **Canadian Tire** | Executive Assistant | Toronto, ON | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Executive-Assistant_JR169839?utm_source=zapply) |
-| **Johnson Controls** | Plumber Apprentice 2nd | Nisku-Alberta-Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-2nd_WD30283158?utm_source=zapply) |
-| **Johnson Controls** | Plumber Apprentice 3rd - 4th (Rotating Day Shift) | Nisku-Alberta-Canada | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Plumber-Apprentice-3rd--Rotating-Day-Shift-_WD30283159?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Early Morning | WINDSOR | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046568EXTERNALENGLOBAL/Warehouse-Worker-Early-Morning?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Day Shift | CALEDON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045615EXTERNALENGLOBAL/Warehouse-Worker-Day-Shift?utm_source=zapply) |
 | **CIBC** | Financial Services Representative II | Lillooet, BC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Lillooet-BC/Financial-Services-Representative-II_2626937-1?utm_source=zapply) |
@@ -556,11 +556,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **WPP Media** | Media Planner | Toronto | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/wppmedia/jobs/5513934008?utm_source=zapply) |
 | **Fluor** | Benefits and Wellness Specialist | Calgary | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.fluor.com/careers/job/1099557973303?utm_source=zapply) |
 | **Synechron** | Data Integration Engineer | Mississauga, ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mississauga-ON/Data-Integration-Engineer_JR1047260?utm_source=zapply) |
-| **Workday Inc** | Enterprise Architect (Solutions Engineer) - Identity, French-speaking in Canada | ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Home-Office/Enterprise-Architect--Solutions-Engineer----Identity--French-speaking-in-Canada_JR-0112775-1?utm_source=zapply) |
-| **Mastercard** | Managing Consultant, Advisors & Consulting Services, Client Advisory - Commercial/B2B Payments | Toronto Canada +1 more | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada/Managing-Consultant--Advisors---Consulting-Services--Client-Advisory---Commercial-B2B-Payments_R-295743?utm_source=zapply) |
-| **Moderna** | Intern, Operational Excellence | Toronto - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Operational-Excellence_R20124?utm_source=zapply) |
 | **Moderna** | Intern, Quality Assurance | Laval - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944?utm_source=zapply) |
 | **Moderna** | 2027 Intern, Commercial Communications | Toronto - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/XMLNAME-2027-Intern--Commercial-Communications_R20426?utm_source=zapply) |
+| **Moderna** | Intern, Operational Excellence | Toronto - Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Operational-Excellence_R20124?utm_source=zapply) |
+| **Workday Inc** | Enterprise Architect (Solutions Engineer) - Identity, French-speaking in Canada | ON | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Home-Office/Enterprise-Architect--Solutions-Engineer----Identity--French-speaking-in-Canada_JR-0112775-1?utm_source=zapply) |
+| **Mastercard** | Managing Consultant, Advisors & Consulting Services, Client Advisory - Commercial/B2B Payments | Toronto Canada +1 more | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada/Managing-Consultant--Advisors---Consulting-Services--Client-Advisory---Commercial-B2B-Payments_R-295743?utm_source=zapply) |
 | **Curtiss-Wright** | Production Associate, CCA Test (3:30 pm – 12:00 midnight) | Canada-Ottawa | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/Canada-Ottawa/Production-Associate--CCA-Test--3-30-pm---12-00-midnight-_JR13696?utm_source=zapply) |
 | **Stanley Black & Decker** | Industrial Construction Specialist | Mississauga | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Industrial-Construction-Specialist_REQ-1000054368?utm_source=zapply) |
 | **Medtronic** | Clinical Specialist - Cranial & Spine Technologies | Montreal | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Montreal-Quebec-Canada/Clinical-Specialist---Cranial---Spine-Technologies_R84261-1?utm_source=zapply) |
@@ -652,7 +652,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2721 current opportunities from 255 companies**
+**🎯 2720 current opportunities from 255 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
