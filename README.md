@@ -218,7 +218,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Semtech** | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767?utm_source=zapply) |
+| **Semtech** | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767?utm_source=zapply) |
 | **TD Bank** | Manager, Advanced Analytics (Quants), Model Development ( ATH 5855)) | Toronto | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Manager--Advanced-Analytics--Quants---Model-Development---ATH-5855--_R_1523685?utm_source=zapply) |
 | **Canadian Tire** | Data Analyst | Toronto, ON | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Data-Analyst_JR169230?utm_source=zapply) |
 | **Canadian Tire** | Manager, Statistical Modelling & Advanced Analytics | Toronto, ON | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Manager--Statistical-Modelling---Advanced-Analytics_JR166116?utm_source=zapply) |
@@ -467,7 +467,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Walmart** | (CAN) Overnight Associate | Slave Lake, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Overnight-Associate_R-2747344?utm_source=zapply) |
 | **Walmart** | (CAN) Modular Team Associate | Slave Lake, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Slave-Lake-AB/XMLNAME--CAN--Modular-Team-Associate_R-2747341?utm_source=zapply) |
 | **BMO** | Facility Operator Data Center | Barrie, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Facility-Operator-Data-Center_R260014506?utm_source=zapply) |
