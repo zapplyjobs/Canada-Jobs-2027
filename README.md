@@ -16,9 +16,9 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2591-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2593-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-298-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
-  <img src="https://img.shields.io/badge/Companies-245-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-247-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Coca-Cola** | Consultant, Safety, Environmental and Security | Canada - ON - Peterborough | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Consultant--Safety--Environmental-and-Security_R-148063?utm_source=zapply) |
-| **Citi** | Senior Java Back - End Developer - Assistant Vice President | Mississauga Ontario Canada | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Senior-Java-Back---End-Developer---Assistant-Vice-President_261000691?utm_source=zapply) |
+| **Coca-Cola** | Consultant, Safety, Environmental and Security | Canada - ON - Peterborough | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Consultant--Safety--Environmental-and-Security_R-148063?utm_source=zapply) |
+| **Citi** | Senior Java Back - End Developer - Assistant Vice President | Mississauga Ontario Canada | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Senior-Java-Back---End-Developer---Assistant-Vice-President_261000691?utm_source=zapply) |
 | **BMO** | Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1?utm_source=zapply) |
 | **BMO** | Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1?utm_source=zapply) |
 | **BMO** | Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1?utm_source=zapply) |
@@ -79,8 +79,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Agility PR Solutions** | Software Developer (Content Integration & Data Pipelines) | Ottawa | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/agilitypr/jobs/8314e2ba-6a36-402e-a577-dafc3874b3a6?utm_source=zapply) |
 | **Google** | Software Developer Intern, PhD, Summer 2027 | Canada | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/112518690523488966?utm_source=zapply) |
 | **Tailscale** | Software Engineer, Infrastructure & Tooling | Canada | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766948005?utm_source=zapply) |
-| **Cisco** | Software Developer - Meraki Dashboard - Backend (Remote) | Montreal | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Montreal-Quebec-Canada/Software-Developer---Meraki-Dashboard---Backend--Remote-_2035357-1?utm_source=zapply) |
-| **Cisco** | Software Developer - Meraki Dashboard - Agentic Ops (Hybrid) | Kanata | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer---Meraki-Dashboard---Agentic-Ops--Hybrid-_2035358-1?utm_source=zapply) |
+| **Cisco** | Software Developer - Meraki Dashboard - Backend (Remote) | Montreal | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Montreal-Quebec-Canada/Software-Developer---Meraki-Dashboard---Backend--Remote-_2035357-1?utm_source=zapply) |
+| **Cisco** | Software Developer - Meraki Dashboard - Agentic Ops (Hybrid) | Kanata | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer---Meraki-Dashboard---Agentic-Ops--Hybrid-_2035358-1?utm_source=zapply) |
 | **CIBC** | Software Engineer II (Android) | Toronto, ON | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Software-Engineer-II--Android-_2625853?utm_source=zapply) |
 | **Boeing** | Mid-Career DevOps Engineer | CAN Richmond Canada +1 more | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---Richmond-Canada/Mid-Career-DevOps-Engineer_JR2026532247-2?utm_source=zapply) |
 | **Beta Technologies** | Software Engineer, Digital Operations | Montréal, QC +3 more | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4551535009?utm_source=zapply) |
@@ -255,7 +255,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Nike** | Retail Associate, FT - Niagara On The Lake | Ontario | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Ontario-Canada/Retail-Associate--FT---Niagara-On-The-Lake_R-99019?utm_source=zapply) |
+| **Nike** | Retail Associate, FT - Niagara On The Lake | Ontario | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Ontario-Canada/Retail-Associate--FT---Niagara-On-The-Lake_R-99019?utm_source=zapply) |
 | **Lightspeed** | Gestionnaire, Comptabilité des revenus | Montreal, QC | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/b581783b-22f3-4e92-817f-d1df1effd3f6?utm_source=zapply) |
 | **BMO** | Private Wealth Administrative Assistant - Kamloops BC, Summer 2027 (Co-op/Internship) - 4 months | Kamloops, BC | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Kamloops-BC-CAN/Private-Wealth-Administrative-Assistant---Kamloops-BC--Summer-2027--Co-op-Internship----4-months_R260034409?utm_source=zapply) |
 | **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Campbell River, BC | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Campbell-River-BC/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2747533?utm_source=zapply) |
@@ -366,12 +366,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Citi** | Applications Support Sr Analyst - Assistant Vice President | Mississauga Ontario Canada | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Applications-Support-Sr-Analyst---Assistant-Vice-President_261016516?utm_source=zapply) |
+| **Citi** | Applications Support Sr Analyst - Assistant Vice President | Mississauga Ontario Canada | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Applications-Support-Sr-Analyst---Assistant-Vice-President_261016516?utm_source=zapply) |
 | **BMO** | Trade Desk Support Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Trade-Desk-Support-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031609-1?utm_source=zapply) |
 | **BMO** | Trade Desk Support Analyst, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Trade-Desk-Support-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031614-1?utm_source=zapply) |
 | **Walmart** | Asset Protection Operations Team Associate | Burlington, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Burlington-ON/Asset-Protection-Operations-Team-Associate_R-2747194?utm_source=zapply) |
-| **Astreya** | Premier Technical Support Engineer | Manitoba | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/Manitoba-Canada/Premier-Technical-Support-Engineer_R0019079?utm_source=zapply) |
 | **Air Liquide** | Digital Operations Coordinator | Montreal, QC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906?utm_source=zapply) |
+| **Astreya** | Premier Technical Support Engineer | Manitoba | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/Manitoba-Canada/Premier-Technical-Support-Engineer_R0019079?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual Spanish | Oakville +2 more | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514009008?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual French | Oakville +2 more | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514027008?utm_source=zapply) |
 | **D-Wave Quantum** | Manager, Service Operations \[547\] | Burnaby | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/d-wave-quantum/jobs/90f1bbe7-526d-4ae8-973c-e12b0e3df002?utm_source=zapply) |
@@ -429,7 +429,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Qualcomm** | Program Manager, High-Speed SerDes | Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446721646393?utm_source=zapply) |
 | **NOV** | Field Service Technician - Rig Technologies Aftermarket Service | Leduc, AB | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46190?utm_source=zapply) |
 | **Standard Aero** | Manager, Operations | Winnipeg, MB | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10885?utm_source=zapply) |
-| **Wealthsimple** | Senior Associate, BOR & Tax Operations | Remote | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/wealthsimple/8f149a4c-f31f-4cee-b00f-3808523264e5?utm_source=zapply) |
 | **Eaton** | Internship: Customer Success Specialist (4-month) - Burlington, ON | Burlington | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240416061?utm_source=zapply) |
 | **Flexport** | Global Operations Associate | Toronto, ON | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/flexport/jobs/8460962?utm_source=zapply) |
 | **OpenTable** | Remote Bilingual Customer Support Representative (French Canadian) | Remote | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/opentable/jobs/8973423002?utm_source=zapply) |
@@ -457,22 +456,23 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CIBC** | Universal Banker (4 months contract) | Winnipeg, MB | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Winnipeg-MB/Universal-Banker--4-months-contract-_2626976?utm_source=zapply) |
-| **CIBC** | Consultant, Business Systems Analysis | Toronto, ON | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Business-Systems-Analysis_2626360?utm_source=zapply) |
-| **Canadian Tire** | Digital Customer Experience Student - Summer 2027 (4 months) | Oakville, ON | 14m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Motorola Solutions** | Site Reliability Engineer - ECM | Gatineau | 42m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Site-Reliability-Engineer---ECM_R69845?utm_source=zapply) |
-| **Plains GP Holdings** | Coordinator, Health, Safety, & Environmental | Calgary, AB | 42m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plains.wd1.myworkdayjobs.com/plains/job/Calgary-AB/Specialist--Regulator_R0015295?utm_source=zapply) |
+| **Thermo Fisher Scientific** | Medical Information Nurse I | Montreal | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Montreal-Canada/Medical-Information-Specialist-1_R-01377494-1?utm_source=zapply) |
+| **Motorola Solutions** | Site Reliability Engineer - ECM | Gatineau | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Site-Reliability-Engineer---ECM_R69845?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **CIBC** | Universal Banker (4 months contract) | Winnipeg, MB | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Winnipeg-MB/Universal-Banker--4-months-contract-_2626976?utm_source=zapply) |
+| **CIBC** | Consultant, Business Systems Analysis | Toronto, ON | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Business-Systems-Analysis_2626360?utm_source=zapply) |
+| **Canadian Tire** | Digital Customer Experience Student - Summer 2027 (4 months) | Oakville, ON | 22m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=zapply) |
+| **Plains GP Holdings** | Coordinator, Health, Safety, & Environmental | Calgary, AB | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plains.wd1.myworkdayjobs.com/plains/job/Calgary-AB/Specialist--Regulator_R0015295?utm_source=zapply) |
 | **Zebra** | Design Assurance Engineer -Machine Vision | Mississauga | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Mississauga-Canada/Design-Assurance-Engineer--Machine-Vision_JR104410?utm_source=zapply) |
 | **Johnson Controls** | Technical Project Manager | Nisku-Alberta-Canada | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Technical-Project-Manager_WD30287976?utm_source=zapply) |
-| **Wells Fargo** | Credit Product Portfolio Specialist | Mississauga | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/Mississauga-Canada/Credit-Product-Portfolio-Specialist_R-590346?utm_source=zapply) |
+| **Wells Fargo** | Credit Product Portfolio Specialist | Mississauga | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/Mississauga-Canada/Credit-Product-Portfolio-Specialist_R-590346?utm_source=zapply) |
 | **Lightspeed** | Manager, Revenue Accounting | Montreal, QC | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/a3f53e31-b62c-4bc2-b375-f52c97dfd149?utm_source=zapply) |
 | **BMO** | Agile Center of Excellence, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148?utm_source=zapply) |
 | **BMO** | Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168?utm_source=zapply) |
 | **BMO** | Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-2?utm_source=zapply) |
 | **Lightspeed** | Analyst, Internal Audit | Toronto, ON | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/5d123c47-2f56-42c2-9206-16d0d1733dc9?utm_source=zapply) |
-| **Lightspeed** | Analyste, Audit interne | Montreal, QC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/3b9d9382-35b8-406c-b84b-264938b6f338?utm_source=zapply) |
-| **TD Synnex** | LC Associate - CONV | Calgary, AB | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Calgary-AB/LC-Associate---CONV_R59347?utm_source=zapply) |
+| **Lightspeed** | Analyste, Audit interne | Montreal, QC | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/3b9d9382-35b8-406c-b84b-264938b6f338?utm_source=zapply) |
+| **TD Synnex** | LC Associate - CONV | Calgary, AB | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Calgary-AB/LC-Associate---CONV_R59347?utm_source=zapply) |
 | **Fresenius Medical Care** | Registered Nurse | Alice Springs, NT | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Registered-Nurse_R0270492-1?utm_source=zapply) |
 | **Fresenius Medical Care** | RN Nurse 2 Year 8 NT | Katherine, NT | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Katherine-NT/RN-Nurse-2-Year-8-NT_R0280261?utm_source=zapply) |
 | **Walmart** | (CAN) Meat Associate | Prince George, BC | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Prince-George-BC/XMLNAME--CAN--Meat-Associate_R-2747610?utm_source=zapply) |
@@ -521,9 +521,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **JLL** | Mech and Robotics Tech | Acheson, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Acheson-AB/Mech-and-Robotics-Tech_REQ552130-1?utm_source=zapply) |
 | **WSP** | Mechanical Designer | Sudbury, ON | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101898?utm_source=zapply) |
 | **Amazon** | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027?utm_source=zapply) |
-| **Fortinet** | ETAC Specialist | Burnaby, BC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25501?utm_source=zapply) |
 | **WSP** | Experienced Materials Technician - Terrace, BC | Terrace, BC | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101847?utm_source=zapply) |
 | **WSP** | Intermediate Materials Technician - Whitehorse, YT | Whitehorse, YT | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101857?utm_source=zapply) |
+| **Fortinet** | ETAC Specialist | Burnaby, BC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25501?utm_source=zapply) |
 | **Kent Building Supplies** | Replenishment Associate | Moncton, NB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14026?utm_source=zapply) |
 | **Thales** | Digital Compliance Manager | Montreal | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Montreal/Digital-Compliance-Manager_R0351218-2?utm_source=zapply) |
 | **Eaton** | Product Engineering Specialist | Edmonton | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240816825?utm_source=zapply) |
@@ -556,7 +556,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Teledyne** | Manufacturing Process Operator (Evening shift, entry level) | Canada - Edmonton, AB | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---Evening-Shift_REQ36602?utm_source=zapply) |
 | **Teledyne** | Manufacturing Process Operator (Weekend day shift, entry level) | Canada - Edmonton, AB | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Edmonton-AB/Manufacturing-Process-Operator---WKND-Day-Shift_REQ36596?utm_source=zapply) |
 | **Benevity** | Client End User Services - 14 Month Term | Toronto, ON | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/benevity/1448ebcd-64b0-4d8e-8863-6b95e335c5d3?utm_source=zapply) |
-| **BeyondTrust** | Cyber Defense Engineer | United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -643,7 +642,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2591 current opportunities from 245 companies**
+**🎯 2593 current opportunities from 247 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
