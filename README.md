@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2534-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2529-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-307-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-238-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -411,7 +411,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Canadian Tire** | Delivery Program Manager | Toronto, ON | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Delivery-Program-Manager_JR168305-1?utm_source=zapply) |
 | **Cummins** | Engine Field Service Technician - Local 14x14 | Fort McMurray, AB | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437174?utm_source=zapply) |
 | **Kent Building Supplies** | Program Manager, Halifax-class Design Agent | Dartmouth, NS | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/13958?utm_source=zapply) |
-| **Baxter International** | QC Microbiology Project Support | Alliston | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Alliston-Ontario/QC-Microbiology-Project-Support_JR-214805-1?utm_source=zapply) |
 | **Caterpillar** | Field Service Representative (Gas Turbines) | Rowville | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Rowville-Victoria/Field-Service-Representative--Gas-Turbines-_R0000408096-1?utm_source=zapply) |
 | **BeyondTrust** | Enterprise Customer Success Manager | United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8477192?utm_source=zapply) |
 | **1Password** | IT Support Engineer | Remote | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/1password/18e4123e-3edf-4ee5-9b08-f05c9a20b278?utm_source=zapply) |
@@ -451,7 +450,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Fresenius Medical Care** | Registered Nurse | Alice Springs, NT | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Registered-Nurse_R0270492-1?utm_source=zapply) |
 | **Fresenius Medical Care** | RN Nurse 2 Year 8 NT | Katherine, NT | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Katherine-NT/RN-Nurse-2-Year-8-NT_R0280261?utm_source=zapply) |
 | **Tailscale** | Manager, SMB Sales | Canada | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4767269005?utm_source=zapply) |
@@ -461,8 +460,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lightspeed** | Analyst, Internal Audit | Toronto, ON | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/5d123c47-2f56-42c2-9206-16d0d1733dc9?utm_source=zapply) |
 | **Lightspeed** | Analyste, Audit interne | Montreal, QC | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/3b9d9382-35b8-406c-b84b-264938b6f338?utm_source=zapply) |
 | **TD Synnex** | LC Associate - CONV | Calgary, AB | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Calgary-AB/LC-Associate---CONV_R59347?utm_source=zapply) |
-| **Thermo Fisher Scientific** | Medical Information Nurse I | Montreal | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Montreal-Canada/Medical-Information-Specialist-1_R-01377494-1?utm_source=zapply) |
 | **Johnson Controls** | QC Inspector - Welding | Nisku-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/QC-Inspector---Welding_WD30288981?utm_source=zapply) |
+| **Thermo Fisher Scientific** | Medical Information Nurse I | Montreal | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Montreal-Canada/Medical-Information-Specialist-1_R-01377494-1?utm_source=zapply) |
 | **CIBC** | Universal Banker (4 months contract) | Winnipeg, MB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Winnipeg-MB/Universal-Banker--4-months-contract-_2626976?utm_source=zapply) |
 | **CIBC** | Consultant, Business Systems Analysis | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Business-Systems-Analysis_2626360?utm_source=zapply) |
 | **Walmart** | (CAN) Fashion Associate | Timmins, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Timmins-ON/XMLNAME--CAN--Fashion-Associate_R-2747717?utm_source=zapply) |
@@ -637,7 +636,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2534 current opportunities from 238 companies**
+**🎯 2529 current opportunities from 238 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
