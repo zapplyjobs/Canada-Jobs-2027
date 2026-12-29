@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Coca-Cola** | Consultant, Safety, Environmental and Security | Canada - ON - Peterborough | 47m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Consultant--Safety--Environmental-and-Security_R-148063?utm_source=zapply) |
+| **Coca-Cola** | Consultant, Safety, Environmental and Security | Canada - ON - Peterborough | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Consultant--Safety--Environmental-and-Security_R-148063?utm_source=zapply) |
 | **Citi** | Senior Java Back - End Developer - Assistant Vice President | Mississauga Ontario Canada | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Senior-Java-Back---End-Developer---Assistant-Vice-President_261000691?utm_source=zapply) |
 | **BMO** | Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1?utm_source=zapply) |
 | **BMO** | Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1?utm_source=zapply) |
@@ -255,8 +255,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Workday Inc** | Software Development Engineer in Test, Evisort AI | BC | 55m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-BC-Vancouver/Software-Development-Engineer-in-Test--Evisort-AI_JR-0111106?utm_source=zapply) |
-| **JLL** | Assistant Maintenance Manager | St. Thomas, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/St-Thomas-ON/Assistant-Maintenance-Manager_REQ556684?utm_source=zapply) |
+| **Workday Inc** | Software Development Engineer in Test, Evisort AI | BC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-BC-Vancouver/Software-Development-Engineer-in-Test--Evisort-AI_JR-0111106?utm_source=zapply) |
+| **JLL** | Assistant Maintenance Manager | St. Thomas, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/St-Thomas-ON/Assistant-Maintenance-Manager_REQ556684?utm_source=zapply) |
 | **BMO** | Private Wealth Administrative Assistant - Kamloops BC, Summer 2027 (Co-op/Internship) - 4 months | Kamloops, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Kamloops-BC-CAN/Private-Wealth-Administrative-Assistant---Kamloops-BC--Summer-2027--Co-op-Internship----4-months_R260034409?utm_source=zapply) |
 | **Lightspeed** | Gestionnaire, Comptabilité des revenus | Montreal, QC | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/b581783b-22f3-4e92-817f-d1df1effd3f6?utm_source=zapply) |
 | **Nike** | Retail Associate, FT - Niagara On The Lake | Ontario | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Ontario-Canada/Retail-Associate--FT---Niagara-On-The-Lake_R-99019?utm_source=zapply) |
@@ -449,9 +449,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Johnson Controls** | QC Inspector - Welding | Nisku-Alberta-Canada | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/QC-Inspector---Welding_WD30288981?utm_source=zapply) |
-| **Plains GP Holdings** | Coordinator, Health, Safety, & Environmental | Calgary, AB | 56m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plains.wd1.myworkdayjobs.com/plains/job/Calgary-AB/Specialist--Regulator_R0015295?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Johnson Controls** | QC Inspector - Welding | Nisku-Alberta-Canada | 40m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/QC-Inspector---Welding_WD30288981?utm_source=zapply) |
+| **Plains GP Holdings** | Coordinator, Health, Safety, & Environmental | Calgary, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plains.wd1.myworkdayjobs.com/plains/job/Calgary-AB/Specialist--Regulator_R0015295?utm_source=zapply) |
 | **Zebra** | Design Assurance Engineer -Machine Vision | Mississauga | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Mississauga-Canada/Design-Assurance-Engineer--Machine-Vision_JR104410?utm_source=zapply) |
 | **Fresenius Medical Care** | Registered Nurse | Alice Springs, NT | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Registered-Nurse_R0270492-1?utm_source=zapply) |
 | **Fresenius Medical Care** | RN Nurse 2 Year 8 NT | Katherine, NT | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Katherine-NT/RN-Nurse-2-Year-8-NT_R0280261?utm_source=zapply) |
