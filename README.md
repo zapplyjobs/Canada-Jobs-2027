@@ -447,7 +447,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Plains GP Holdings** | Coordinator, Health, Safety, & Environmental | Calgary, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plains.wd1.myworkdayjobs.com/plains/job/Calgary-AB/Specialist--Regulator_R0015295?utm_source=zapply) |
 | **Zebra** | Design Assurance Engineer -Machine Vision | Mississauga | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Mississauga-Canada/Design-Assurance-Engineer--Machine-Vision_JR104410?utm_source=zapply) |
 | **Fresenius Medical Care** | Registered Nurse | Alice Springs, NT | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Alice-Springs-NT/Registered-Nurse_R0270492-1?utm_source=zapply) |
