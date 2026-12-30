@@ -441,7 +441,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Services Assistant | Katherine, NT | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Katherine-NT/Patient-Services-Assistant_R0279238?utm_source=zapply) |
 | **Manulife** | Mortgage Specialist | CAN | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-British-Columbia---Full-Time-Remote/Mortgage-Specialist_JR26081174-3?utm_source=zapply) |
 | **Manulife** | Field Supervision Analyst | Waterloo | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Field-Supervision-Analyst_JR26120171-1?utm_source=zapply) |
