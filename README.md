@@ -365,7 +365,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **Generac** | Systems Support Specialist II | Toronto | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Systems-Support-Specialist-II_JR19207?utm_source=zapply) |
 | **Wells Fargo** | Business Relationship Support Specialist | Montreal Canada +1 more | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/Montreal-Canada/Business-Relationship-Support-Specialist_R-591800?utm_source=zapply) |
-| **Manulife** | Operations Support Analyst | Montreal Quebec +3 more | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Montreal-Quebec/Analyste--Support-aux-Oprations_JR26120728-1?utm_source=zapply) |
+| **Manulife** | Operations Support Analyst | Montreal Quebec +3 more | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Montreal-Quebec/Analyste--Support-aux-Oprations_JR26120728-1?utm_source=zapply) |
 | **Uline** | Customer Support Specialist - Bilingual (French) | Milton Ontario +4 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Milton-Ontario/Customer-Support-Specialist---Bilingual--French-_R2610092-1?utm_source=zapply) |
 | **Walmart** | (CAN) Asset Protection Operations Team Lead | Hanover, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Hanover-ON/XMLNAME--CAN--Asset-Protection-Operations-Team-Lead_R-2749853?utm_source=zapply) |
 | **CIBC** | Manager, Advisor Support  - Bilingual | Montréal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Montral-QC/Manager--Advisor-Support----Bilingual_2626132?utm_source=zapply) |
@@ -440,7 +440,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **GE Aerospace** | Opérateur(trice) de production (permanent) quart de soir | Bromont | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bromont/Oprateur-trice--de-production--permanent-_R5040862-1?utm_source=zapply) |
 | **CIBC** | Financial Services Representative II | Olds, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Olds-AB/Financial-Services-Representative-II_2627031-1?utm_source=zapply) |
 | **CIBC** | Financial Services Representative II | Redwater, AB | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Redwater-AB/Financial-Services-Representative-II_2627078?utm_source=zapply) |
