@@ -251,7 +251,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Uline** | Warehouse Management Trainee | Edmonton AB +2 more | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Warehouse-Management-Trainee_R2610171-1?utm_source=zapply) |
+| **Uline** | Warehouse Management Trainee | Edmonton AB +2 more | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Warehouse-Management-Trainee_R2610171-1?utm_source=zapply) |
 | **TD Bank** | Google AI/ML Platform Engineer II | Toronto | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Senior-Manager---Platform-Engineering---AI---ML_R_1528454?utm_source=zapply) |
 | **TD Bank** | Personal Banking Associate Trainee - Mandarin and/or Cantonese Language Skills Considered an Asset | Burnaby | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Burnaby-British-Columbia/Personal-Banking-Associate-Trainee---Mandarin-and-or-Cantonese-Language-Skills-Considered-an-Asset_R_1528982?utm_source=zapply) |
 | **TD Bank** | Personal Banker Trainee | Oshawa | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Oshawa-Ontario/Personal-Banker-Trainee_R_1518790-1?utm_source=zapply) |
@@ -439,10 +439,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **Uline** | Customer Service Representative - Bilingual (French) | Edmonton AB +2 more | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative---Bilingual--French-_R2610181-1?utm_source=zapply) |
-| **Uline** | Customer Service Representative | Edmonton AB +2 more | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative_R2610177-1?utm_source=zapply) |
-| **Uline** | Sales Account Representative | Calgary, AB | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Calgary-AB/Sales-Account-Representative_R2610178-1?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Uline** | Customer Service Representative - Bilingual (French) | Edmonton AB +2 more | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative---Bilingual--French-_R2610181-1?utm_source=zapply) |
+| **Uline** | Customer Service Representative | Edmonton AB +2 more | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative_R2610177-1?utm_source=zapply) |
+| **Uline** | Sales Account Representative | Calgary, AB | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Calgary-AB/Sales-Account-Representative_R2610178-1?utm_source=zapply) |
 | **Mistral AI** | Infrastructure Solution Architect, Montreal | Montreal, QC | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/mistral.ai/b70211bb-1941-4e9b-87fc-004bf045cf4b?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Prescott | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Prescott-Ontario/Customer-Experience-Associate_R_1521527?utm_source=zapply) |
 | **TD Bank** | Customer Experience Assoicate - St. Hubert (Part-time, 18.75h/week) | Saint-Hubert | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Saint-Hubert-Qubec/Customer-Experience-Assoicate---St-Hubert--Part-time--1875h-week-_R_1529893?utm_source=zapply) |
