@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2513-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2510-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-341-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-226-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -251,7 +251,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Uline** | Warehouse Management Trainee | Edmonton AB +2 more | 45m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Warehouse-Management-Trainee_R2610171-1?utm_source=zapply) |
+| **Uline** | Warehouse Management Trainee | Edmonton AB +2 more | 56m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Warehouse-Management-Trainee_R2610171-1?utm_source=zapply) |
 | **TD Bank** | Google AI/ML Platform Engineer II | Toronto | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Senior-Manager---Platform-Engineering---AI---ML_R_1528454?utm_source=zapply) |
 | **TD Bank** | Personal Banking Associate Trainee - Mandarin and/or Cantonese Language Skills Considered an Asset | Burnaby | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Burnaby-British-Columbia/Personal-Banking-Associate-Trainee---Mandarin-and-or-Cantonese-Language-Skills-Considered-an-Asset_R_1528982?utm_source=zapply) |
 | **TD Bank** | Personal Banker Trainee | Oshawa | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Oshawa-Ontario/Personal-Banker-Trainee_R_1518790-1?utm_source=zapply) |
@@ -439,10 +439,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Uline** | Sales Account Representative | Edmonton AB +4 more | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Sales-Account-Representative_R2610185-1?utm_source=zapply) |
-| **Uline** | Customer Service Representative - Bilingual (French) | Edmonton AB +2 more | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative---Bilingual--French-_R2610181-1?utm_source=zapply) |
-| **Uline** | Customer Service Representative | Edmonton AB +2 more | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative_R2610177-1?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Uline** | Sales Account Representative | Edmonton AB +4 more | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Sales-Account-Representative_R2610185-1?utm_source=zapply) |
+| **Uline** | Customer Service Representative - Bilingual (French) | Edmonton AB +2 more | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative---Bilingual--French-_R2610181-1?utm_source=zapply) |
+| **Uline** | Customer Service Representative | Edmonton AB +2 more | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative_R2610177-1?utm_source=zapply) |
 | **Mistral AI** | Infrastructure Solution Architect, Montreal | Montreal, QC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/mistral.ai/b70211bb-1941-4e9b-87fc-004bf045cf4b?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Prescott | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Prescott-Ontario/Customer-Experience-Associate_R_1521527?utm_source=zapply) |
 | **TD Bank** | Customer Experience Assoicate - St. Hubert (Part-time, 18.75h/week) | Saint-Hubert | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Saint-Hubert-Qubec/Customer-Experience-Assoicate---St-Hubert--Part-time--1875h-week-_R_1529893?utm_source=zapply) |
@@ -451,17 +451,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Asset Protection Associate - Full Time | (CAN) ON OTTAWA 01031 WM SUPER | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-ON-OTTAWA-01031-WM-SUPERCENTER/Asset-Protection-Associate---Full-Time_R-2745946?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | (USA) WA VANCOUVER 02550 WM SUPER | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-VANCOUVER-02550-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2743002?utm_source=zapply) |
 | **Walmart** | Front End Checkout Team Associate | (CAN) MB PORTAGE LA PRAIRIE... | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-PORTAGE-LA-PRAIRIE-03069-WM-SUPERCENTER/Front-End-Checkout-Team-Associate_R-2750295?utm_source=zapply) |
-| **Lightspeed** | Implementation Consultant | Calgary, AB | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/d4ecf44e-e8fd-49ab-9b17-826275c49d45?utm_source=zapply) |
-| **Lightspeed** | Implementation Consultant | Vancouver, BC | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/7e8e3adc-b97a-4556-a7ab-813bbd5598aa?utm_source=zapply) |
-| **Lightspeed** | Conseiller(ère) en mise en œuvre | Montreal, QC | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/3441e6cd-ce5e-4f93-b8cc-d011a7918a6b?utm_source=zapply) |
+| **Lightspeed** | Implementation Consultant | Calgary, AB | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/d4ecf44e-e8fd-49ab-9b17-826275c49d45?utm_source=zapply) |
+| **Lightspeed** | Implementation Consultant | Vancouver, BC | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/7e8e3adc-b97a-4556-a7ab-813bbd5598aa?utm_source=zapply) |
+| **Lightspeed** | Conseiller(ère) en mise en œuvre | Montreal, QC | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/lightspeedhq/3441e6cd-ce5e-4f93-b8cc-d011a7918a6b?utm_source=zapply) |
 | **Johnson Controls** | Project Financial Analyst | Nisku-Alberta-Canada | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Project-Financial-Analyst_WD30286921?utm_source=zapply) |
-| **Fullscript** | Practice Growth Specialist | Ottawa, ON | 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d?utm_source=zapply) |
+| **Fullscript** | Practice Growth Specialist | Ottawa, ON | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d?utm_source=zapply) |
 | **BMO** | Trust Associate, BMO Trust Company | Toronto, ON | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Trust-Associate--BMO-Trust-Company_R260016438?utm_source=zapply) |
 | **Franklin Electric** | Assembler | Montreal | First seen 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/9dc83247-3180-43d5-b508-edede396615a?utm_source=zapply) |
-| **Carbon Engineering Ltd.** | General Application | Squamish, BC | First seen 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carbonengineering.applytojob.com/apply/kQHIjfFrAG/General-Application?utm_source=zapply) |
+| **Carbon Engineering Ltd.** | General Application | Squamish, BC | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carbonengineering.applytojob.com/apply/kQHIjfFrAG/General-Application?utm_source=zapply) |
+| **GE Aerospace** | Opérateur(trice) de production (permanent) quart de soir | Bromont | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bromont/Oprateur-trice--de-production--permanent-_R5040862-1?utm_source=zapply) |
 | **Workday Inc** | Medium Enterprise   Account Executive | Canada ON Toronto +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Toronto/Medium-Enterprise---Account-Executive_JR-0112778-1?utm_source=zapply) |
 | **Curtiss-Wright** | Production Associate, CCA Test (3:30 pm – 12:00 midnight) | Canada-Ottawa | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/Canada-Ottawa/Production-Associate--CCA-Test--3-30-pm---12-00-midnight-_JR13696?utm_source=zapply) |
-| **GE Aerospace** | Opérateur(trice) de production (permanent) quart de soir | Bromont | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bromont/Oprateur-trice--de-production--permanent-_R5040862-1?utm_source=zapply) |
 | **Thomson Reuters** | Legal Publisher | Montreal Quebec | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Montreal-Quebec/Legal-Publisher_JREQ205052?utm_source=zapply) |
 | **Johnson Controls** | Fire Alarm Service Technician | Calgary-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Calgary-Alberta-Canada/Fire-Alarm-Service-Technician_WD30288687?utm_source=zapply) |
 | **Johnson Controls** | HVAC Controls Service Technician | Concord-Ontario-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Concord-Ontario-Canada/HVAC-Controls-Service-Technician_WD30288930?utm_source=zapply) |
@@ -481,8 +481,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Citi** | Project Senior Analyst- Assistant Vice President | Mississauga Ontario Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Project-Senior-Analyst--Assistant-Vice-President_261012738-1?utm_source=zapply) |
 | **Sysco** | Sales Consultant I | Sysco Southwestern Ontario | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Southwestern-Ontario/Sales-Consultant-I_R277382?utm_source=zapply) |
 | **Amazon** | Data Engineer II, TMAT Data Engineering | Toronto, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10639546/data-engineer-ii-tmat-data-engineering?utm_source=zapply) |
-| **Fortinet** | Recruiting Manager, Canada | Burnaby, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25574?utm_source=zapply) |
 | **Hilton** | Barista/Grab & Go - Hilton Mississauga Meadowvale | Mississauga, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236156?utm_source=zapply) |
+| **Fortinet** | Recruiting Manager, Canada | Burnaby, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25574?utm_source=zapply) |
 | **UPS** | Administrative Assistant | LACHINE | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046486EXTERNALENGLOBAL/Administrative-Assistant?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Day Shift | CALEDON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045615EXTERNALENGLOBAL/Warehouse-Worker-Day-Shift?utm_source=zapply) |
 | **Sherwin-Williams** | Store Associate | Windsor, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2632088?utm_source=zapply) |
@@ -492,10 +492,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kent Building Supplies** | Order Picker | Moncton, NB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14060?utm_source=zapply) |
 | **Parsons** | EIT- Municipal Roads | ON, CA | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Toronto/EIT--Municipal-Roads_R189380?utm_source=zapply) |
 | **Manulife** | Field Supervision Analyst | Waterloo | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Field-Supervision-Analyst_JR26120171-1?utm_source=zapply) |
-| **Nelnet** | Office Manager | CAN - MISSISSAUGA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/CAN---MISSISSAUGA/Office-Manager_R23195?utm_source=zapply) |
-| **Arrow Electronics** | Inside Sales Representative | Ns, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-NS-Halifax-Chain-Lake-Dr-Canada/Inside-Sales-Representative_R250830?utm_source=zapply) |
 | **GE Aerospace** | Responsable Sécurité, conformité | Bromont | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bromont/Responsable-Scurit--conformit_R5045006-2?utm_source=zapply) |
 | **Air Liquide** | Operator Filling Plant / Shipper | Winnipeg, MB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Winnipeg-MB---58-Weston-St/Operator-Filling-Plant---Shipper_R10107904?utm_source=zapply) |
+| **Arrow Electronics** | Inside Sales Representative | Ns, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/CA-NS-Halifax-Chain-Lake-Dr-Canada/Inside-Sales-Representative_R250830?utm_source=zapply) |
+| **Nelnet** | Office Manager | CAN - MISSISSAUGA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/CAN---MISSISSAUGA/Office-Manager_R23195?utm_source=zapply) |
 | **Allstate** | Responsable des ventes et du marché – Multi-agences (Grand Montréal et de la Région de Quebec) | Montreal | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Montreal-Office/Responsable-des-ventes-et-du-march---Multi-agences--Grand-Montral-et-de-la-Rgion-de-Quebec-_R38394?utm_source=zapply) |
 | **Manulife** | Mortgage Specialist | CAN | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-British-Columbia---Full-Time-Remote/Mortgage-Specialist_JR26081174-3?utm_source=zapply) |
 | **PSP Investments** | Advisor, Vendor Governance | Montreal | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Advisor--Vendor-Governance_R4918?utm_source=zapply) |
@@ -625,7 +625,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2513 current opportunities from 226 companies**
+**🎯 2510 current opportunities from 226 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
