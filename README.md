@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2482-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2479-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-355-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-224-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -286,10 +286,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UPS** | Licensed Maintenance Mechanic | SURREY | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047237EXTERNALENGLOBAL/Licensed-Maintenance-Mechanic?utm_source=zapply) |
 | **Cohere** | Senior Associate, Corporate Affairs Events | Toronto, ON +3 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/0ec580d5-8964-4b45-a3a9-56e55d294034?utm_source=zapply) |
 | **Red Bull** | Sales Trainee - Contract | Kamloops, BC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000168783623?utm_source=zapply) |
+| **Amgen** | Gestionnaire de développement de comptes, Maladies rares – Québec | QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Quebec/Gestionnaire-de-dveloppement-de-comptes--Maladies-rares---Qubec_R-265286-1?utm_source=zapply) |
 | **Stanley Black & Decker** | Field Marketing Coordinator Intern - Ottawa / stagiaire Coordonnateur(trice) Marketing Terrain (FMC) | Ottawa | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Ottawa-Ontario-Canada/Field-Marketing-Coordinator-Intern---Ottawa---stagiaire-Coordonnateur-trice--Marketing-Terrain--FMC-_REQ-1000053926?utm_source=zapply) |
 | **Manulife** | Bank - Retail Services Administrator | CAN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-Ontario-Waterloo-500-King-Street-North/Bank---Retail-Services-Administrator_JR26111559-1?utm_source=zapply) |
 | **AstraZeneca** | Regulatory Affairs Clinical Trials Associate | Canada - Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Canada---Mississauga/Regulatory-Affairs-Clinical-Trials-Associate_R-267268-1?utm_source=zapply) |
-| **Amgen** | Gestionnaire de développement de comptes, Maladies rares – Québec | QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/Canada---Quebec/Gestionnaire-de-dveloppement-de-comptes--Maladies-rares---Qubec_R-265286-1?utm_source=zapply) |
 | **Airbnb** | Spécialiste du soutien, Réponse réglementaire | Montreal, QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510955?gh_jid=8510955&utm_source=zapply) |
 | **Airbnb** | Superviseur(e), Réponse réglementaire | Montreal, QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8510573?gh_jid=8510573&utm_source=zapply) |
 | **Qualcomm** | Automotive Infotainment and ADAS Hardware Applications Engineer | Markham | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446722952766?utm_source=zapply) |
@@ -424,7 +424,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Walmart** | Stocking 3 Team Lead | (CAN) BC LANGFORD 03188 WM SUPER | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-BC-LANGFORD-03188-WM-SUPERCENTER/Stocking-3-Team-Lead_R-2750667?utm_source=zapply) |
 | **Walmart** | Front End Checkout Team Associate | Flin Flon, MB | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Flin-Flon-MB/Front-End-Checkout-Team-Associate_R-2750661?utm_source=zapply) |
 | **Walmart** | (CAN) Overnight Associate | (CAN) NL LABRADOR CITY 01035... | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-NL-LABRADOR-CITY-01035-WAL-MART/XMLNAME--CAN--Overnight-Associate_R-2750658?utm_source=zapply) |
@@ -438,12 +438,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Goldman Sachs** | 2028   Americas   Toronto   Investment Banking, Classic   Summer Analyst | Toronto, ON | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189882?utm_source=zapply) |
 | **Kent Building Supplies** | Labourer - Sussex Sawmill | Sussex, NB | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14007?utm_source=zapply) |
 | **FacilityOS** | Business Development Representative | Toronto, ON | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/facilityos/865a93ac-5b1a-44e5-885c-702ed0b25d30?utm_source=zapply) |
-| **Palo Alto Networks** | Named Account Manager - Public Sector | Fredericton Canada +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Fredericton-Canada/Named-Account-Manager---Public-Sector_JR-025957?utm_source=zapply) |
-| **Coca-Cola** | Production Utility - $26.70/HR - Rotating Shifts | Canada - ON - Peterborough | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Production-Utility----2670-HR---Rotating-Shifts_R-149851?utm_source=zapply) |
-| **Coca-Cola** | Production Operator, $32.60/hr (Rotating 7am-7pm / 7pm-7am schedule) | Canada - ON - Peterborough | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Production-Operator---3260-hr--Rotating-7am-7pm---7pm-7am-schedule-_R-150001?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate | Calgary, AB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Calgary-AB/Client-Engagement-Associate_2625902-1?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate \[Hourly\] | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Client-Engagement-Associate--Hourly-_2627144?utm_source=zapply) |
 | **CIBC** | 101770 - Financial Services Representative II | Penticton, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Penticton-BC/XMLNAME-101770---Financial-Services-Representative-II_2627067?utm_source=zapply) |
+| **Palo Alto Networks** | Named Account Manager - Public Sector | Fredericton Canada +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Fredericton-Canada/Named-Account-Manager---Public-Sector_JR-025957?utm_source=zapply) |
+| **Coca-Cola** | Production Utility - $26.70/HR - Rotating Shifts | Canada - ON - Peterborough | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Production-Utility----2670-HR---Rotating-Shifts_R-149851?utm_source=zapply) |
+| **Coca-Cola** | Production Operator, $32.60/hr (Rotating 7am-7pm / 7pm-7am schedule) | Canada - ON - Peterborough | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Production-Operator---3260-hr--Rotating-7am-7pm---7pm-7am-schedule-_R-150001?utm_source=zapply) |
 | **Manulife** | Investigation Analyst – Provider Risk | Waterloo Ontario +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Investigation-Analyst---Provider-Risk_JR26121301-1?utm_source=zapply) |
 | **Manulife** | Investigation Analyst – Member Risk | Waterloo Ontario +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Investigation-Analyst---Member-Risk_JR26121293-2?utm_source=zapply) |
 | **BMO** | Business Development Manager | Vancouver, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Business-Development-Manager_R260030452?utm_source=zapply) |
@@ -473,8 +473,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Fullscript** | Practice Growth Specialist | Ottawa, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d?utm_source=zapply) |
 | **Franklin Electric** | Assembler | Montreal | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/9dc83247-3180-43d5-b508-edede396615a?utm_source=zapply) |
 | **Workday Inc** | Medium Enterprise   Account Executive | Canada ON Toronto +2 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Toronto/Medium-Enterprise---Account-Executive_JR-0112778-1?utm_source=zapply) |
-| **Carbon Engineering Ltd.** | General Application | Squamish, BC | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carbonengineering.applytojob.com/apply/kQHIjfFrAG/General-Application?utm_source=zapply) |
 | **Thomson Reuters** | Legal Publisher | Montreal Quebec | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Montreal-Quebec/Legal-Publisher_JREQ205052?utm_source=zapply) |
+| **Carbon Engineering Ltd.** | General Application | Squamish, BC | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carbonengineering.applytojob.com/apply/kQHIjfFrAG/General-Application?utm_source=zapply) |
 | **Allstate** | ALLSTATE SALES AGENT | St. Albert-Lethbridge Agency | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/St-Albert-Lethbridge-Agency/ALLSTATE-SALES-AGENT_R38412?utm_source=zapply) |
 | **Canadian Tire** | Department Manager, Shepard | Calgary, AB | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Calgary-AB/Department-Manager--Shepard_JR169872?utm_source=zapply) |
 | **Canadian Tire** | Field Merchandiser | Mobile Location Ontario F009 +1... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mobile-Location-Ontario-F009/Field-Merchandiser_JR168273?utm_source=zapply) |
@@ -610,7 +610,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2482 current opportunities from 224 companies**
+**🎯 2479 current opportunities from 224 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
