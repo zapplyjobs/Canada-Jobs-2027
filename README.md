@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2571-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2570-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-366-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-224-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -187,8 +187,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Stryker** | Software Test Engineer, Co-op | Burnaby | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Burnaby-Canada/Software-Test-Engineer--Co-op_R576931?utm_source=zapply) |
 | **Stantec** | Electrical Engineering Student - Buildings (Summer 2027) - 12-16 Month Term | Calgary, AB | 4w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007930?utm_source=zapply) |
 | **ABB** | Electrical Engineering Intern-Winter 2027 | Saint-Laurent | 4w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Saint-Laurent-Quebec-Canada/Electrical-Engineering-Intern-Winter-2027_JR00054491?utm_source=zapply) |
-| **Altera** | FPGA Design Verification Intern | Toronto | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440?utm_source=zapply) |
 | **Danaher** | Hardware Engineering Co-op | Concord | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Concord-Ontario-Canada/Hardware-Engineering-Co-op_R1317537?utm_source=zapply) |
+| **Altera** | FPGA Design Verification Intern | Toronto | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440?utm_source=zapply) |
 | **Honeywell Aerospace** | Intern Bachelors Electrical Engineer | Mississauga, ON | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129892?utm_source=zapply) |
 | **NVIDIA** | ASIC Verification Intern - Summer 2027 | Canada | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Canada-Toronto/ASIC-Verification-Intern---Summer-2027_JR2027982?utm_source=zapply) |
 | **Stantec** | Electrical Engineering Student – Water (Summer 2027) | Burnaby, BC | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008921?utm_source=zapply) |
@@ -428,7 +428,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Sysco** | Packer | Freshpoint Vancouver | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Vancouver/Packer_R256233?utm_source=zapply) |
 | **Walmart** | (CAN) Overnight Associate | (CAN) AB EDMONTON 01146 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-EDMONTON-01146-WM-SUPERCENTER/XMLNAME--CAN--Overnight-Associate_R-2750466?utm_source=zapply) |
 | **Walmart** | Stocking 3 Team Lead | (CAN) BC LANGFORD 03188 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-BC-LANGFORD-03188-WM-SUPERCENTER/Stocking-3-Team-Lead_R-2750667?utm_source=zapply) |
@@ -445,11 +445,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Goldman Sachs** | 2028   Americas   Toronto   Investment Banking, Classic   Summer Analyst | Toronto, ON | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189882?utm_source=zapply) |
 | **Kent Building Supplies** | Labourer - Sussex Sawmill | Sussex, NB | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14007?utm_source=zapply) |
 | **FacilityOS** | Business Development Representative | Toronto, ON | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/facilityos/865a93ac-5b1a-44e5-885c-702ed0b25d30?utm_source=zapply) |
-| **Manulife** | Investigation Analyst – Provider Risk | Waterloo Ontario +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Investigation-Analyst---Provider-Risk_JR26121301-1?utm_source=zapply) |
-| **Manulife** | Investigation Analyst – Member Risk | Waterloo Ontario +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Investigation-Analyst---Member-Risk_JR26121293-2?utm_source=zapply) |
 | **Envista Holdings** | Sales Representative (Contract) | Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://envista.wd1.myworkdayjobs.com/envistacareers/job/Canada-Ontario-Mississauga/Sales-Representative--Contract-_R5028168?utm_source=zapply) |
 | **Johnson Controls** | HVAC Controls Service Technician | Richmond Hill-Ontario-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Richmond-Hill-Ontario-Canada/HVAC-Controls-Service-Technician_WD30285935?utm_source=zapply) |
 | **Johnson Controls** | Fire Alarm Inspector | Edmonton-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Edmonton-Alberta-Canada/Fire-Alarm-Inspector_WD30289051?utm_source=zapply) |
+| **Manulife** | Investigation Analyst – Provider Risk | Waterloo Ontario +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Investigation-Analyst---Provider-Risk_JR26121301-1?utm_source=zapply) |
+| **Manulife** | Investigation Analyst – Member Risk | Waterloo Ontario +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Investigation-Analyst---Member-Risk_JR26121293-2?utm_source=zapply) |
 | **Coca-Cola** | Production Utility - $26.70/HR - Rotating Shifts | Canada - ON - Peterborough | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Production-Utility----2670-HR---Rotating-Shifts_R-149851?utm_source=zapply) |
 | **Coca-Cola** | Production Operator, $32.60/hr (Rotating 7am-7pm / 7pm-7am schedule) | Canada - ON - Peterborough | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Canada---ON---Peterborough/Production-Operator---3260-hr--Rotating-7am-7pm---7pm-7am-schedule-_R-150001?utm_source=zapply) |
 | **Uline** | Warehouse Associate - Days | Edmonton AB +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Warehouse-Associate---Days_R2610187-1?utm_source=zapply) |
@@ -479,9 +479,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Fullscript** | Practice Growth Specialist | Ottawa, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d?utm_source=zapply) |
 | **Franklin Electric** | Assembler | Montreal | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/9dc83247-3180-43d5-b508-edede396615a?utm_source=zapply) |
 | **Carbon Engineering Ltd.** | General Application | Squamish, BC | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carbonengineering.applytojob.com/apply/kQHIjfFrAG/General-Application?utm_source=zapply) |
+| **Allstate** | ALLSTATE SALES AGENT | St. Albert-Lethbridge Agency | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/St-Albert-Lethbridge-Agency/ALLSTATE-SALES-AGENT_R38412?utm_source=zapply) |
 | **Thomson Reuters** | Legal Publisher | Montreal Quebec | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Montreal-Quebec/Legal-Publisher_JREQ205052?utm_source=zapply) |
 | **Workday Inc** | Medium Enterprise   Account Executive | Canada ON Toronto +2 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Toronto/Medium-Enterprise---Account-Executive_JR-0112778-1?utm_source=zapply) |
-| **Allstate** | ALLSTATE SALES AGENT | St. Albert-Lethbridge Agency | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/St-Albert-Lethbridge-Agency/ALLSTATE-SALES-AGENT_R38412?utm_source=zapply) |
 | **Teledyne** | Professionnel en Alignement | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-en-Alignement_REQ38761-1?utm_source=zapply) |
 | **Teledyne** | Technologue en inspection automatisée- Quart de soir | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-en-inspection-automatise--Quart-de-soir_REQ38710?utm_source=zapply) |
 | **Teledyne** | Professionnel intégration | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-intgration_REQ38713?utm_source=zapply) |
@@ -497,9 +497,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UPS** | Administrative Assistant | LACHINE | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046486EXTERNALENGLOBAL/Administrative-Assistant?utm_source=zapply) |
 | **UPS** | Warehouse Worker - Day Shift | CALEDON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045615EXTERNALENGLOBAL/Warehouse-Worker-Day-Shift?utm_source=zapply) |
 | **Parsons** | EIT- Municipal Roads | ON, CA | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/CA---ON-Toronto/EIT--Municipal-Roads_R189380?utm_source=zapply) |
+| **Allstate** | Responsable des ventes et du marché – Multi-agences (Grand Montréal et de la Région de Quebec) | Montreal | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Montreal-Office/Responsable-des-ventes-et-du-march---Multi-agences--Grand-Montral-et-de-la-Rgion-de-Quebec-_R38394?utm_source=zapply) |
 | **Nelnet** | Office Manager | CAN - MISSISSAUGA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/CAN---MISSISSAUGA/Office-Manager_R23195?utm_source=zapply) |
 | **PSP Investments** | Advisor, Vendor Governance | Montreal | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Advisor--Vendor-Governance_R4918?utm_source=zapply) |
-| **Allstate** | Responsable des ventes et du marché – Multi-agences (Grand Montréal et de la Région de Quebec) | Montreal | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Montreal-Office/Responsable-des-ventes-et-du-march---Multi-agences--Grand-Montral-et-de-la-Rgion-de-Quebec-_R38394?utm_source=zapply) |
 | **JLL** | Mech and Robotics Tech | Burnaby, BC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Burnaby-BC/Mech-and-Robotics-Tech_REQ549049?utm_source=zapply) |
 | **JLL** | Mech and Robotics Tech | Acheson, AB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Acheson-AB/Mech-and-Robotics-Tech_REQ551319?utm_source=zapply) |
 | **JLL** | Mech and Robotics Tech | Langley, BC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Langley-BC/Mech-and-Robotics-Tech_REQ557402-1?utm_source=zapply) |
@@ -614,7 +614,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2571 current opportunities from 224 companies**
+**🎯 2570 current opportunities from 224 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
