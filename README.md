@@ -424,8 +424,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **EliseAI** | Solution Engineer (Product Expert)   Housing | Toronto, ON | 42m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/52c9713f-6c64-45bb-b63d-bc3f0d95821a?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **EliseAI** | Solution Engineer (Product Expert)   Housing | Toronto, ON | 48m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/52c9713f-6c64-45bb-b63d-bc3f0d95821a?utm_source=zapply) |
 | **Walmart** | Stocking 3 Team Lead | (CAN) BC LANGFORD 03188 WM SUPER | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-BC-LANGFORD-03188-WM-SUPERCENTER/Stocking-3-Team-Lead_R-2750667?utm_source=zapply) |
 | **Walmart** | Front End Checkout Team Associate | Flin Flon, MB | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Flin-Flon-MB/Front-End-Checkout-Team-Associate_R-2750661?utm_source=zapply) |
 | **Walmart** | (CAN) Overnight Associate | (CAN) NL LABRADOR CITY 01035... | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-NL-LABRADOR-CITY-01035-WAL-MART/XMLNAME--CAN--Overnight-Associate_R-2750658?utm_source=zapply) |
