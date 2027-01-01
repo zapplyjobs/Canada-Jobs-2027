@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2521-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2519-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-354-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-220-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,7 +65,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Qualcomm** | AI/Machine Learning Engineer (Embedded Systems, Inference Efficiency) | Markham | First seen 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446720207388?utm_source=zapply) |
 | **TD Bank** | Software Engineer II (Java and Angular) | Toronto | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II--Java-and-Angular-_R_1527942?utm_source=zapply) |
 | **Autodesk** | Software Applications Developer | AMER - Canada - Ontario -... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155203445?utm_source=zapply) |
 | **BMO** | Developer - Data, AI, Platform & Support | Toronto, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Developer---Data--AI--Platform---Support_R260024870?utm_source=zapply) |
@@ -147,6 +146,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Nokia** | Embedded C/C++ SW Developer Co-op/Intern | Canada | 2026-10-15 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41311?utm_source=zapply) |
 | **Pinterest** | Software Engineering Intern 2027 (Toronto) | Toronto, ON | 2026-10-01 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.pinterestcareers.com/jobs/?gh_jid=8138039&utm_source=zapply) |
 | **Tower Research Capital** | Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027) | Montreal | 2026-09-17 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tower-research.com/open-positions/?gh_jid=8212179&utm_source=zapply) |
+| **Qualcomm** | FY27 Intern - Firmware/Embedded Software Engineering Internship - Canada (12 or 16 months) | Toronto | 2026-09-17 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446721141411?utm_source=zapply) |
 | **Fivetran** | Software Engineer | Toronto, ON | 2026-09-14 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.fivetran.com/careers/job?gh_jid=7818394003&utm_source=zapply) |
 | **Lyft** | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto | 2026-09-11 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002&utm_source=zapply) |
 | **Stripe** | Software Engineer, Intern (Summer) | Toronto | 2026-08-31 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://stripe.com/jobs/search?gh_jid=8130805&utm_source=zapply) |
@@ -418,7 +418,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 45m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **EliseAI** | Product Solutions Analyst   Housing | Toronto, ON | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/8a64fc95-7b79-4cb4-babc-65c3503d01b5?utm_source=zapply) |
 | **TD Bank** | Personal Banking Associate | St. Albert | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/St-Albert-Alberta/Personal-Banking-Associate_R_1529602?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Winnipeg | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate_R_1527296?utm_source=zapply) |
@@ -434,6 +434,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Goldman Sachs** | 2028   Americas   Calgary   FICC and Equities, Sales and Trading   Summer Analyst | Calgary, AB | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189868?utm_source=zapply) |
 | **Goldman Sachs** | 2028   Americas   Toronto   Investment Banking, Classic   Summer Analyst | Toronto, ON | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189882?utm_source=zapply) |
 | **Kent Building Supplies** | Labourer - Sussex Sawmill | Sussex, NB | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14007?utm_source=zapply) |
+| **Sysco** | Packer | Freshpoint Vancouver | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Vancouver/Packer_R256233?utm_source=zapply) |
 | **BMO** | Consultation Helpline Specialist (English Only) | Remote | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/REMOTETELETRAVAIL-ON-CAN/Consultation-Helpline-Specialist--English-Only-_R260032731?utm_source=zapply) |
 | **BMO** | Business Development Manager | Vancouver, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Business-Development-Manager_R260030452?utm_source=zapply) |
 | **BMO** | Customer Service Representative | Victoria, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Victoria-BC-CAN/Customer-Service-Representative_R260034709?utm_source=zapply) |
@@ -453,7 +454,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Johnson Controls** | Fire Alarm Inspector | Edmonton-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Edmonton-Alberta-Canada/Fire-Alarm-Inspector_WD30289051?utm_source=zapply) |
 | **Envista Holdings** | Sales Representative (Contract) | Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://envista.wd1.myworkdayjobs.com/envistacareers/job/Canada-Ontario-Mississauga/Sales-Representative--Contract-_R5028168?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Chesterville | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Chesterville-Ontario/Customer-Experience-Associate_R_1529862?utm_source=zapply) |
-| **Sysco** | Packer | Freshpoint Vancouver | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Vancouver/Packer_R256233?utm_source=zapply) |
 | **Mistral AI** | Infrastructure Solution Architect, Montreal | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/mistral.ai/b70211bb-1941-4e9b-87fc-004bf045cf4b?utm_source=zapply) |
 | **Sysco** | Culinary Specialist 12-18 Month Contract | Vancouver | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Vancouver-Canada/Culinary-Specialist-12-18-Month-Contract_R280647?utm_source=zapply) |
 | **Sherwin-Williams** | Store Associate | Windsor, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2632095?utm_source=zapply) |
@@ -463,10 +463,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Fortinet** | Inside Territory Account Manager | Vancouver, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25588?utm_source=zapply) |
 | **UL Solutions** | Consultant | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11846?utm_source=zapply) |
 | **GE Aerospace** | Opérateur(trice) de production (permanent) quart de soir | Bromont | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bromont/Oprateur-trice--de-production--permanent-_R5040862-1?utm_source=zapply) |
+| **Allstate** | ALLSTATE SALES AGENT | St. Albert-Lethbridge Agency | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/St-Albert-Lethbridge-Agency/ALLSTATE-SALES-AGENT_R38412?utm_source=zapply) |
 | **Teledyne** | Professionnel en Alignement | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-en-Alignement_REQ38761-1?utm_source=zapply) |
 | **Teledyne** | Technologue en inspection automatisée- Quart de soir | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-en-inspection-automatise--Quart-de-soir_REQ38710?utm_source=zapply) |
 | **Teledyne** | Professionnel intégration | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-intgration_REQ38713?utm_source=zapply) |
-| **Allstate** | ALLSTATE SALES AGENT | St. Albert-Lethbridge Agency | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/St-Albert-Lethbridge-Agency/ALLSTATE-SALES-AGENT_R38412?utm_source=zapply) |
 | **Curtiss-Wright** | Production Associate, CCA Test (3:30 pm – 12:00 midnight) | Canada-Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/Canada-Ottawa/Production-Associate--CCA-Test--3-30-pm---12-00-midnight-_JR13696?utm_source=zapply) |
 | **Stryker** | Sales Representative - Breast Care - Alberta & Saskatchewan | Edmonton Canada +2 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Edmonton-Canada/Sales-Representative---Breast-Care---Alberta---Saskatchewan_R580602?utm_source=zapply) |
 | **Canadian Tire** | Department Manager, Shepard | Calgary, AB | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Calgary-AB/Department-Manager--Shepard_JR169872?utm_source=zapply) |
@@ -604,7 +604,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2521 current opportunities from 220 companies**
+**🎯 2519 current opportunities from 220 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
