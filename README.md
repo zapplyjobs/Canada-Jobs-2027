@@ -16,9 +16,9 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2580-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2577-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-366-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
-  <img src="https://img.shields.io/badge/Companies-225-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-224-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -245,9 +245,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Ottawa, ON | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Ottawa-ON/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2750635?utm_source=zapply) |
-| **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Ottawa, ON | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Ottawa-ON/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2750631?utm_source=zapply) |
-| **Walmart** | (CAN) DAIRY?FROZEN Food & Consumables Team Associate | (CAN) NB FREDERICTON 01067 WM SUPER | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-NB-FREDERICTON-01067-WM-SUPERCENTER/XMLNAME--CAN--DAIRY-FROZEN-Food---Consumables-Team-Associate_R-2750626?utm_source=zapply) |
+| **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Ottawa, ON | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Ottawa-ON/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2750635?utm_source=zapply) |
+| **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Ottawa, ON | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Ottawa-ON/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2750631?utm_source=zapply) |
+| **Walmart** | (CAN) DAIRY?FROZEN Food & Consumables Team Associate | (CAN) NB FREDERICTON 01067 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-NB-FREDERICTON-01067-WM-SUPERCENTER/XMLNAME--CAN--DAIRY-FROZEN-Food---Consumables-Team-Associate_R-2750626?utm_source=zapply) |
 | **BMO** | Manager, Campaign Strategy & Optimization, Business Banking | Toronto, ON | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Manager--Campaign-Strategy---Optimization--Business-Banking_R260034727-1?utm_source=zapply) |
 | **BMO** | Business Banking Relationship Manager Trainee | Toronto ON CAN +1 more | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Banking-Relationship-Manager-Trainee_R260035125?utm_source=zapply) |
 | **BMO** | Business Banking Relationship Manager Trainee | Vernon, BC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Vernon-BC-CAN/Business-Banking-Relationship-Manager-Trainee_R260035126?utm_source=zapply) |
@@ -311,7 +311,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Carrier Global** | Gestionnaire de comptes - Automatisation du bâtiment | LOC13127 3493 Rue Ashby, QC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carrier.wd5.myworkdayjobs.com/jobs/job/LOC13127-3493-Rue-Ashby-Saint-Laurent-QC-H4R-2K3-Canada/Gestionnaire-de-comptes---Automatisation-du-btiment_30214312-1?utm_source=zapply) |
 | **Boeing** | Aircraft Avionic Technician (C-17) | CAN - CFB Trenton | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/CAN---CFB-Trenton-Canada/Aircraft-Avionic-Technician--C-17-_JR2026532574?utm_source=zapply) |
 | **TD Synnex** | AI Pioneer Internship Program - Summer 2027   Programme de stage Pionniers de l’IA - Été 2027 | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437?utm_source=zapply) |
-| **Baxter International** | Customer Supply Chain Specialist | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Customer-Supply-Chain-Specialist_JR-214708-1?utm_source=zapply) |
 | **Manulife** | AI Engineer | Toronto Ontario +2 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/AI-Engineer_JR26111677-1?utm_source=zapply) |
 | **Manulife** | Bilingual Claims Specialist | CAN Quebec Full Time +7 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-Quebec---Full-Time-Remote/Bilingual-Claims-Specialist_JR26111124-1?utm_source=zapply) |
 | **Medtronic** | Regulatory Affairs Specialist (1 year contract) | Brampton | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Brampton-Ontario-Canada/Regulatory-Affairs-Specialist--1-year-contract-_R73616-1?utm_source=zapply) |
@@ -322,6 +321,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **IEM** | Maintenance Technician | Surrey, BC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4562164009?utm_source=zapply) |
 | **IEM** | Maintenance Technician (Night Shift) | Surrey, BC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4562105009?utm_source=zapply) |
 | **Hitachi** | Acheteur maintenance | Quebec | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Quebec-Quebec-Canada/Acheteur-maintenance_R0156325?utm_source=zapply) |
+| **Baxter International** | Customer Supply Chain Specialist | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Customer-Supply-Chain-Specialist_JR-214708-1?utm_source=zapply) |
 | **Allstate** | Claim Advisor Accident Benefits MIG | Can - ON Outside GTA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Can---ON-Outside-GTA-Remote/Claim-Advisor-Accident-Benefits-MIG_R37966?utm_source=zapply) |
 | **Trane Technologies** | 2027 Accelerated Development Program - BrainBox AI | Montreal | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-Accelerated-Development-Program---BrainBox-AI_JR-7611-1?utm_source=zapply) |
 | **Autodesk** | Manager, Campaign Marketing and Content Strategy | AMER - Canada - Quebec - Montreal | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155200778?utm_source=zapply) |
@@ -429,11 +429,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **Sysco** | Packer | Freshpoint Vancouver | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Vancouver/Packer_R256233?utm_source=zapply) |
-| **Walmart** | (CAN) Overnight Associate | (CAN) AB EDMONTON 01146 WM SUPER | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-EDMONTON-01146-WM-SUPERCENTER/XMLNAME--CAN--Overnight-Associate_R-2750466?utm_source=zapply) |
-| **Walmart** | Stocking 3 Team Lead | (CAN) BC LANGFORD 03188 WM SUPER | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-BC-LANGFORD-03188-WM-SUPERCENTER/Stocking-3-Team-Lead_R-2750667?utm_source=zapply) |
-| **Walmart** | Front End Checkout Team Associate | Flin Flon, MB | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Flin-Flon-MB/Front-End-Checkout-Team-Associate_R-2750661?utm_source=zapply) |
+| **Walmart** | (CAN) Overnight Associate | (CAN) AB EDMONTON 01146 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-EDMONTON-01146-WM-SUPERCENTER/XMLNAME--CAN--Overnight-Associate_R-2750466?utm_source=zapply) |
+| **Walmart** | Stocking 3 Team Lead | (CAN) BC LANGFORD 03188 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-BC-LANGFORD-03188-WM-SUPERCENTER/Stocking-3-Team-Lead_R-2750667?utm_source=zapply) |
+| **Walmart** | Front End Checkout Team Associate | Flin Flon, MB | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Flin-Flon-MB/Front-End-Checkout-Team-Associate_R-2750661?utm_source=zapply) |
 | **BMO** | Mortgage Specialist | Victoria, BC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Victoria-BC-CAN/Mortgage-Specialist_R260029216?utm_source=zapply) |
 | **BMO** | Mortgage Specialist | Delta, BC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Delta-BC-CAN/Mortgage-Specialist_R260029375-1?utm_source=zapply) |
 | **BMO** | Mortgage Specialist | Vancouver, BC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Mortgage-Specialist_R260027356?utm_source=zapply) |
@@ -480,8 +480,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Fullscript** | Practice Growth Specialist | Ottawa, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d?utm_source=zapply) |
 | **Franklin Electric** | Assembler | Montreal | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/9dc83247-3180-43d5-b508-edede396615a?utm_source=zapply) |
 | **Carbon Engineering Ltd.** | General Application | Squamish, BC | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carbonengineering.applytojob.com/apply/kQHIjfFrAG/General-Application?utm_source=zapply) |
-| **Thomson Reuters** | Legal Publisher | Montreal Quebec | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Montreal-Quebec/Legal-Publisher_JREQ205052?utm_source=zapply) |
 | **Workday Inc** | Medium Enterprise   Account Executive | Canada ON Toronto +2 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Toronto/Medium-Enterprise---Account-Executive_JR-0112778-1?utm_source=zapply) |
+| **Thomson Reuters** | Legal Publisher | Montreal Quebec | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Montreal-Quebec/Legal-Publisher_JREQ205052?utm_source=zapply) |
 | **Curtiss-Wright** | Production Associate, CCA Test (3:30 pm – 12:00 midnight) | Canada-Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/Canada-Ottawa/Production-Associate--CCA-Test--3-30-pm---12-00-midnight-_JR13696?utm_source=zapply) |
 | **Allstate** | ALLSTATE SALES AGENT | St. Albert-Lethbridge Agency | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/St-Albert-Lethbridge-Agency/ALLSTATE-SALES-AGENT_R38412?utm_source=zapply) |
 | **Teledyne** | Professionnel en Alignement | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-en-Alignement_REQ38761-1?utm_source=zapply) |
@@ -615,7 +615,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2580 current opportunities from 225 companies**
+**🎯 2577 current opportunities from 224 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
