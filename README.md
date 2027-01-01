@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2482-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2480-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-354-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-225-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -424,7 +424,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | CA - Specialist | Canada | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 40m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **EliseAI** | Implementation Specialist   Housing | Toronto, ON | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/fbf773e6-f063-4432-812a-ea566a019f0e?utm_source=zapply) |
 | **EliseAI** | Solution Engineer (Product Expert)   Housing | Toronto, ON | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/52c9713f-6c64-45bb-b63d-bc3f0d95821a?utm_source=zapply) |
 | **Walmart** | Stocking 3 Team Lead | (CAN) BC LANGFORD 03188 WM SUPER | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-BC-LANGFORD-03188-WM-SUPERCENTER/Stocking-3-Team-Lead_R-2750667?utm_source=zapply) |
@@ -441,12 +441,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Goldman Sachs** | 2028   Americas   Toronto   Investment Banking, Classic   Summer Analyst | Toronto, ON | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189882?utm_source=zapply) |
 | **Kent Building Supplies** | Labourer - Sussex Sawmill | Sussex, NB | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14007?utm_source=zapply) |
 | **FacilityOS** | Business Development Representative | Toronto, ON | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/facilityos/865a93ac-5b1a-44e5-885c-702ed0b25d30?utm_source=zapply) |
+| **Palo Alto Networks** | Named Account Manager - Public Sector | Fredericton Canada +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Fredericton-Canada/Named-Account-Manager---Public-Sector_JR-025957?utm_source=zapply) |
 | **Uline** | Customer Service Representative - Bilingual (French) | Edmonton AB +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative---Bilingual--French-_R2610181-1?utm_source=zapply) |
 | **Uline** | Customer Service Representative | Edmonton AB +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative_R2610177-1?utm_source=zapply) |
 | **Uline** | Sales Account Representative | Calgary, AB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Calgary-AB/Sales-Account-Representative_R2610178-1?utm_source=zapply) |
 | **Johnson Controls** | HVAC Controls Service Technician | Richmond Hill-Ontario-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Richmond-Hill-Ontario-Canada/HVAC-Controls-Service-Technician_WD30285935?utm_source=zapply) |
 | **Johnson Controls** | Fire Alarm Inspector | Edmonton-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Edmonton-Alberta-Canada/Fire-Alarm-Inspector_WD30289051?utm_source=zapply) |
-| **Palo Alto Networks** | Named Account Manager - Public Sector | Fredericton Canada +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Fredericton-Canada/Named-Account-Manager---Public-Sector_JR-025957?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate | Calgary, AB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Calgary-AB/Client-Engagement-Associate_2625902-1?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate \[Hourly\] | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Client-Engagement-Associate--Hourly-_2627144?utm_source=zapply) |
 | **CIBC** | 101770 - Financial Services Representative II | Penticton, BC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Penticton-BC/XMLNAME-101770---Financial-Services-Representative-II_2627067?utm_source=zapply) |
@@ -474,13 +474,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GE Aerospace** | Opérateur(trice) de production (permanent) quart de soir | Bromont | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bromont/Oprateur-trice--de-production--permanent-_R5040862-1?utm_source=zapply) |
 | **Johnson Controls** | Project Financial Analyst | Nisku-Alberta-Canada | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Nisku-Alberta-Canada/Project-Financial-Analyst_WD30286921?utm_source=zapply) |
 | **Fullscript** | Practice Growth Specialist | Ottawa, ON | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d?utm_source=zapply) |
-| **Teledyne** | Professionnel de produit | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-de-produit_REQ38751-1?utm_source=zapply) |
-| **Teledyne** | Professionnel en Alignement | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-en-Alignement_REQ38761-1?utm_source=zapply) |
-| **Teledyne** | Technologue en inspection automatisée- Quart de soir | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-en-inspection-automatise--Quart-de-soir_REQ38710?utm_source=zapply) |
-| **Curtiss-Wright** | Production Associate, CCA Test (3:30 pm – 12:00 midnight) | Canada-Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/Canada-Ottawa/Production-Associate--CCA-Test--3-30-pm---12-00-midnight-_JR13696?utm_source=zapply) |
 | **Workday Inc** | Medium Enterprise   Account Executive | Canada ON Toronto +2 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Toronto/Medium-Enterprise---Account-Executive_JR-0112778-1?utm_source=zapply) |
 | **Thomson Reuters** | Legal Publisher | Montreal Quebec | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Montreal-Quebec/Legal-Publisher_JREQ205052?utm_source=zapply) |
 | **Allstate** | ALLSTATE SALES AGENT | St. Albert-Lethbridge Agency | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/St-Albert-Lethbridge-Agency/ALLSTATE-SALES-AGENT_R38412?utm_source=zapply) |
+| **Curtiss-Wright** | Production Associate, CCA Test (3:30 pm – 12:00 midnight) | Canada-Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/Canada-Ottawa/Production-Associate--CCA-Test--3-30-pm---12-00-midnight-_JR13696?utm_source=zapply) |
+| **Teledyne** | Professionnel en Alignement | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-en-Alignement_REQ38761-1?utm_source=zapply) |
+| **Teledyne** | Technologue en inspection automatisée- Quart de soir | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-en-inspection-automatise--Quart-de-soir_REQ38710?utm_source=zapply) |
+| **Teledyne** | Professionnel intégration | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-intgration_REQ38713?utm_source=zapply) |
 | **Franklin Electric** | Assembler | Montreal | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/9dc83247-3180-43d5-b508-edede396615a?utm_source=zapply) |
 | **Canadian Tire** | Department Manager, Shepard | Calgary, AB | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Calgary-AB/Department-Manager--Shepard_JR169872?utm_source=zapply) |
 | **Canadian Tire** | Field Merchandiser | Mobile Location Ontario F009 +1... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mobile-Location-Ontario-F009/Field-Merchandiser_JR168273?utm_source=zapply) |
@@ -510,11 +510,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Starbucks** | barista - Store# 27142, LAKE ST & SCOTT ST | 306 Lake Street | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082792415?utm_source=zapply) |
 | **Starbucks** | barista - Store# 20322, FRASER STATION - ALDERGROVE | 27617 Fraser Hwy | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082792406?utm_source=zapply) |
 | **Starbucks** | barista - Store# 04543, COVENTRY HILLS CTR | 130 Country Village Rd, NE | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082792204?utm_source=zapply) |
+| **Nokia** | FI Business Controller - Fin Analysis | Canada | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43147?utm_source=zapply) |
 | **Sherwin-Williams** | Coordonnateur(-trice) des ventes de succursale | Laval, QC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631920?utm_source=zapply) |
 | **Stantec** | Geotechnical Engineer (Junior - Intermediate) | St. John's, NL | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009527?utm_source=zapply) |
 | **Standard Aero** | Talent Acquisition Intern (HR) - Summer 2027 | Winnipeg, MB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10359?utm_source=zapply) |
 | **Standard Aero** | Specialist, Health & Safety (Helicopters Business Unit) - Langley/Richmond | Langley, BC | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10782?utm_source=zapply) |
-| **Nokia** | FI Business Controller - Fin Analysis | Canada | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43147?utm_source=zapply) |
 | **Tailscale** | Manager, SMB Sales | Canada | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4767269005?utm_source=zapply) |
 | **TD Synnex** | LC Associate - CONV | Calgary, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Calgary-AB/LC-Associate---CONV_R59347?utm_source=zapply) |
 | **Plains GP Holdings** | Coordinator, Health, Safety, & Environmental | Calgary, AB | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plains.wd1.myworkdayjobs.com/plains/job/Calgary-AB/Specialist--Regulator_R0015295?utm_source=zapply) |
@@ -610,7 +610,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2482 current opportunities from 225 companies**
+**🎯 2480 current opportunities from 225 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
