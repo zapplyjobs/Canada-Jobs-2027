@@ -349,7 +349,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **EliseAI** | Product Strategy and Operations, Senior Associate - New Verticals   Housing | Toronto, ON | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/165ff363-c18a-4484-95cb-3530214153c3?utm_source=zapply) |
-| **EliseAI** | Customer Success Specialist   Housing | Toronto, ON | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/2fbe0df2-77cc-46ac-a639-1dada0b7627a?utm_source=zapply) |
+| **EliseAI** | Customer Success Specialist   Housing | Toronto, ON | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/2fbe0df2-77cc-46ac-a639-1dada0b7627a?utm_source=zapply) |
 | **Walmart** | Asset Protection Operations Team Associate | (CAN) AB COCHRANE 01135 WM SUPER | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-COCHRANE-01135-WM-SUPERCENTER/Asset-Protection-Operations-Team-Associate_R-2750758?utm_source=zapply) |
 | **Air Liquide** | Digital Operations Specialist | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906?utm_source=zapply) |
 | **Walmart** | (CAN) Asset Protection Operations Team Lead | Hanover, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Hanover-ON/XMLNAME--CAN--Asset-Protection-Operations-Team-Lead_R-2749853?utm_source=zapply) |
@@ -419,7 +419,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **EliseAI** | Associate Deployment Strategist, Future Platforms   Housing | Toronto, ON | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a?utm_source=zapply) |
+| **EliseAI** | Associate Deployment Strategist, Future Platforms   Housing | Toronto, ON | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a?utm_source=zapply) |
 | **Apple** | CA - Specialist | Canada | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **EliseAI** | Product Solutions Analyst   Housing | Toronto, ON | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/8a64fc95-7b79-4cb4-babc-65c3503d01b5?utm_source=zapply) |
 | **TD Bank** | Personal Banking Associate | St. Albert | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/St-Albert-Alberta/Personal-Banking-Associate_R_1529602?utm_source=zapply) |
