@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2476-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2474-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-351-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-219-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -92,9 +92,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Tailscale** | Software Engineer, Infrastructure & Tooling | Canada | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tailscale/jobs/4766948005?utm_source=zapply) |
 | **Google** | Field Sales Representative II, Enterprise Growth, Google Cloud | Canada | First seen 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/120944738558714566?utm_source=zapply) |
 | **Google** | Customer Solutions Developer, AI Infrastructure, Google Cloud | Canada | First seen 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/129787011069289158?utm_source=zapply) |
+| **Zebra** | Développeur de logiciels, professionnel II/ Software Engineer, Professional II | Montreal | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-II--Software-Engineer--Professional-II_JR103344?utm_source=zapply) |
 | **CIBC** | Consultant, Full Stack Developer | Toronto, ON | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Consultant--Full-Stack-Developer_2626469?utm_source=zapply) |
 | **State Street** | Full Stack Software Engineer, Officer | Toronto | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Toronto-Ontario/Full-Stack-Software-Engineer--Officer_R-792060?utm_source=zapply) |
-| **Zebra** | Développeur de logiciels, professionnel II/ Software Engineer, Professional II | Montreal | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-II--Software-Engineer--Professional-II_JR103344?utm_source=zapply) |
 | **Fortinet** | DevOps Developer | Burnaby, BC | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25495?utm_source=zapply) |
 | **Charles River Associates** | Senior Associate/Cybersecurity & Incident Response (Forensic Services practice) | Toronto, ON | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8510097?utm_source=zapply) |
 | **Microsoft** | Enterprise Digital Security Specialist | Toronto, ON | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557139941?utm_source=zapply) |
@@ -234,9 +234,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **TD Bank** | Personal Banking Associate Trainee | Edmonton | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Edmonton-Alberta/Personal-Banking-Associate-Trainee_R_1527862?utm_source=zapply) |
-| **Walmart** | (CAN) OMNI Customer Fulfillment Associate | (CAN) MB WINNIPEG 01204 WM SUPER | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2740537?utm_source=zapply) |
-| **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Quesnel, BC | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2750995?utm_source=zapply) |
-| **Walmart** | (CAN) Fashion Associate (Open Availability) | (CAN) AB EDMONTON 01182 WM SUPER | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-EDMONTON-01182-WM-SUPERCENTER/XMLNAME--CAN--Fashion-Associate--Open-Availability-_R-2751130?utm_source=zapply) |
+| **Walmart** | (CAN) OMNI Customer Fulfillment Associate | (CAN) MB WINNIPEG 01204 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2740537?utm_source=zapply) |
+| **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Quesnel, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2750995?utm_source=zapply) |
+| **Walmart** | (CAN) Fashion Associate (Open Availability) | (CAN) AB EDMONTON 01182 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-EDMONTON-01182-WM-SUPERCENTER/XMLNAME--CAN--Fashion-Associate--Open-Availability-_R-2751130?utm_source=zapply) |
 | **CIBC** | Financial Service Representative (Polish/Ukrainian) | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Financial-Service-Representative--Polish-Ukrainian-_2625889?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate, 15h/weekly - Saint-Hyacinthe | Saint-Hyacinthe, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Saint-Hyacinthe-QC/Client-Engagement-Associate--15h-weekly---Saint-Hyacinthe_2626289?utm_source=zapply) |
 | **CIBC** | Client Engagement Associate, 15h/week - Saint-Jérôme | Saint-Jérôme, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cibc.wd3.myworkdayjobs.com/search/job/Saint-Jrme-QC/Client-Engagement-Associate--15h-week---Saint-Jrme_2623232?utm_source=zapply) |
@@ -344,8 +344,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Walmart** | (CAN) Distribution Centre Team Associate - Operations III | (CAN) ON MAPLE 06004 DISTRIBUTION | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-ON-MAPLE-06004-DISTRIBUTION/XMLNAME--CAN--Distribution-Centre-Team-Associate---Operations-III_R-2668289?utm_source=zapply) |
-| **EliseAI** | Product Strategy and Operations, Senior Associate - New Verticals   Housing | Toronto, ON | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/165ff363-c18a-4484-95cb-3530214153c3?utm_source=zapply) |
+| **Walmart** | (CAN) Distribution Centre Team Associate - Operations III | (CAN) ON MAPLE 06004 DISTRIBUTION | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-ON-MAPLE-06004-DISTRIBUTION/XMLNAME--CAN--Distribution-Centre-Team-Associate---Operations-III_R-2668289?utm_source=zapply) |
+| **EliseAI** | Product Strategy and Operations, Senior Associate - New Verticals   Housing | Toronto, ON | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/165ff363-c18a-4484-95cb-3530214153c3?utm_source=zapply) |
 | **EliseAI** | Customer Success Specialist   Housing | Toronto, ON | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/2fbe0df2-77cc-46ac-a639-1dada0b7627a?utm_source=zapply) |
 | **Walmart** | Asset Protection Operations Team Associate | (CAN) AB COCHRANE 01135 WM SUPER | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-COCHRANE-01135-WM-SUPERCENTER/Asset-Protection-Operations-Team-Associate_R-2750758?utm_source=zapply) |
 | **Air Liquide** | Digital Operations Specialist | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906?utm_source=zapply) |
@@ -415,12 +415,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **TD Bank** | Personal Banking Associate | St. Albert | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/St-Albert-Alberta/Personal-Banking-Associate_R_1529602?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Winnipeg | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate_R_1527296?utm_source=zapply) |
-| **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT-2 | (USA) WA VANCOUVER 02550 WM SUPER | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-VANCOUVER-02550-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT-2_R-2701660?utm_source=zapply) |
-| **Walmart** | (CAN) Produce Stocker | (CAN) MB WINNIPEG 01204 WM SUPER | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--Produce-Stocker_R-2751007?utm_source=zapply) |
-| **Walmart** | (CAN) Consumables Associate | Quesnel, BC | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--Consumables-Associate_R-2750986?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
-| **EliseAI** | Deployment Manager, Finance Transformation   Housing | Toronto, ON +2 more | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/a6327925-8b80-4b55-83ba-760668e13d0c?utm_source=zapply) |
-| **EliseAI** | Associate Deployment Strategist, Future Platforms   Housing | Toronto, ON | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a?utm_source=zapply) |
+| **Walmart** | (CAN) Produce Stocker | (CAN) MB WINNIPEG 01204 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--Produce-Stocker_R-2751007?utm_source=zapply) |
+| **Walmart** | (CAN) Consumables Associate | Quesnel, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--Consumables-Associate_R-2750986?utm_source=zapply) |
+| **Walmart** | (CAN) General Merchandise Associate | Quesnel, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--General-Merchandise-Associate_R-2750994?utm_source=zapply) |
+| **Apple** | CA - Specialist | Canada | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
+| **EliseAI** | Deployment Manager, Finance Transformation   Housing | Toronto, ON +2 more | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/a6327925-8b80-4b55-83ba-760668e13d0c?utm_source=zapply) |
+| **EliseAI** | Associate Deployment Strategist, Future Platforms   Housing | Toronto, ON | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a?utm_source=zapply) |
 | **EliseAI** | Product Solutions Analyst   Housing | Toronto, ON | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/8a64fc95-7b79-4cb4-babc-65c3503d01b5?utm_source=zapply) |
 | **Palo Alto Networks** | Named Account Manager - Public Sector | Fredericton Canada +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Fredericton-Canada/Named-Account-Manager---Public-Sector_JR-025957?utm_source=zapply) |
 | **Uline** | Customer Service Representative - Bilingual (French) | Edmonton AB +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative---Bilingual--French-_R2610181-1?utm_source=zapply) |
@@ -599,7 +599,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2476 current opportunities from 219 companies**
+**🎯 2474 current opportunities from 219 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
