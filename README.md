@@ -233,7 +233,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TD Bank** | Personal Banking Associate Trainee | Edmonton | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Edmonton-Alberta/Personal-Banking-Associate-Trainee_R_1527862?utm_source=zapply) |
+| **TD Bank** | Personal Banking Associate Trainee | Edmonton | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Edmonton-Alberta/Personal-Banking-Associate-Trainee_R_1527862?utm_source=zapply) |
 | **Walmart** | (CAN) OMNI Customer Fulfillment Associate | (CAN) MB WINNIPEG 01204 WM SUPER | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2740537?utm_source=zapply) |
 | **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Quesnel, BC | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2750995?utm_source=zapply) |
 | **Walmart** | (CAN) Fashion Associate (Open Availability) | (CAN) AB EDMONTON 01182 WM SUPER | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-EDMONTON-01182-WM-SUPERCENTER/XMLNAME--CAN--Fashion-Associate--Open-Availability-_R-2751130?utm_source=zapply) |
@@ -413,8 +413,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TD Bank** | Personal Banking Associate | St. Albert | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/St-Albert-Alberta/Personal-Banking-Associate_R_1529602?utm_source=zapply) |
-| **TD Bank** | Customer Experience Associate | Winnipeg | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate_R_1527296?utm_source=zapply) |
+| **TD Bank** | Personal Banking Associate | St. Albert | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/St-Albert-Alberta/Personal-Banking-Associate_R_1529602?utm_source=zapply) |
+| **TD Bank** | Customer Experience Associate | Winnipeg | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate_R_1527296?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT-2 | (USA) WA VANCOUVER 02550 WM SUPER | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-VANCOUVER-02550-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT-2_R-2701660?utm_source=zapply) |
 | **Walmart** | (CAN) Produce Stocker | (CAN) MB WINNIPEG 01204 WM SUPER | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--Produce-Stocker_R-2751007?utm_source=zapply) |
 | **Walmart** | (CAN) Consumables Associate | Quesnel, BC | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--Consumables-Associate_R-2750986?utm_source=zapply) |
