@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2469-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-346-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2476-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-351-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
   <img src="https://img.shields.io/badge/Companies-219-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -347,9 +347,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | (CAN) Distribution Centre Team Associate - Operations III | (CAN) ON MAPLE 06004 DISTRIBUTION | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-ON-MAPLE-06004-DISTRIBUTION/XMLNAME--CAN--Distribution-Centre-Team-Associate---Operations-III_R-2668289?utm_source=zapply) |
 | **EliseAI** | Product Strategy and Operations, Senior Associate - New Verticals   Housing | Toronto, ON | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/165ff363-c18a-4484-95cb-3530214153c3?utm_source=zapply) |
 | **EliseAI** | Customer Success Specialist   Housing | Toronto, ON | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/2fbe0df2-77cc-46ac-a639-1dada0b7627a?utm_source=zapply) |
-| **Air Liquide** | Digital Operations Specialist | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906?utm_source=zapply) |
 | **Walmart** | Asset Protection Operations Team Associate | (CAN) AB COCHRANE 01135 WM SUPER | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-COCHRANE-01135-WM-SUPERCENTER/Asset-Protection-Operations-Team-Associate_R-2750758?utm_source=zapply) |
-| **Walmart** | (CAN) Asset Protection Operations Team Lead | Hanover, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Hanover-ON/XMLNAME--CAN--Asset-Protection-Operations-Team-Lead_R-2749853?utm_source=zapply) |
+| **Air Liquide** | Digital Operations Specialist | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906?utm_source=zapply) |
+| **Walmart** | (CAN) Asset Protection Operations Team Lead | Hanover, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Hanover-ON/XMLNAME--CAN--Asset-Protection-Operations-Team-Lead_R-2749853?utm_source=zapply) |
 | **Uline** | Customer Support Specialist - Bilingual (French) | Milton Ontario +4 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Milton-Ontario/Customer-Support-Specialist---Bilingual--French-_R2610092-1?utm_source=zapply) |
 | **Wells Fargo** | Business Relationship Support Specialist | Montreal Canada +1 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/Montreal-Canada/Business-Relationship-Support-Specialist_R-591800?utm_source=zapply) |
 | **Kent Building Supplies** | Sales Support - Sanitation | Saint John, NB | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5003/job/14067?utm_source=zapply) |
@@ -451,9 +451,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **FacilityOS** | Business Development Representative | Toronto, ON | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/facilityos/865a93ac-5b1a-44e5-885c-702ed0b25d30?utm_source=zapply) |
 | **Mistral AI** | Infrastructure Solution Architect, Montreal | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/mistral.ai/b70211bb-1941-4e9b-87fc-004bf045cf4b?utm_source=zapply) |
 | **Workday Inc** | Medium Enterprise   Account Executive | Canada ON Toronto +2 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Toronto/Medium-Enterprise---Account-Executive_JR-0112778-1?utm_source=zapply) |
-| **Teledyne** | Professionnel de produit | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-de-produit_REQ38751-1?utm_source=zapply) |
 | **Teledyne** | Professionnel en Alignement | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-en-Alignement_REQ38761-1?utm_source=zapply) |
 | **Teledyne** | Technologue en inspection automatisée- Quart de soir | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Technologue-en-inspection-automatise--Quart-de-soir_REQ38710?utm_source=zapply) |
+| **Teledyne** | Professionnel intégration | Canada - Bromont, QC | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Canada---Bromont-QC-TDY/Professionnel-intgration_REQ38713?utm_source=zapply) |
 | **Curtiss-Wright** | Production Associate, CCA Test (3:30 pm – 12:00 midnight) | Canada-Ottawa | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/Canada-Ottawa/Production-Associate--CCA-Test--3-30-pm---12-00-midnight-_JR13696?utm_source=zapply) |
 | **Stryker** | Sales Representative - Breast Care - Alberta & Saskatchewan | Edmonton Canada +2 more | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Edmonton-Canada/Sales-Representative---Breast-Care---Alberta---Saskatchewan_R580602?utm_source=zapply) |
 | **Canadian Tire** | Department Manager, Shepard | Calgary, AB | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Calgary-AB/Department-Manager--Shepard_JR169872?utm_source=zapply) |
@@ -599,7 +599,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2469 current opportunities from 219 companies**
+**🎯 2476 current opportunities from 219 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
