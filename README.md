@@ -16,9 +16,9 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2474-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2475-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-351-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
-  <img src="https://img.shields.io/badge/Companies-219-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-220-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -233,7 +233,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TD Bank** | Personal Banking Associate Trainee | Edmonton | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Edmonton-Alberta/Personal-Banking-Associate-Trainee_R_1527862?utm_source=zapply) |
+| **TD Bank** | Personal Banking Associate Trainee | Edmonton | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Edmonton-Alberta/Personal-Banking-Associate-Trainee_R_1527862?utm_source=zapply) |
 | **Walmart** | (CAN) OMNI Customer Fulfillment Associate | (CAN) MB WINNIPEG 01204 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2740537?utm_source=zapply) |
 | **Walmart** | (CAN) OMNI Customer Fulfillment Associate | Quesnel, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2750995?utm_source=zapply) |
 | **Walmart** | (CAN) Fashion Associate (Open Availability) | (CAN) AB EDMONTON 01182 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-EDMONTON-01182-WM-SUPERCENTER/XMLNAME--CAN--Fashion-Associate--Open-Availability-_R-2751130?utm_source=zapply) |
@@ -298,11 +298,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Thales** | Spécialiste des moyens d'essai et outils IVVQ | Montreal | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Montreal/Spcialiste-des-moyens-d-essai-et-outils-IVVQ_R0352447-1?utm_source=zapply) |
 | **Thales** | Architecte des moyens d'essai et outils IVVQ | Montreal | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Montreal/Architecte-des-moyens-d-essai-et-outils-IVVQ_R0352446-1?utm_source=zapply) |
 | **JLL** | Assistant Maintenance Manager | Calgary, AB | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Calgary-AB/Assistant-Maintenance-Manager_REQ555287?utm_source=zapply) |
+| **Trane Technologies** | 2027 Accelerated Development Program - BrainBox AI | Montreal | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-Accelerated-Development-Program---BrainBox-AI_JR-7611-1?utm_source=zapply) |
 | **Manulife** | AI Engineer | Toronto Ontario +2 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/AI-Engineer_JR26111677-1?utm_source=zapply) |
 | **Manulife** | Bilingual Claims Specialist | CAN Quebec Full Time +7 more | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-Quebec---Full-Time-Remote/Bilingual-Claims-Specialist_JR26111124-1?utm_source=zapply) |
 | **Baxter International** | Customer Supply Chain Specialist | Mississauga | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Mississauga-Ontario/Customer-Supply-Chain-Specialist_JR-214708-1?utm_source=zapply) |
 | **Allstate** | Claim Advisor Accident Benefits MIG | Can - ON Outside GTA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Can---ON-Outside-GTA-Remote/Claim-Advisor-Accident-Benefits-MIG_R37966?utm_source=zapply) |
-| **Trane Technologies** | 2027 Accelerated Development Program - BrainBox AI | Montreal | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-Accelerated-Development-Program---BrainBox-AI_JR-7611-1?utm_source=zapply) |
 | **Stantec** | Cheffe / Chef d'équipe, Traitement des eaux (eaux usées, potable et procédés) | Montreal, QC | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009475?utm_source=zapply) |
 | **Stantec** | Stagiaire, Collégial, Structure ou Architecture | Val-D'Or, QC | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009478?utm_source=zapply) |
 | **Sherwin-Williams** | Sales Representative, Residential Repaint | Waterloo, ON | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629820?utm_source=zapply) |
@@ -413,15 +413,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TD Bank** | Personal Banking Associate | St. Albert | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/St-Albert-Alberta/Personal-Banking-Associate_R_1529602?utm_source=zapply) |
-| **TD Bank** | Customer Experience Associate | Winnipeg | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate_R_1527296?utm_source=zapply) |
+| **TD Bank** | Personal Banking Associate | St. Albert | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/St-Albert-Alberta/Personal-Banking-Associate_R_1529602?utm_source=zapply) |
+| **TD Bank** | Customer Experience Associate | Winnipeg | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate_R_1527296?utm_source=zapply) |
 | **Walmart** | (CAN) Produce Stocker | (CAN) MB WINNIPEG 01204 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--Produce-Stocker_R-2751007?utm_source=zapply) |
 | **Walmart** | (CAN) Consumables Associate | Quesnel, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--Consumables-Associate_R-2750986?utm_source=zapply) |
 | **Walmart** | (CAN) General Merchandise Associate | Quesnel, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--General-Merchandise-Associate_R-2750994?utm_source=zapply) |
 | **Apple** | CA - Specialist | Canada | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **EliseAI** | Deployment Manager, Finance Transformation   Housing | Toronto, ON +2 more | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/a6327925-8b80-4b55-83ba-760668e13d0c?utm_source=zapply) |
 | **EliseAI** | Associate Deployment Strategist, Future Platforms   Housing | Toronto, ON | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a?utm_source=zapply) |
-| **EliseAI** | Product Solutions Analyst   Housing | Toronto, ON | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/8a64fc95-7b79-4cb4-babc-65c3503d01b5?utm_source=zapply) |
+| **EliseAI** | Product Solutions Analyst   Housing | Toronto, ON | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/8a64fc95-7b79-4cb4-babc-65c3503d01b5?utm_source=zapply) |
 | **Palo Alto Networks** | Named Account Manager - Public Sector | Fredericton Canada +1 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Fredericton-Canada/Named-Account-Manager---Public-Sector_JR-025957?utm_source=zapply) |
 | **Uline** | Customer Service Representative - Bilingual (French) | Edmonton AB +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative---Bilingual--French-_R2610181-1?utm_source=zapply) |
 | **Uline** | Customer Service Representative | Edmonton AB +2 more | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Edmonton-AB/Customer-Service-Representative_R2610177-1?utm_source=zapply) |
@@ -599,7 +599,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2474 current opportunities from 219 companies**
+**🎯 2475 current opportunities from 220 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
