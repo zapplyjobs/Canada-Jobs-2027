@@ -16,9 +16,9 @@
 <p align="center">🚀 Jobs across Canada in tech, finance, healthcare, and more, sourced live and updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Canada%20Jobs-2475-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
+  <img src="https://img.shields.io/badge/Canada%20Jobs-2474-3FB950?style=flat&logo=briefcase" height="30" alt="Canada Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML-351-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML">
-  <img src="https://img.shields.io/badge/Companies-220-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-219-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -346,7 +346,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **Walmart** | (CAN) Distribution Centre Team Associate - Operations III | (CAN) ON MAPLE 06004 DISTRIBUTION | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-ON-MAPLE-06004-DISTRIBUTION/XMLNAME--CAN--Distribution-Centre-Team-Associate---Operations-III_R-2668289?utm_source=zapply) |
 | **EliseAI** | Product Strategy and Operations, Senior Associate - New Verticals   Housing | Toronto, ON | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/165ff363-c18a-4484-95cb-3530214153c3?utm_source=zapply) |
-| **EliseAI** | Customer Success Specialist   Housing | Toronto, ON | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/2fbe0df2-77cc-46ac-a639-1dada0b7627a?utm_source=zapply) |
+| **EliseAI** | Customer Success Specialist   Housing | Toronto, ON | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/2fbe0df2-77cc-46ac-a639-1dada0b7627a?utm_source=zapply) |
 | **Walmart** | Asset Protection Operations Team Associate | (CAN) AB COCHRANE 01135 WM SUPER | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-AB-COCHRANE-01135-WM-SUPERCENTER/Asset-Protection-Operations-Team-Associate_R-2750758?utm_source=zapply) |
 | **Air Liquide** | Digital Operations Specialist | Montreal, QC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906?utm_source=zapply) |
 | **Walmart** | (CAN) Asset Protection Operations Team Lead | Hanover, ON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Hanover-ON/XMLNAME--CAN--Asset-Protection-Operations-Team-Lead_R-2749853?utm_source=zapply) |
@@ -413,12 +413,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
+| **Apple** | CA - Specialist | Canada | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **TD Bank** | Personal Banking Associate | St. Albert | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/St-Albert-Alberta/Personal-Banking-Associate_R_1529602?utm_source=zapply) |
 | **TD Bank** | Customer Experience Associate | Winnipeg | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Winnipeg-Manitoba/Customer-Experience-Associate_R_1527296?utm_source=zapply) |
 | **Walmart** | (CAN) Produce Stocker | (CAN) MB WINNIPEG 01204 WM SUPER | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/CAN-MB-WINNIPEG-01204-WM-SUPERCENTER/XMLNAME--CAN--Produce-Stocker_R-2751007?utm_source=zapply) |
 | **Walmart** | (CAN) Consumables Associate | Quesnel, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--Consumables-Associate_R-2750986?utm_source=zapply) |
 | **Walmart** | (CAN) General Merchandise Associate | Quesnel, BC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Quesnel-BC/XMLNAME--CAN--General-Merchandise-Associate_R-2750994?utm_source=zapply) |
-| **Apple** | CA - Specialist | Canada | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438004/ca-specialist?utm_source=zapply) |
 | **EliseAI** | Deployment Manager, Finance Transformation   Housing | Toronto, ON +2 more | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/a6327925-8b80-4b55-83ba-760668e13d0c?utm_source=zapply) |
 | **EliseAI** | Associate Deployment Strategist, Future Platforms   Housing | Toronto, ON | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a?utm_source=zapply) |
 | **EliseAI** | Product Solutions Analyst   Housing | Toronto, ON | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/8a64fc95-7b79-4cb4-babc-65c3503d01b5?utm_source=zapply) |
@@ -599,7 +599,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2475 current opportunities from 220 companies**
+**🎯 2474 current opportunities from 219 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
